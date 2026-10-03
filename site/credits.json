@@ -1,0 +1,52 @@
+{
+  "intro": "Diese Sammlung nutzt keine Bibliotheken zur Laufzeit. Alles ist in reinem HTML, CSS und JavaScript geschrieben. Verwendet werden nur die folgenden Schriften.",
+  "repo": "https://github.com/jonasmatthias/lern-apps",
+  "items": [
+    {
+      "name": "Mit Claude erstellt",
+      "author": "Claude (Anthropic) zusammen mit jonasmatthias",
+      "use": "Code, Texte, Aufgaben, Grafiken und Icons dieser Sammlung",
+      "url": "https://claude.ai",
+      "note": "Inhalte von Claude können Fehler enthalten. Bitte vor dem Einsatz im Unterricht gegenlesen."
+    },
+    {
+      "name": "Baloo 2",
+      "author": "The Baloo 2 Project Authors (EkType)",
+      "license": "SIL Open Font License 1.1",
+      "use": "Uhrenwerkstatt",
+      "url": "https://github.com/EkType/Baloo2",
+      "note": "Bezogen über Fontsource (@fontsource/baloo-2), Teilmenge Latin."
+    },
+    {
+      "name": "Orbitron",
+      "author": "The Orbitron Project Authors (The League of Moveable Type)",
+      "license": "SIL Open Font License 1.1",
+      "use": "Uhrenwerkstatt (Digitalanzeige)",
+      "url": "https://github.com/theleagueof/orbitron",
+      "note": "Bezogen über Fontsource (@fontsource/orbitron), Teilmenge Latin."
+    },
+    {
+      "name": "Atkinson Hyperlegible",
+      "author": "Braille Institute of America, Inc.",
+      "license": "SIL Open Font License 1.1",
+      "use": "NTW-Lernheft und Startseite",
+      "url": "https://brailleinstitute.org/freefont",
+      "note": "Bezogen über Fontsource (@fontsource/atkinson-hyperlegible), Teilmenge Latin."
+    },
+    {
+      "name": "Patrick Hand",
+      "author": "Patrick Wagesreiter",
+      "license": "SIL Open Font License 1.1",
+      "use": "NTW-Lernheft (Überschriften)",
+      "url": "https://fonts.google.com/specimen/Patrick+Hand",
+      "note": "Bezogen über Fontsource (@fontsource/patrick-hand), Teilmenge Latin."
+    },
+    {
+      "name": "Eigene Inhalte (Code, Texte, Aufgaben, Icons)",
+      "author": "jonasmatthias",
+      "license": "Code: MIT, Inhalte: CC BY 4.0",
+      "use": "Gesamte Sammlung",
+      "url": "https://github.com/jonasmatthias/lern-apps"
+    }
+  ]
+}

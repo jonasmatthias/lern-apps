@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Lern-Apps",
+  "short_name": "Lern-Apps",
+  "description": "Sammlung kleiner Lern-Apps für die Grundschule und Klasse 5. Funktioniert offline.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef3ff",
+  "theme_color": "#2f62d8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "name": "Skelett eines Hundes von der Seite (Der Hund, Tafel 3, Fig. 3)",
+      "author": "Wilhelm Ellenberger und Hermann Baum; Zeichner: Hermann Dittrich",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Skelett und Körperbau",
+      "url": "https://commons.wikimedia.org/wiki/File:Dog_anatomy_lateral_skeleton_view_(full).jpg",
+      "note": "Aus dem „Handbuch der Anatomie der Tiere für Künstler“ bzw. „Anatomie des Hundes“, Leipzig (Dieterich'sche Verlagsbuchhandlung, Theodor Weicher). Quelle laut Wikimedia Commons: University of Wisconsin Digital Collections. Verändert: Kopf- und Fußzeile abgeschnitten, als JPEG neu komprimiert. Das Originalbild enthält Zahlen, die in der App nicht verwendet werden."
+    },
+    {
+      "name": "GHS-Gefahrenpiktogramme GHS01 bis GHS09",
+      "author": "Karl Norling (Paket @ghs-hazard-pictograms/assets); Symbole nach dem UN-GHS",
+      "license": "MIT (laut Paket)",
+      "use": "Laborregeln und Gefahrenzeichen",
+      "url": "https://github.com/karlnorling/ghs-hazard-pictograms",
+      "note": "Als SVG in die Seite eingebettet."
+    },
+    {
+      "name": "Alle übrigen Grafiken (z. B. Gebiss, Hinterbein)",
+      "author": "jonasmatthias",
+      "license": "CC BY 4.0",
+      "note": "Selbst gezeichnete Vektorgrafiken. Texte und Aufgaben sind eigene Formulierungen."
+    }
+  ]
+}

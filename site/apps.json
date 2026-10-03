@@ -1,0 +1,6 @@
+{
+  "apps": [
+    { "id": "uhrenwerkstatt", "title": "Uhrenwerkstatt", "desc": "Die Uhrzeit lesen und stellen", "icon": "🕐", "color": "#ffc21a", "path": "apps/uhrenwerkstatt/index.html" },
+    { "id": "ntw", "title": "NTW-Lernheft Klasse 5", "desc": "Natur, Technik, Wissenschaft: Laborregeln, Tiere, Skelett und mehr", "icon": "🔬", "color": "#4fd1c5", "path": "apps/ntw/index.html" }
+  ]
+}
