@@ -7,6 +7,46 @@
       "use": "Alle Kapitel, Zeitleiste, Steckbriefe, Werkzeuge, Ötzi-Steckbrief und die SVG-Zeichnungen",
       "url": "https://github.com/jonasmatthias/lern-apps",
       "note": "Die Texte sind eigene Formulierungen. Die Zeichnungen (Zeitleiste, Werkzeuge, Wanderungsweg) sind selbst gezeichnete Vektorgrafiken. Die Epochengrenzen folgen dem Schulheft. Inhalte von Claude können Fehler enthalten. Bitte vor dem Einsatz im Unterricht gegenlesen."
+    },
+    {
+      "name": "Nachbildung der Kleidung von Ötzi (Archeoparc)",
+      "author": "Wolfgang Sauber",
+      "license": "CC BY-SA 3.0",
+      "use": "Ötzi: Kleidung",
+      "url": "https://commons.wikimedia.org/wiki/File:Archeoparc_-_Museum_Ötzi_Kleidung.jpg",
+      "note": "Foto der Nachbildung im Archeoparc (Österreich). Lizenz: CC BY-SA 3.0. Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Nachbildung von Ötzis Kupferbeil (ReconstructedOetziAxe)",
+      "author": "Bullenwächter (Andreas Franzkowiak); Replik: ArchäoTechni",
+      "license": "CC BY 3.0 (wahlweise GFDL 1.2+)",
+      "use": "Ötzi: Ausrüstung",
+      "url": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg",
+      "note": "Es wurde die Lizenz CC BY 3.0 gewählt. Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Mahlstein mit Läufer (Saddle Quern and Milling Stone)",
+      "author": "Benutzer 고려 (Eigenes Werk laut Commons)",
+      "license": "CC BY 4.0",
+      "use": "Jungsteinzeit: Getreide mahlen",
+      "url": "https://commons.wikimedia.org/wiki/File:Saddle_Quern_and_Milling_Stone.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Nachbau eines jungsteinzeitlichen Hauses (Asparn an der Zaya)",
+      "author": "Wolfgang Glock",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Jungsteinzeit: Leben im Dorf",
+      "url": "https://commons.wikimedia.org/wiki/File:Asparn_Zaya_Jungsteinzeithaus.JPG",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Ausgrabung in Colchester (kleiner Fund)",
+      "author": "Tabitha Lawrence, Colchester Archaeological Trust",
+      "license": "CC BY 4.0",
+      "use": "Archäologen bei der Arbeit",
+      "url": "https://commons.wikimedia.org/wiki/File:Archaeologist_excavating_a_small_find_at_86_Lexden_Road,_Colchester,_Essex,_January_2023.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
     }
   ]
 }
