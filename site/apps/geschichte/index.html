@@ -226,17 +226,24 @@ var CH=[
  '<h3>Wozu lernen wir das?</h3>'+
  '<ul><li>Wir verstehen besser, warum die Welt heute so ist, wie sie ist.</li><li>Wir lernen, Aussagen zu prüfen: Wer sagt das, und woher weiß er es?</li><li>Wir erfahren, wie andere Menschen gelebt und gedacht haben.</li></ul>'+
  '<h3>Zeit messen</h3>'+
- '<p>Zeit zu messen war schon immer wichtig, zum Beispiel für Ernte, Feste und Handel. Die Menschen taten das aber nicht überall gleich: mit Sonnenständen, Schattenstäben, Wasseruhren oder Kerzen.</p>',
+ '<p>Zeit zu messen war schon immer wichtig, zum Beispiel für Ernte, Feste und Handel. Die Menschen taten das aber nicht überall gleich: mit Sonnenständen, Schattenstäben, Wasseruhren oder Kerzen.</p>'+
+ '<h3>Geschichtsbewusstsein</h3>'+
+ '<p>Wer Geschichte lernt, entwickelt ein <b>Geschichtsbewusstsein</b>. Man versteht, wie die Vergangenheit unser Leben heute beeinflusst. Geschichte ist wie eine Brücke zwischen früher und heute: Sie zeigt, woher unsere Traditionen kommen, und sie hilft, andere Kulturen zu respektieren.</p>'+
+ '<h3>Was man in Geschichte lernt</h3>'+
+ '<ul><li>wichtige Ereignisse und ihre Folgen</li><li>Entdeckungen und Erfindungen, die das Leben verändert haben</li><li>wie Menschen früher gelebt, gedacht und die Welt beeinflusst haben</li><li>wie sich die Welt bis heute verändert hat</li></ul>'+
+ '<div class="box" style="--c:#ff9cc0"><b>August Bebel (1840–1913)</b>Sinngemäß sagte er: Wer die Vergangenheit kennt, kann die Gegenwart verstehen und die Zukunft gestalten.</div>',
  quiz:[
   TF('Geschichte beschäftigt sich nur mit Königen und Kriegen.',false,'Geschichte erforscht auch Alltag, Familien, Arbeit, Essen und Werkzeuge.'),
   MC('Was ist die Aufgabe der Geschichtswissenschaft?',['Die Zukunft vorhersagen','Die Vergangenheit erforschen und erklären','Nur Jahreszahlen auswendig lernen','Die Gegenwart verändern'],1,'Geschichte fragt, was war, wie es war und warum es so war.'),
   TF('Zeitmessung war früher überall gleich.',false,'Die Menschen maßen die Zeit an verschiedenen Orten mit unterschiedlichen Methoden.'),
   MC('Warum lohnt es sich, Geschichte zu lernen?',['Damit man später nichts mehr vergisst','Damit man die Gegenwart besser versteht','Weil es in jeder Prüfung vorkommt','Damit man nicht mehr rechnen muss'],1,'Wer die Vergangenheit kennt, versteht besser, wie die Gegenwart entstanden ist.'),
-  TF('Auch Alltagsdinge wie Essen, Kleidung und Werkzeuge gehören zur Geschichte.',true,'Alles, was Menschen früher gemacht und benutzt haben, kann Geschichte erzählen.')
+  TF('Auch Alltagsdinge wie Essen, Kleidung und Werkzeuge gehören zur Geschichte.',true,'Alles, was Menschen früher gemacht und benutzt haben, kann Geschichte erzählen.'),
+  TF('Wer Geschichte lernt, versteht besser, wie die Vergangenheit das Leben heute beeinflusst.',true,'Dieses Verständnis nennt man Geschichtsbewusstsein.'),
+  MC('Was bedeutet Geschichtsbewusstsein?',['Alle Jahreszahlen auswendig können','Verstehen, wie die Vergangenheit das heutige Leben beeinflusst','Ein gutes Gedächtnis für Namen haben','An Legenden glauben'],1,'Wer Geschichtsbewusstsein hat, sieht die Verbindung zwischen früher und heute.')
  ]},
 
 /* 3 */
-{id:'quellen',title:'Quellen',icon:'🔎',color:'#86cdf5',desc:'Schrift-, Bild-, Sach- und mündliche Quellen',
+{id:'quellen',title:'Quellen, Überreste, Darstellungen',icon:'🔎',color:'#86cdf5',desc:'Quellenarten, Überreste und Darstellungen unterscheiden',
  lern:
  '<p>Eine <b>Quelle</b> ist ein Zeugnis aus der Vergangenheit, das direkt aus der Zeit stammt, die wir untersuchen. Ohne Quellen wüssten wir nichts über die Vergangenheit.</p>'+
  '<table class="ztab c"><thead><tr><th>Quellenart</th><th>Beispiele</th></tr></thead><tbody>'+
@@ -249,6 +256,11 @@ var CH=[
  '<p>Ein Schulbuch oder ein Film ist eine <b>Darstellung</b>. Sie wurde später geschrieben oder gedreht und erklärt die Vergangenheit. Das ist hilfreich, aber es ist keine Quelle aus der Zeit selbst.</p>'+
  '<h3>Quellen prüfen</h3>'+
  '<ul><li>Wer hat sie gemacht?</li><li>Wann und wo ist sie entstanden?</li><li>Warum wurde sie gemacht, und für wen?</li><li>Was fehlt vielleicht?</li></ul>'+
+ '<h3>Überreste</h3>'+
+ '<p>Überreste sind Gegenstände, die sich aus früheren Zeiten bis heute erhalten haben. Meist hat man sie nicht absichtlich für die Nachwelt zurückgelassen. Beispiele sind Ruinen, Werkzeuge oder Knochen.</p>'+
+ '<p>Überreste sind also Dinge und keine Texte oder Bilder. Trotzdem helfen sie uns, den Alltag und die Kultur früherer Zeiten zu verstehen, auch wenn keine Briefe oder Bilder erhalten sind.</p>'+
+ '<h3>Darstellungen im Geschichtsbuch</h3>'+
+ '<p>Historikerinnen und Historiker werten Quellen aus und schreiben darüber Berichte und Erklärungen. Diese Texte landen später in Geschichtsbüchern. Die meisten Texte in unserem Geschichtsbuch sind deshalb Darstellungen, die sich auf Quellen stützen.</p>'+
  '<div class="box" style="--c:#86cdf5"><b>Merke</b>Ein einzelnes Foto oder ein einzelner Fund zeigt nur einen kleinen Ausschnitt. Deshalb braucht man viele Quellen.</div>',
  quiz:[
   MC('Ein Faustkeil aus der Altsteinzeit ist eine …',['Bildquelle','Sachquelle','Textquelle','mündliche Quelle'],1,'Ein Gegenstand, den Menschen hergestellt und benutzt haben, ist eine Sachquelle (auch Gegenstandsquelle).'),
@@ -257,14 +269,18 @@ var CH=[
   MC('Die Erzählung von Oma über ihre Kindheit ist eine …',['mündliche Quelle','Bildquelle','Sachquelle','Darstellung'],0,'Was man erzählt und weitergibt, ist eine mündliche Quelle. Erinnerungen können aber ungenau sein.'),
   TF('Ein Schulbuch über die Steinzeit ist eine Quelle aus der Steinzeit.',false,'Das Schulbuch ist eine Darstellung. Es wurde heute geschrieben und erklärt die Steinzeit.'),
   MC('Warum muss man Quellen prüfen?',['Weil sie immer richtig sind','Weil man wissen muss, wer, wann und warum sie entstanden ist','Weil sie alt sein müssen','Weil es sonst keine Note gibt'],1,'Nur wenn man die Entstehung kennt, kann man beurteilen, was eine Quelle aussagt.'),
-  MC('Welche dieser Quellen ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Das Steinbeil ist ein Gegenstand aus der Vergangenheit, also eine Sachquelle.')
+  MC('Welche dieser Quellen ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Das Steinbeil ist ein Gegenstand aus der Vergangenheit, also eine Sachquelle.'),
+  MC('Was sind Überreste?',['Texte, die absichtlich für die Nachwelt geschrieben wurden','Gegenstände, die sich aus früheren Zeiten erhalten haben','Bücher aus der Gegenwart','Lieder, die niemand aufgeschrieben hat'],1,'Überreste sind Gegenstände aus früheren Zeiten. Sie sind meist unabsichtlich erhalten geblieben.'),
+  TF('Überreste sind meist absichtlich für spätere Zeiten hinterlassen worden.',false,'Die meisten Überreste sind unabsichtlich erhalten geblieben, etwa eine Ruine oder ein verlorenes Werkzeug.'),
+  TF('Die meisten Texte in einem Geschichtsbuch sind Darstellungen.',true,'Sie wurden später geschrieben und stützen sich auf Quellen aus der Zeit selbst.'),
+  TF('Es gibt vier Quellenarten.',true,'Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle.')
  ]},
 
 /* 4 */
 {id:'fach',title:'Fachwissen prüfen',icon:'✅',color:'#9cc35a',desc:'Teste dein Wissen zu Geschichte und Quellen',
  lern:
  '<p>Hier prüfst du, was du aus den ersten Kapiteln behalten hast. Die Aussagen sind wie in einer Klassenarbeit formuliert.</p>'+
- '<div class="box" style="--c:#9cc35a"><b>Das solltest du können</b><ul><li>Geschichte als Wissenschaft erklären</li><li>Quellenarten unterscheiden</li><li>Zeit messen und Jahreszahlen einordnen</li><li>Epochen den richtigen Zeiten zuordnen</li></ul></div>',
+ '<div class="box" style="--c:#9cc35a"><b>Das solltest du können</b><ul><li>Geschichte als Wissenschaft erklären</li><li>Quellenarten, Überreste und Darstellungen unterscheiden</li><li>Zeit messen und Jahreszahlen einordnen</li><li>Epochen den richtigen Zeiten zuordnen</li></ul></div>',
  quiz:[
   TF('Geschichte ist die Wissenschaft von der Vergangenheit.',true,'Genau das ist die Definition.'),
   TF('Zeitmessung war schon immer wichtig, aber sie war nicht überall gleich.',true,'Die Menschen brauchten Zeitangaben überall, aber sie maßen die Zeit auf unterschiedliche Weise.'),
@@ -273,7 +289,9 @@ var CH=[
   MC('Römische Glaswaren aus dem 1. Jahrhundert n. Chr. gehören zur …',['Urgeschichte','Antike','Mittelalter','Neuzeit'],1,'Das 1. Jahrhundert n. Chr. liegt in der Antike.'),
   MC('Eine mittelalterliche Miniatur aus dem Jahr 1300 gehört zur …',['Antike','Mittelalter','Neuzeit','Urgeschichte'],1,'Das Jahr 1300 n. Chr. liegt im Mittelalter.'),
   TF('Eine Bildquelle ist immer eine Textquelle.',false,'Ein Bild ist eine Bildquelle. Eine Textquelle ist ein schriftliches Zeugnis.'),
-  MC('Welche Quelle ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Ein Gegenstand aus der Vergangenheit ist eine Sachquelle.')
+  MC('Welche Quelle ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Ein Gegenstand aus der Vergangenheit ist eine Sachquelle.'),
+  TF('Es gibt fünf verschiedene Quellenarten.',false,'Es gibt vier: Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle.'),
+  TF('Ein Überrest ist immer ein schriftliches Dokument.',false,'Überreste sind Gegenstände, zum Beispiel Werkzeuge oder Knochen. Schriftliche Dokumente sind Textquellen.')
  ]},
 
 /* 5 */
@@ -469,6 +487,8 @@ var CH=[
   ['Schriftquelle (Textquelle)','Ein schriftliches Zeugnis, zum Beispiel ein Brief, eine Urkunde oder eine Keilschrift-Tafel.'],
   ['Mündliche Quelle','Eine Erzählung, ein Lied oder ein Bericht, der mündlich weitergegeben wurde.'],
   ['Darstellung','Eine später geschriebene Beschreibung der Vergangenheit, zum Beispiel ein Schulbuch.'],
+  ['Überrest','Ein Gegenstand aus früheren Zeiten, der meist unabsichtlich erhalten geblieben ist, zum Beispiel eine Ruine oder ein Werkzeug.'],
+  ['Geschichtsbewusstsein','Verstehen, wie die Vergangenheit das heutige Leben beeinflusst.'],
   ['Epoche','Ein Zeitabschnitt der Geschichte: Urgeschichte, Antike, Mittelalter und Neuzeit.'],
   ['v. Chr. / n. Chr.','„vor Christi Geburt“ und „nach Christi Geburt“.'],
   ['Altsteinzeit','Die Zeit der Jäger und Sammler, die als Nomaden umherzogen. Werkzeuge aus Stein, Holz und Knochen.'],
