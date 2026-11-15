@@ -145,8 +145,15 @@ svg.tl{display:block;width:100%;height:auto;margin:12px 0 4px}
 /* ---------- Speicher (nur dieses Gerät, eigener Schlüssel) ---------- */
 var KEY='geschichte-app:v1';
 var P={best:{}};
-try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&raw.best&&typeof raw.best==='object')P.best=raw.best;}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(P));}catch(e){}}
+var STORE_OK=true;
+function loadStore(){try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&raw.best&&typeof raw.best==='object')return raw.best;}catch(e){STORE_OK=false;}return null;}
+function syncFromStore(){var d=loadStore();if(d){Object.keys(d).forEach(function(k){P.best[k]=Math.max(P.best[k]||0,d[k]||0);});}}
+function save(){
+  syncFromStore();
+  try{localStorage.setItem(KEY,JSON.stringify({best:P.best}));}catch(e){STORE_OK=false;}
+}
+(function(){try{localStorage.setItem(KEY+':probe','1');localStorage.removeItem(KEY+':probe');}catch(e){STORE_OK=false;}})();
+syncFromStore();
 
 /* ---------- Hilfen ---------- */
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -532,6 +539,7 @@ var CH=[
 var S={view:'home',ch:null,tab:'lernen',Q:null};
 
 function homeHTML(){
+  syncFromStore();
   var quizzed=CH.filter(function(c){return c.quiz;});
   var done=quizzed.filter(function(c){return starN(P.best[c.id]||0)>=2;}).length;
   var rows=CH.map(function(c){
@@ -547,7 +555,8 @@ function homeHTML(){
     '<div class="bar" aria-hidden="true"><i style="width:'+Math.round(100*done/quizzed.length)+'%"></i></div></section>'+
     '<div class="rows">'+rows+'</div>'+
     '<button class="btn primary wide" data-act="mix">Gemischt üben: 10 Fragen aus allen Kapiteln</button>'+
-    '<p><small>Der Fortschritt wird nur auf diesem Gerät gespeichert.</small></p>';
+    '<p><small>Der Fortschritt wird nur auf diesem Gerät gespeichert.</small></p>'+
+    (STORE_OK?'':'<p class="box"><small>Dieser Browser erlaubt kein Speichern. Die Sterne bleiben nur bis zum Neuladen der Seite erhalten.</small></p>');
 }
 
 function chapterHTML(c){
