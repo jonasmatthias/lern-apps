@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "name": "Eigene Texte, Quizfragen, Lernkarten und Zeichnungen",
+      "author": "jonasmatthias (mit Claude erstellt)",
+      "license": "Code: MIT, Inhalte: CC BY 4.0",
+      "use": "Alle Kapitel, Zeitleiste, Steckbriefe, Werkzeuge, Ötzi-Steckbrief und die SVG-Zeichnungen",
+      "url": "https://github.com/jonasmatthias/lern-apps",
+      "note": "Die Texte sind eigene Formulierungen. Die Zeichnungen (Zeitleiste, Werkzeuge, Wanderungsweg) sind selbst gezeichnete Vektorgrafiken. Die Epochengrenzen folgen dem Schulheft. Inhalte von Claude können Fehler enthalten. Bitte vor dem Einsatz im Unterricht gegenlesen."
+    }
+  ]
+}
