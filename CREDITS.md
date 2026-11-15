@@ -27,6 +27,7 @@ Diese Sammlung wurde mit [Claude](https://claude.ai) (Anthropic) erstellt. Siehe
 | Höhlenmalerei in der Höhle von Lascaux, Geschichte-App | JoJan | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lascaux_015.jpg) |
 | Faustkeile aus Feuerstein (Abbildung), Geschichte-App | Wellcome Collection (Wellcome Library, London) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acheulian_bifacial_tools_(hand-axes)_Wellcome_M0015373.jpg) |
 | Feuersteinklinge (Neolithic Flint Knife, FindID 596518), Geschichte-App | Martin Foreman, North Lincolnshire Museum | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neolithic_Flint_Knife_(FindID_596518).jpg) |
+| Steinbeil mit Holzschaft (Tafel XLVIII, Abbildung 441), Geschichte-App | Wellcome Collection (Wellcome Library, London) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neolithic_hafted_stone_axe._Wellcome_M0015184.jpg) |
 
 Alle Fotos der Geschichts-App wurden auf 800 px verkleinert und ohne Metadaten gespeichert.
 
