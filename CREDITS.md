@@ -23,6 +23,10 @@ Diese Sammlung wurde mit [Claude](https://claude.ai) (Anthropic) erstellt. Siehe
 | Mahlstein mit Läufer, Geschichte-App | Benutzer 고려 (Eigenes Werk laut Commons) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saddle_Quern_and_Milling_Stone.jpg) |
 | Nachbau eines jungsteinzeitlichen Hauses (Asparn an der Zaya), Geschichte-App | Wolfgang Glock | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Asparn_Zaya_Jungsteinzeithaus.JPG) |
 | Ausgrabung in Colchester (kleiner Fund), Geschichte-App | Tabitha Lawrence, Colchester Archaeological Trust | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Archaeologist_excavating_a_small_find_at_86_Lexden_Road,_Colchester,_Essex,_January_2023.jpg) |
+| Keilschrift-Tontafel in akkadischer Sprache, Geschichte-App | Original author unknown; Übersetzungshilfe Manuel Molina | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg) |
+| Höhlenmalerei in der Höhle von Lascaux, Geschichte-App | JoJan | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lascaux_015.jpg) |
+| Faustkeile aus Feuerstein (Abbildung), Geschichte-App | Wellcome Collection (Wellcome Library, London) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acheulian_bifacial_tools_(hand-axes)_Wellcome_M0015373.jpg) |
+| Feuersteinklinge (Neolithic Flint Knife, FindID 596518), Geschichte-App | Martin Foreman, North Lincolnshire Museum | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neolithic_Flint_Knife_(FindID_596518).jpg) |
 
 Alle Fotos der Geschichts-App wurden auf 800 px verkleinert und ohne Metadaten gespeichert.
 
