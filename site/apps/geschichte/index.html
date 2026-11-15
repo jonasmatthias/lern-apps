@@ -80,6 +80,7 @@ figure{margin:14px 0;background:var(--paper2);border:1.5px solid var(--line);bor
 figure img{display:block;width:100%;height:auto;border-radius:10px}
 figure img.tall{width:auto;max-height:420px;margin:0 auto;object-fit:contain}
 figcaption{font-size:13.5px;color:var(--ink2);margin-top:8px;line-height:1.4}
+.fn{display:inline-block;font-size:13px;line-height:1.3;color:var(--ink2);border:1px dashed var(--ink2);border-radius:6px;padding:0 6px;margin:0 2px}
 svg.tl{display:block;width:100%;height:auto;margin:12px 0 4px}
 .ep-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
 .ep-btn{border:2px solid var(--ink);border-left:12px solid var(--c);border-radius:12px;background:var(--paper);padding:10px;min-height:52px;font-weight:700;text-align:left}
@@ -175,13 +176,13 @@ var TOOLS=[
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M20 62C10 46 22 14 42 14c18 0 26 18 20 36-5 14-30 20-42 12z" fill="#c9bfae" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 44l12-10M42 58l12-16M26 54l10-6" stroke="#3a2a1b" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>'},
   {n:'Feuersteinmesser',t:'Jungsteinzeit',f:'Eine scharfe Klinge aus Feuerstein, in einen Griff aus Holz geklemmt oder geklebt. Zum Schneiden von Fleisch, Fell und Pflanzen.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 58L50 26l6 6L14 64z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M50 26l10-8 4 5-9 9z" fill="#7a5a3a" stroke="#3a2a1b" stroke-width="2"/></svg>'},
-  {n:'Pfeile mit Schaft',t:'Ende der Altsteinzeit bis Jungsteinzeit',f:'Ein Holzschaft mit einer Spitze aus Feuerstein, am Ende mit Federn. Abgeschossen mit dem Bogen, vor allem zur Jagd.',
+  {n:'Pfeile mit Schaft',t:'Jungsteinzeit',f:'Ein Holzschaft mit einer Spitze aus Feuerstein, am Ende mit Federn. Abgeschossen mit dem Bogen, vor allem zur Jagd.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 70L58 22" stroke="#7a5a3a" stroke-width="3.5" stroke-linecap="round"/><path d="M58 22l-12 2 10 10z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2" stroke-linejoin="round"/><path d="M10 70l-1-11 11 1zM14 64l-7 2 2-7z" fill="#e7dcc4" stroke="#3a2a1b" stroke-width="1.5"/></svg>'},
   {n:'Steinbeil',t:'Jungsteinzeit',f:'Ein geschliffener Stein, an einem Holzstiel festgebunden. Zum Fällen von Bäumen und Zerkleinern von Holz.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 12L70 40 48 64 22 46z" fill="#9b9384" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 52L14 70" stroke="#7a5a3a" stroke-width="7" stroke-linecap="round"/><path d="M26 50l8 8" stroke="#c9a46a" stroke-width="3"/></svg>'},
   {n:'Feuersteinbohrer',t:'Jungsteinzeit',f:'Eine kleine, spitze Klinge aus Feuerstein am Holzstab. Damit bohrte man Löcher, zum Beispiel in Holz oder Knochen.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 10v40" stroke="#7a5a3a" stroke-width="8" stroke-linecap="round"/><path d="M33 48L40 70L47 48z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2" stroke-linejoin="round"/></svg>'},
-  {n:'Beil mit Kupferklinge',t:'Kupferzeit / frühe Bronzezeit',f:'Die Klinge ist aus Kupfer, der Griff aus Holz. Kupfer lässt sich einschmelzen und neu gießen. Zum Fällen von Bäumen und Bearbeiten von Holz.',
+  {n:'Beil mit Kupferklinge',t:'frühe Bronzezeit',f:'Die Klinge ist aus Kupfer, der Griff aus Holz. Kupfer lässt sich einschmelzen und neu gießen. Zum Fällen von Bäumen und Bearbeiten von Holz.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 66L50 30" stroke="#7a5a3a" stroke-width="5" stroke-linecap="round"/><path d="M46 22h16l8 10-8 8-14-4z" fill="#d07a4a" stroke="#3a2a1b" stroke-width="2.2" stroke-linejoin="round"/></svg>'},
   {n:'Messer aus Bronze',t:'Bronzezeit',f:'Eine gegossene Klinge aus Bronze mit Griff. Zum Schneiden und Schaben, auch beim Verarbeiten von Fellen.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 60L62 22l4 6-52 40z" fill="#d9a441" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M62 22l4-4 6 4-4 6z" fill="#7a5a3a" stroke="#3a2a1b" stroke-width="2"/></svg>'},
@@ -189,6 +190,7 @@ var TOOLS=[
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M22 12L40 60M58 12L40 60" stroke="#6b6b6b" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="40" cy="60" r="4" fill="#6b6b6b"/></svg>'}
 ];
 
+function ANHANG_HTML(){return "<p>Die Angaben in der App folgen dem Unterrichtsheft und den Arbeitsblättern. Wo der heutige Forschungsstand davon abweicht oder genauer ist, steht es hier. Im Text ist das mit dem Hinweis „Stand der Forschung: siehe Anhang“ markiert.</p><p><small>Stand: November 2026. Die Forschung entwickelt sich weiter. Die Zahlen sind Richtwerte („etwa“).</small></p><div class=\"box\" style=\"--c:#c9d4e6\"><b>Zeitleiste und Epochen</b><p><strong>Heft:</strong> Urgeschichte 2 Mio. bis 1000 v. Chr., Antike bis 500 n. Chr., Mittelalter bis 1500 n. Chr., Neuzeit bis heute.</p><p><strong>Forschung:</strong> Die Grenzen sind eine Vereinbarung des Heftes. Andere Lehrwerke ziehen sie anders, zum Beispiel wird das Ende der Urgeschichte oft mit der Schrift verbunden. Schrift entstand in Mesopotamien schon um 3300 v. Chr., in Mitteleuropa viel später.</p><p><small>Quelle: de.wikipedia.org (Keilschrift)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Menschenarten: Zeiträume</b><p><strong>Heft:</strong> Die Jahreszahlen der Steckbriefe (siehe Menschenarten).</p><p><strong>Forschung:</strong> Die Zeiträume sind Richtwerte. Der Vormensch (Australopithecus) lebte je nach Art zwischen etwa 4,4 und 2 Mio. Jahren. Homo erectus endete nach heutigem Stand eher bei etwa 110 000 bis 140 000 Jahren. Der moderne Mensch entstand vor etwa 300 000 Jahren in Afrika.</p><p><small>Quelle: humanorigins.si.edu (Smithsonian Human Origins)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Vormensch: Werkzeuge</b><p><strong>Heft:</strong> Einfache Werkzeuge.</p><p><strong>Forschung:</strong> Umstritten. Die ältesten Steinwerkzeuge (etwa 3,3 Mio. Jahre) sind älter als die Gattung Homo, und ihre Hersteller sind nicht sicher bekannt. Ob Australopithecinen sie herstellten, ist offen.</p><p><small>Quelle: nature.com/articles/nature14464 (Lomekwi 3) · nhm.ac.uk (Homo habilis: early maker of stone tools)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Vormensch: Ernährung</b><p><strong>Heft:</strong> Pflanzen und Fleisch.</p><p><strong>Forschung:</strong> Überwiegend pflanzlich (Blätter, Früchte, Samen, Wurzeln, Nüsse), dazu Insekten. Fleisch spielte eine geringere Rolle.</p><p><small>Quelle: humanorigins.si.edu (Australopithecus afarensis)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Frühmensch: Werkzeuge</b><p><strong>Heft:</strong> Einfache Werkzeuge und einfache sprachliche Laute.</p><p><strong>Forschung:</strong> Homo habilis gilt als einer der frühesten Werkzeugmacher. Die Oldowan-Werkzeuge werden etwa auf 2,6 Mio. Jahre datiert. Die ältesten Steinwerkzeuge sind aber älter, und ob Homo habilis der erste Werkzeugmacher war, ist nicht sicher. Über Sprache lässt sich aus Knochen nur wenig sagen.</p><p><small>Quelle: nhm.ac.uk (Homo habilis) · humanorigins.si.edu (Homo habilis)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Urmensch: Ende und Verbreitung</b><p><strong>Heft:</strong> Vor 2 Mio. bis 40 000 Jahren; zuerst in Afrika, dann in Europa und Asien.</p><p><strong>Forschung:</strong> Beginn um 1,9 Mio. Jahre und die Ausbreitung nach Asien sind gut belegt, zum Beispiel Dmanisi (Georgien), China und Indonesien. Das Ende liegt nach heutigem Stand eher bei etwa 110 000 bis 140 000 Jahren. Ob Homo erectus Europa erreichte, ist nicht sicher.</p><p><small>Quelle: humanorigins.si.edu (Homo erectus)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Neandertaler: Zeit und Ort</b><p><strong>Heft:</strong> Vor etwa 130 000 bis 40 000 Jahren; zuerst Afrika, dann Europa und Asien.</p><p><strong>Forschung:</strong> Neandertaler lebten in Europa und Westasien. Afrika gehörte nicht zu ihrem Verbreitungsgebiet. Die Entwicklung zu dieser Art reicht bis etwa 400 000 Jahre zurück. Ob sie sprechen konnten, ist umstritten.</p><p><small>Quelle: humanorigins.si.edu (Neandertaler)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Neandertaler: Ernährung</b><p><strong>Heft:</strong> Im Heft mit Fragezeichen offen gelassen.</p><p><strong>Forschung:</strong> Fleisch großer Tiere (zum Beispiel Mammut, Wisent, Hirsch) und Pflanzen. Die Pflanzenkost ist nur indirekt belegt.</p><p><small>Quelle: humanorigins.si.edu (Überblick zu Neandertalern)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jetztmensch: Ausbreitung</b><p><strong>Heft:</strong> Vor etwa 100 000 Jahren weltweit.</p><p><strong>Forschung:</strong> Der moderne Mensch entstand vor etwa 300 000 Jahren in Afrika. Die große Auswanderung aus Afrika erfolgte nach heutiger Forschung vor etwa 70 000 bis 60 000 Jahren. Einzelne Spuren außerhalb Afrikas sind älter.</p><p><small>Quelle: humanorigins.si.edu (Homo sapiens) · shh.mpg.de/742617/human-dispersals-africa</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Wanderung: Daten aus Aufgabe 3</b><p><strong>Heft:</strong> Europa vor 40 000 Jahren, Asien vor 35 000 bis 25 000, Australien vor 40 000, Nordamerika vor 11 000 (Beringstraße vor etwa 18 000), Südamerika ohne Datum.</p><p><strong>Forschung:</strong> Asien wurde früher erreicht, vor etwa 70 000 bis 50 000 Jahren. Australien schon vor mehr als 50 000 Jahren, Europa etwa vor 45 000 bis 40 000 Jahren. Für Nordamerika nennt die Forschung heute etwa 25 000 bis 16 000 Jahre, der genaue Zeitpunkt ist umstritten. Für Südamerika etwa 15 000 Jahre, auch dieses Datum ist umstritten.</p><p><small>Quelle: shh.mpg.de/742617/human-dispersals-africa · news.uoregon.edu (Erlandson) · nationalgeographic.com (Monte Verde)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Beginn</b><p><strong>Heft:</strong> Um 9000 bis 8000 v. Chr.</p><p><strong>Forschung:</strong> Im Vorderen Orient begann die Jungsteinzeit (Präkeramisches Neolithikum A) nach Kalibrierung etwa 9500 bis 8800 v. Chr. In Mitteleuropa setzte sie um 5500 v. Chr. ein.</p><p><small>Quelle: de.wikipedia.org (Präkeramisches Neolithikum A)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Milch und Käse</b><p><strong>Heft:</strong> Käse wurde selbst hergestellt, dazu Milch, Brot und Fleisch.</p><p><strong>Forschung:</strong> Milchreste in Keramik aus der Zeit um 5500 v. Chr. (etwa 7400 Jahre alt) zeigen, dass Milch genutzt wurde. Dass schon früh Käse hergestellt wurde, ist nicht sicher belegt.</p><p><small>Quelle: sci.news (Casanova u. a., PNAS 2022)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Mäuse und Ratten</b><p><strong>Heft:</strong> Mäuse und Ratten fraßen Vorräte und verbreiteten Krankheiten.</p><p><strong>Forschung:</strong> Hausmäuse sind in Europa seit der frühen Jungsteinzeit belegt. Hausratten kamen erst zur Römerzeit und später nach Europa, Wanderratten erst im 18. Jahrhundert. Ratten im Dorf der Jungsteinzeit sind also nicht belegt.</p><p><small>Quelle: archaeologie-online.de (Hausratte besiedelte Europa mindestens zweimal)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Überfälle</b><p><strong>Heft:</strong> Nomaden plünderten die Dörfer.</p><p><strong>Forschung:</strong> Gewalt zwischen Gruppen ist belegt, zum Beispiel in Talheim bei Heilbronn (um 5000 v. Chr., Massengrab mit etwa 34 Toten). Die Motive sind umstritten. Dass dabei Vorräte geraubt wurden, ist nicht belegt.</p><p><small>Quelle: stadtarchiv.heilbronn.de (Massengrab Talheim)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Haustiere</b><p><strong>Heft:</strong> Schaf, Ziege, Rind und Schwein.</p><p><strong>Forschung:</strong> Diese Tiere waren die ersten Nutztiere der Bauern. Der Hund wurde viel früher gezähmt: älteste Funde sind etwa 15 800 Jahre alt (Türkei) und etwa 14 300 Jahre alt (England).</p><p><small>Quelle: lmu.de (Pressemitteilung zu den ältesten Hunde-DNA)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Altsteinzeit: Lagerplätze</b><p><strong>Heft:</strong> Nahe Wasser und Wald, häufig unter Felsen oder im Sand; einfache Behausung aus Fellen, Zweigen und Stöcken.</p><p><strong>Forschung:</strong> Felsdächer waren häufig. Höhlen wurden seltener genutzt, sind aber besser erhalten und deshalb in der Forschung überrepräsentiert. Es gab auch offene Lagerplätze mit zeltartigen Bauten, zum Beispiel Gönnersdorf am Rhein. In Osteuropa bauten Menschen Hütten aus Mammutknochen.</p><p><small>Quelle: de.wikipedia.org (Gönnersdorf) · earth.com (Mammutknochen als Baumaterial)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Altsteinzeit: Jagd und Sammeln</b><p><strong>Heft:</strong> Waldelefanten, Wollnashörner, Pferde und Hirsche; Wildfrüchte, Wurzeln, Eier, Bienenhonig; Fische; Wasser.</p><p><strong>Forschung:</strong> Pferd, Rentier und Hirsch sind an vielen Fundplätzen belegt. Mammutjagd ist an einigen Plätzen belegt, an anderen nicht. Pflanzenkost war wichtig. Honig ist nur indirekt belegt, etwa durch Felsbilder mit Bienen. Bienenwachs in Keramik gibt es erst in der Jungsteinzeit.</p><p><small>Quelle: phys.org (2015, Honig und frühe Bauern) · nzz.ch (Palaeodiät)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Altsteinzeit: Speere</b><p><strong>Heft:</strong> Speere als Jagdwaffe.</p><p><strong>Forschung:</strong> Die ältesten bekannten Holzspeere stammen aus Schöningen in Niedersachsen, etwa 200 000 bis 300 000 Jahre alt (2025 neu datiert). Steinspitzen sind später belegt, aber älter als früher angenommen.</p><p><small>Quelle: wissenschaft.de (Älteste Holzspeere der Welt neu datiert)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Ötzi: Größe und Gewicht</b><p><strong>Heft:</strong> Ca. 154 cm, ca. 50 kg, etwa 45 Jahre alt.</p><p><strong>Forschung:</strong> In anderen Darstellungen wird die Körpergröße oft mit etwa 160 cm angegeben. Die Angaben sind Schätzungen aus der Untersuchung der Mumie.</p><p><small>Quelle: iceman.it (Presseinformationen des Südtiroler Archäologiemuseums)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Ötzi: Fundort und Zeit</b><p><strong>Heft:</strong> Ötztal in den Österreichischen Alpen; Jungsteinzeit.</p><p><strong>Forschung:</strong> Ötzi wurde 1991 am Similaun in den Ötztaler Alpen gefunden, an der Grenze zwischen Österreich und Italien. Heute liegt die Mumie im Südtiroler Archäologiemuseum in Bozen (Südtirol). Das Museum ordnet ihn der Kupferzeit zu, dem Übergang von der Jungsteinzeit zur Bronzezeit.</p><p><small>Quelle: iceman.it (Presseinformationen)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Pfeile mit Schaft</b><p><strong>Heft:</strong> Jungsteinzeit.</p><p><strong>Forschung:</strong> Ältere Pfeile sind belegt: Die Stellmoor-Pfeile stammen aus der Zeit um 10 000 v. Chr., also vom Ende der Altsteinzeit. In Südafrika gibt es Pfeilspitzen von etwa 64 000 Jahren, in Europa Hinweise auf Pfeil und Bogen von etwa 54 000 Jahren.</p><p><small>Quelle: de.wikipedia.org (Geschichte des Bogens in Europa) · wissenschaft.de (Pfeil und Bogen schon vor 54 000 Jahren)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Beil mit Kupferklinge</b><p><strong>Heft:</strong> Frühe Bronzezeit.</p><p><strong>Forschung:</strong> Beile mit Kupferklinge gehören in die Kupferzeit, den Übergang zur Bronzezeit.</p><p><small>Quelle: iceman.it (Presseinformationen)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Zange aus Eisen</b><p><strong>Heft:</strong> Eisenzeit.</p><p><strong>Forschung:</strong> Die Zuordnung ist plausibel. Einen konkreten Beleg für eiserne Zangen dieser Art konnte die Recherche nicht finden.</p><p><small>Quelle: nhm.at (Frühe Eisenzeit)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Überreste</b><p><strong>Heft:</strong> Dinge, die meist unabsichtlich zurückgelassen wurden. Keine schriftlichen Dokumente, sondern Objekte.</p><p><strong>Forschung:</strong> In der Geschichtswissenschaft zählen auch Urkunden, Akten und Briefe zu den Überresten. In der Schule werden Überreste oft als Sachquellen (Gegenstände) behandelt.</p><p><small>Quelle: de.wikipedia.org (Quelle, Geschichtswissenschaft) · histadfontes02.uzh.ch (Brandt, Quellentypologie)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Anzahl der Quellenarten</b><p><strong>Heft:</strong> Vier Quellenarten: Text-, Bild-, Gegenstands- oder Sachquellen und mündliche Quellen.</p><p><strong>Forschung:</strong> Die Zahl hängt vom Schema ab. Vier Grundkategorien sind verbreitet. Schulmaterial zählt oft fünf (mit Ton- oder Filmquellen), andere Systeme sechs.</p><p><small>Quelle: de.wikipedia.org (Quelle) · friedrich-verlag.de · simpleclub.com (Geschichte: Quellen)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Darstellung oder Quelle</b><p><strong>Heft:</strong> Darstellungen sind später geschriebene Texte, zum Beispiel ein Geschichtsbuch.</p><p><strong>Forschung:</strong> Ob ein Text Quelle oder Darstellung ist, hängt von Entstehungszeit und Frage ab. Ein Buch von 1980 über Karl den Großen ist eine Darstellung über Karl, aber eine Quelle für die Zeit um 1980.</p><p><small>Quelle: histadfontes02.uzh.ch (Brandt, Quellentypologie)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Bebel-Zitat</b><p><strong>Heft:</strong> Zitat von August Bebel (1840–1913).</p><p><strong>Forschung:</strong> Für diesen Satz wurde kein Beleg gefunden. Bebels bekanntes Buch über die Frau erschien 1879 als „Die Frau und der Sozialismus“. Eine Ausgabe von 1883 trug einen ähnlichen Titel, der Inhalt passt aber nicht zu dem Satz. Auch eine Zuschreibung an Helmut Kohl ist nicht bestätigt.</p><p><small>Quelle: onlinebooks.library.upenn.edu (Bebel) · projekt-gutenberg.org (Die Frau und der Sozialismus)</small></p></div>";}
 var CH=[
 /* 1 */
 {id:'zeit',title:'Zeitleiste',icon:'⏳',color:'#ffad33',desc:'Die vier Epochen von der Urgeschichte bis heute',
@@ -232,7 +234,7 @@ var CH=[
  '<p>Wer Geschichte lernt, entwickelt ein <b>Geschichtsbewusstsein</b>. Man versteht, wie die Vergangenheit unser Leben heute beeinflusst. Geschichte ist wie eine Brücke zwischen früher und heute: Sie zeigt, woher unsere Traditionen kommen, und sie hilft, andere Kulturen zu respektieren.</p>'+
  '<h3>Was man in Geschichte lernt</h3>'+
  '<ul><li>wichtige Ereignisse und ihre Folgen</li><li>Entdeckungen und Erfindungen, die das Leben verändert haben</li><li>wie Menschen früher gelebt, gedacht und die Welt beeinflusst haben</li><li>wie sich die Welt bis heute verändert hat</li></ul>'+
- '<div class="box" style="--c:#ff9cc0"><b>Hinweis</b>Wer die Vergangenheit kennt, kann die Gegenwart besser verstehen.</div>',
+ '<div class="box" style="--c:#ff9cc0"><b>Zitat laut Arbeitsblatt</b>August Bebel (1840–1913) wird dieser Satz zugeschrieben: „Nur wer die Vergangenheit kennt, kann die Gegenwart verstehen und die Zukunft gestalten.“ <span class="fn">Stand der Forschung: ein Beleg wurde nicht gefunden, siehe Anhang</span></div>',
  quiz:[
   TF('Geschichte beschäftigt sich nur mit Königen und Kriegen.',false,'Geschichte erforscht auch Alltag, Familien, Arbeit, Essen und Werkzeuge.'),
   MC('Was ist die Aufgabe der Geschichtswissenschaft?',['Die Zukunft vorhersagen','Die Vergangenheit erforschen und erklären','Nur Jahreszahlen auswendig lernen','Die Gegenwart verändern'],1,'Geschichte fragt, was war, wie es war und warum es so war.'),
@@ -261,7 +263,7 @@ var CH=[
  '<ul><li>Wer hat sie gemacht?</li><li>Wann und wo ist sie entstanden?</li><li>Warum wurde sie gemacht, und für wen?</li><li>Was fehlt vielleicht?</li></ul>'+
  '<h3>Überreste</h3>'+
  '<p>Überreste sind Gegenstände, die sich aus früheren Zeiten bis heute erhalten haben. Meist hat man sie nicht absichtlich für die Nachwelt zurückgelassen. Beispiele sind Ruinen, Werkzeuge oder Knochen.</p>'+
- '<p>Überreste sind meist Dinge aus früheren Zeiten, zum Beispiel Werkzeuge, Münzen oder Ruinen. Trotzdem helfen sie uns, den Alltag und die Kultur früherer Zeiten zu verstehen, auch wenn keine Briefe oder Bilder erhalten sind.</p>'+
+ '<p>Überreste sind Objekte, keine schriftlichen Dokumente. <span class="fn">Stand der Forschung: siehe Anhang</span> Trotzdem helfen sie uns, den Alltag und die Kultur früherer Zeiten zu verstehen, auch wenn keine Briefe oder Bilder erhalten sind.</p>'+
  '<h3>Darstellungen im Geschichtsbuch</h3>'+
  '<p>Historikerinnen und Historiker werten Quellen aus und schreiben darüber Berichte und Erklärungen. Diese Texte landen später in Geschichtsbüchern. Die meisten Texte in unserem Geschichtsbuch sind deshalb Darstellungen, die sich auf Quellen stützen.</p>'+
  '<div class="box" style="--c:#86cdf5"><b>Merke</b>Ein einzelnes Foto oder ein einzelner Fund zeigt nur einen kleinen Ausschnitt. Deshalb braucht man viele Quellen.</div>',
@@ -276,7 +278,7 @@ var CH=[
   MC('Was sind Überreste?',['Texte, die absichtlich für die Nachwelt geschrieben wurden','Gegenstände, die sich aus früheren Zeiten erhalten haben','Bücher aus der Gegenwart','Lieder, die niemand aufgeschrieben hat'],1,'Überreste sind Gegenstände aus früheren Zeiten. Sie sind meist unabsichtlich erhalten geblieben.'),
   TF('Überreste sind meist absichtlich für spätere Zeiten hinterlassen worden.',false,'Die meisten Überreste sind unabsichtlich erhalten geblieben, etwa eine Ruine oder ein verlorenes Werkzeug.'),
   TF('Die meisten Texte in einem Geschichtsbuch sind Darstellungen.',true,'Sie wurden später geschrieben und stützen sich auf Quellen aus der Zeit selbst.'),
-  TF('Oft unterscheidet man vier Hauptarten von Quellen.',true,'Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle. Je nach Lehrbuch gibt es auch andere Einteilungen.')
+  TF('Man unterscheidet vier Quellenarten.',true,'Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle. Andere Einteilungen zählen mehr, siehe Anhang.')
  ]},
 
 /* 4 */
@@ -293,7 +295,7 @@ var CH=[
   MC('Eine mittelalterliche Miniatur aus dem Jahr 1300 gehört zur …',['Antike','Mittelalter','Neuzeit','Urgeschichte'],1,'Das Jahr 1300 n. Chr. liegt im Mittelalter.'),
   TF('Eine Bildquelle ist immer eine Textquelle.',false,'Ein Bild ist eine Bildquelle. Eine Textquelle ist ein schriftliches Zeugnis.'),
   MC('Welche Quelle ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Ein Gegenstand aus der Vergangenheit ist eine Sachquelle.'),
-  TF('Es gibt mehrere Quellenarten, zum Beispiel Bild-, Text- und Sachquellen.',true,'Je nach Lehrbuch wird die Einteilung etwas anders gezählt. Oft genannt werden Text-, Bild-, Sach- und mündliche Quellen.'),
+  TF('Es gibt fünf verschiedene Quellenarten.',false,'Im Unterricht unterscheidet man vier Quellenarten. Andere Einteilungen zählen fünf oder mehr, siehe Anhang.'),
   TF('Ein Überrest ist immer ein schriftliches Dokument.',false,'Überreste sind Gegenstände, zum Beispiel Werkzeuge oder Knochen. Schriftliche Dokumente sind Textquellen.')
  ]},
 
@@ -304,57 +306,57 @@ var CH=[
  '<details open><summary>Vormensch (Australopithecus)</summary><div class="det">'+
  '<figure><img src="img/lucy-rekonstruktion.jpg" alt="Gesichtsrekonstruktion des Vormenschen Lucy" loading="lazy"><figcaption>Gesichtsrekonstruktion von „Lucy“, einem Vormenschen. Bild: Cicero Moraes, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Zeit und Ort</th><td>vor etwa 4 bis 2 Mio. Jahren, vor allem in Afrika</td></tr>'+
- '<tr><th>Größe</th><td>etwa 1 bis 1,5 m</td></tr>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 4,5 bis 1 Mio. Jahren, in Afrika</td></tr>'+
+ '<tr><th>Größe</th><td>etwa 100 bis 150 cm</td></tr>'+
  '<tr><th>Gehirn</th><td>klein, etwa 400 bis 500 cm³</td></tr>'+
- '<tr><th>Fähigkeiten</th><td>Geht aufrecht auf zwei Beinen, klettert aber noch gern auf Bäume. Werkzeuge hat er wahrscheinlich kaum genutzt.</td></tr>'+
- '<tr><th>Ernährung</th><td>vor allem Pflanzen und Früchte, selten Fleisch</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Geht aufrecht auf zwei Beinen, klettert aber noch gern auf Bäume. Nutzt einfache Werkzeuge. <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Fleisch <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
  '</tbody></table></div></details>'+
  '<details><summary>Frühmensch (Homo habilis)</summary><div class="det">'+
  '<figure><img class="tall" src="img/homo-habilis-schaedel.jpg" alt="Nachbildung des Schädels KNM-ER 1813 (Homo habilis)" loading="lazy"><figcaption>Nachbildung des Schädels KNM-ER 1813 (Homo habilis), gefunden am Koobi Fora in Kenia. Bild: José-Manuel Benito Álvarez, gemeinfrei, über Wikimedia Commons.</figcaption></figure>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Zeit und Ort</th><td>vor etwa 2,4 bis 1,4 Mio. Jahren, in Ostafrika</td></tr>'+
- '<tr><th>Größe</th><td>etwa 1,1 bis 1,4 m</td></tr>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 2,4 bis 1,5 Mio. Jahren, in Afrika</td></tr>'+
+ '<tr><th>Größe</th><td>etwa 100 bis 145 cm</td></tr>'+
  '<tr><th>Gehirn</th><td>größer als beim Vormenschen, etwa 500 bis 700 cm³</td></tr>'+
- '<tr><th>Fähigkeiten</th><td>Gehört zu den ersten Steinwerkzeug-Machern. Er stellte scharfe Steinsplitter zum Schneiden her.</td></tr>'+
- '<tr><th>Ernährung</th><td>Pflanzen, Früchte und Fleisch, das er teils von Tierresten sammelte</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Nutzt einfache Werkzeuge aus Stein und hat einfache sprachliche Laute. <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Tiere</td></tr>'+
  '</tbody></table></div></details>'+
  '<details><summary>Urmensch (Homo erectus)</summary><div class="det">'+
  '<figure><img class="tall" src="img/homo-erectus-rekonstruktion.jpg" alt="Zeichnerische Rekonstruktion des Kopfes eines Homo erectus" loading="lazy"><figcaption>Zeichnerische Rekonstruktion des Kopfes eines Homo erectus. Bild: Tales from the Workshop, CC0, über Wikimedia Commons.</figcaption></figure>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Zeit und Ort</th><td>vor etwa 1,9 Mio. bis etwa 110 000 Jahren, zuerst in Afrika, später vor allem in Asien</td></tr>'+
- '<tr><th>Größe</th><td>etwa 1,6 bis 1,8 m</td></tr>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 2 Mio. bis 40 000 Jahren, zuerst in Afrika, dann in Europa und Asien <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
+ '<tr><th>Größe</th><td>160 bis 180 cm</td></tr>'+
  '<tr><th>Gehirn</th><td>etwa 900 bis 1100 cm³</td></tr>'+
- '<tr><th>Fähigkeiten</th><td>Stellte Faustkeile her und nutzte das Feuer. Er wanderte weit umher.</td></tr>'+
- '<tr><th>Ernährung</th><td>Pflanzen und Fleisch, das er jagte oder bei Tieren fand</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Nutzte Feuer, einfache Steinwerkzeuge und einfache Sprache. Er wanderte weit umher.</td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Tiere</td></tr>'+
  '</tbody></table></div></details>'+
  '<details><summary>Neandertaler</summary><div class="det">'+
  '<figure><img src="img/neandertaler-schaedel.jpg" alt="Schädel eines Neandertalers" loading="lazy"><figcaption>Schädel eines Neandertalers aus Le Moustier (Frankreich), ausgestellt im Neuen Museum Berlin. Foto: Gary Todd, CC0, über Wikimedia Commons.</figcaption></figure>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Zeit und Ort</th><td>vor etwa 400 000 bis 40 000 Jahren, in Europa und Westasien</td></tr>'+
- '<tr><th>Größe</th><td>etwa 1,55 bis 1,70 m, kräftiger Körperbau</td></tr>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 130 000 bis 40 000 Jahren, in Europa und Westasien <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
+ '<tr><th>Größe</th><td>etwa 160 cm, kräftiger Körperbau</td></tr>'+
  '<tr><th>Gehirn</th><td>sehr groß, etwa 1200 bis 1700 cm³</td></tr>'+
- '<tr><th>Fähigkeiten</th><td>Steinwerkzeuge mit scharfen Kanten, Holzspeere, Feuer. Sie bestatteten teilweise ihre Toten.</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Stellen Steinwerkzeuge und Waffen her, denken und sprechen. Sie nutzen Feuer und bestatten teilweise ihre Toten. <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
  '<tr><th>Ernährung</th><td>vor allem Fleisch großer Tiere wie Mammut, Wisent und Hirsch, dazu Pflanzen</td></tr>'+
  '</tbody></table></div></details>'+
  '<details><summary>Jetztmensch (Homo sapiens)</summary><div class="det">'+
  '<figure><img class="tall" src="img/homo-sapiens-schaedel.jpg" alt="Schädel eines modernen Menschen" loading="lazy"><figcaption>Schädel eines modernen Menschen (Homo sapiens), World Museum Liverpool. Foto: Rept0n1x, CC BY-SA 3.0, über Wikimedia Commons.</figcaption></figure>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Zeit und Ort</th><td>vor etwa 300 000 Jahren in Afrika (älteste Funde). Ab etwa 60 000 Jahren breitete er sich über die ganze Erde aus.</td></tr>'+
- '<tr><th>Größe</th><td>etwa 1,6 bis 1,8 m</td></tr>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 300 000 Jahren in Afrika. Vor etwa 100 000 Jahren breitete er sich über die ganze Welt aus. <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
+ '<tr><th>Größe</th><td>etwa 180 cm</td></tr>'+
  '<tr><th>Gehirn</th><td>etwa 1350 cm³</td></tr>'+
- '<tr><th>Fähigkeiten</th><td>Werkzeuge und Waffen aus Stein, Knochen und Holz, Nähnadeln, Kleidung, Schmuck und Höhlenmalereien</td></tr>'+
- '<tr><th>Ernährung</th><td>Allesfresser: Pflanzen, Früchte, Fleisch und Fisch</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Werkzeuge und Waffen herstellen, Häuser aus Holz bauen, außerdem Nähnadeln, Kleidung, Schmuck und Höhlenmalereien</td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Fleisch</td></tr>'+
  '</tbody></table></div></details>'+
  '<h3>Wie der Jetztmensch die Erde besiedelte</h3>'+
- '<p>Der Jetztmensch stammt aus Afrika. Von dort aus zog er über die ganze Erde. Die Jahreszahlen sind Schätzungen. Neue Funde verändern sie immer wieder.</p>'+
+ '<p>Der Jetztmensch stammt aus Afrika. Von dort aus zog er über die ganze Erde. Die Angaben folgen dem Unterrichtsheft (Aufgabe 3). Wo der heutige Forschungsstand abweicht, steht es im Anhang. Die Jahreszahlen sind Schätzungen.</p>'+
  '<ol class="wege">'+
  '<li><b>Afrika:</b> Der Jetztmensch entsteht, vor etwa 300 000 Jahren.</li>'+
- '<li><b>Asien:</b> Über den Nahen Osten zieht er vor etwa 70 000 bis 50 000 Jahren nach Asien. Von dort geht es weiter nach Osten und Süden.</li>'+
- '<li><b>Europa:</b> Er kommt vor etwa 45 000 bis 40 000 Jahren an.</li>'+
- '<li><b>Australien:</b> Er erreicht den Kontinent vor mehr als 50 000 Jahren.</li>'+
- '<li><b>Nordamerika:</b> Über die Beringstraße, die in der Eiszeit eine Landbrücke war, vor etwa 25 000 bis 16 000 Jahren. Das genaue Datum ist umstritten.</li>'+
- '<li><b>Südamerika:</b> Von Nordamerika aus, vor etwa 15 000 Jahren. Das genaue Datum ist umstritten.</li>'+
+ '<li><b>Europa:</b> Er kommt vor etwa 40 000 Jahren an.</li>'+
+ '<li><b>Asien:</b> Von dort geht es weiter nach Osten und Süden, vor etwa 35 000 bis 25 000 Jahren. <span class="fn">Stand der Forschung: siehe Anhang</span></li>'+
+ '<li><b>Australien:</b> Er erreicht den Kontinent vor etwa 40 000 Jahren. <span class="fn">Stand der Forschung: siehe Anhang</span></li>'+
+ '<li><b>Nordamerika:</b> Nach dem Heft kam er vor etwa 11 000 Jahren dort an. Über die Beringstraße, die in der Eiszeit eine Landbrücke war, zog er vor etwa 18 000 Jahren. <span class="fn">Stand der Forschung: siehe Anhang</span></li>'+
+ '<li><b>Südamerika:</b> Von Nordamerika aus, im Heft ohne Datum. <span class="fn">Stand der Forschung: siehe Anhang</span></li>'+
  '</ol>',
  quiz:[
   MC('Welche Menschenart ist die älteste in dieser Reihe?',['Jetztmensch','Neandertaler','Urmensch','Vormensch'],3,'Der Vormensch lebte vor etwa 4 bis 2 Millionen Jahren und ist damit die älteste Art.'),
@@ -373,9 +375,9 @@ var CH=[
  lern:
  '<p>Die <b>Altsteinzeit</b> ist der älteste Teil der Urgeschichte. Sie reicht von den ersten Werkzeugen, die über zwei Millionen Jahre alt sind, bis etwa 10 000 v. Chr. Die Menschen lebten vom Jagen und Sammeln. Sie zogen umher, also waren sie <b>Nomaden</b>.</p>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Wohnen: Lagerplatz</th><td>In der Nähe von Wasser und Wald, unter Felsen oder in Höhlen, aber auch im Freien</td></tr>'+
+ '<tr><th>Wohnen: Lagerplatz</th><td>In der Nähe von Wasser und Wald, häufig unter Felsen, auch in Höhlen oder im Freien <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
  '<tr><th>Behausung</th><td>Einfache Zelte aus Fellen, Zweigen und Stangen</td></tr>'+
- '<tr><th>Ernährung</th><td>Jagd auf Pferde, Rentiere, Hirsche und Mammuts. Gesammelt wurden vor allem Wildfrüchte, Wurzeln und Nüsse. Dazu kamen Fische.</td></tr>'+
+ '<tr><th>Ernährung</th><td>Jagd auf Waldelefanten, Wollnashörner, Pferde und Hirsche. Gesammelt wurden Wildfrüchte, Wurzeln, Eier und Honig. Dazu kamen Fische und Wasser. <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
  '<tr><th>Werkzeuge und Waffen</th><td>Speere, Faustkeile, Bohrer und Hammersteine. Material: Holz, Stein, Tierknochen und Rentiergeweih</td></tr>'+
  '<tr><th>Kleidung</th><td>Felle, zum Beispiel vom Rentier</td></tr>'+
  '<tr><th>Siedlungsweise</th><td>Gruppen aus etwa 25 bis 30 Menschen zogen umher. Sie blieben so lange an einem Ort, wie die Umgebung sie ernähren konnte.</td></tr>'+
@@ -414,7 +416,7 @@ var CH=[
 /* 8 */
 {id:'jung',title:'Jungsteinzeit',icon:'🌾',color:'#bfe27a',desc:'Sesshaft werden, Ackerbau, Viehzucht und Dörfer',
  lern:
- '<p>Die <b>Jungsteinzeit</b> begann im Vorderen Orient um 9500 v. Chr. und in Mitteleuropa um 5500 v. Chr. Danach folgten die Metallzeiten.</p>'+
+ '<p>Die <b>Jungsteinzeit</b> begann im Vorderen Orient um 9000 bis 8000 v. Chr. und in Mitteleuropa um 5500 v. Chr. <span class="fn">Stand der Forschung: siehe Anhang</span> Danach folgten die Metallzeiten.</p>'+
  '<h3>Die Neolithische Revolution</h3>'+
  '<p>Bisher lebten die Menschen als Jäger und Sammler. Jetzt wurden sie <b>sesshaft</b>: Sie bauten Getreide an und hielten Tiere. Diesen großen Wandel nennt man die <b>Neolithische Revolution</b>.</p>'+
  '<table class="ztab c"><thead><tr><th>Altsteinzeit</th><th>Jungsteinzeit</th></tr></thead><tbody>'+
@@ -425,13 +427,13 @@ var CH=[
  '<h3>Leben im Dorf</h3>'+
  '<figure><img src="img/jungsteinzeit-haus.jpg" alt="Nachbau eines Hauses der Jungsteinzeit" loading="lazy"><figcaption>Nachbau eines jungsteinzeitlichen Hauses im Museum für Urgeschichte in Asparn an der Zaya (Niederösterreich). Foto: Wolfgang Glock, gemeinfrei (Public Domain), über Wikimedia Commons.</figcaption></figure>'+
  '<ul><li><b>Häuser</b> aus Holz, Stroh und Lehm, an festen Orten</li>'+
- '<li><b>Ernährung:</b> Getreide wie Einkorn, Emmer und Gerste. Dazu Milch sowie Fleisch von Schaf, Ziege, Rind und Schwein.</li>'+
+ '<li><b>Ernährung:</b> Getreide wie Einkorn, Emmer und Gerste. Dazu Milch, Käse und Fleisch von Schaf, Ziege, Rind und Schwein. <span class="fn">Stand der Forschung: siehe Anhang</span></li>'+
  '<li><b>Natur:</b> Wälder wurden gerodet, um Äcker und Holz zu gewinnen.</li></ul>'+
  '<h3>Getreide mahlen</h3>'+
  '<figure><img src="img/getreidemuehle.jpg" alt="Mahlstein mit Läufer zum Zerreiben von Getreide" loading="lazy"><figcaption>Mahlstein mit Läufer: So wurde Getreide zu Mehl zerrieben. Foto: Benutzer 고려, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
  '<p>Das Getreide wurde zwischen zwei Steinen zu Mehl zerrieben: unten ein größerer Mahlstein, oben ein kleinerer Läufer, mit dem man hin und her rieb.</p>'+
  '<div class="box" style="--c:#86cdf5"><b>Vorteile</b>Es gab mehr Vorräte, und man musste nicht mehr ständig weiterziehen.</div>'+
- '<div class="box" style="--c:#ff9cc0"><b>Nachteile</b>Mäuse fraßen die Vorräte und verbreiteten Krankheiten. Durch das enge Zusammenleben breiteten sich Krankheiten schnell aus. Andere Gruppen überfielen manchmal die Dörfer, und dabei starben Menschen.</div>',
+ '<div class="box" style="--c:#ff9cc0"><b>Nachteile</b>Mäuse und Ratten fraßen die Vorräte und verbreiteten Krankheiten. Durch das enge Zusammenleben breiteten sich Krankheiten schnell aus. Nomaden und andere Gruppen überfielen manchmal die Dörfer. <span class="fn">Stand der Forschung: siehe Anhang</span></div>',
  quiz:[
   MC('Wie nennt man den Übergang von der Jäger- und Sammlerzeit zu Ackerbau und Viehzucht?',['Industrielle Revolution','Neolithische Revolution','Französische Revolution','Digitale Revolution'],1,'Der Übergang heißt Neolithische Revolution.'),
   MC('Welche Tiere wurden in der Jungsteinzeit gehalten?',['Löwen und Elefanten','Schaf, Ziege, Rind und Schwein','Pinguine und Robben','Hühner und Kaninchen'],1,'Schaf, Ziege, Rind und Schwein waren die ersten Nutztiere der Bauern. Der Hund wurde noch früher gezähmt.'),
@@ -466,24 +468,24 @@ var CH=[
 /* 10 */
 {id:'oetzi',title:'Ötzi',icon:'🧊',color:'#7fb6ff',desc:'Der Steckbrief der Gletschermumie aus den Alpen',
  lern:
- '<p><b>Ötzi</b> ist eine Gletschermumie. Sein Körper lag mehr als 5000 Jahre im Eis und blieb dadurch fast vollständig erhalten. So wissen wir heute viel über das Leben in der Kupferzeit, einer Zeit zwischen Jungsteinzeit und Bronzezeit.</p>'+
+ '<p><b>Ötzi</b> ist eine Gletschermumie. Sein Körper lag mehr als 5000 Jahre im Eis und blieb dadurch fast vollständig erhalten. So wissen wir heute viel über das Leben in der späten Jungsteinzeit. <span class="fn">Stand der Forschung: siehe Anhang</span></p>'+
  '<table class="ztab"><tbody>'+
  '<tr><th>Name</th><td>Ötzi, nach dem Ötztal benannt</td></tr>'+
- '<tr><th>Größe</th><td>etwa 1,60 m</td></tr>'+
+ '<tr><th>Größe</th><td>ca. 154 cm <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
  '<tr><th>Gewicht</th><td>etwa 50 kg</td></tr>'+
  '<tr><th>Alter</th><td>etwa 45 Jahre, als er starb</td></tr>'+
  '<tr><th>Lebenszeit</th><td>um 3300 v. Chr., also vor etwa 5300 Jahren</td></tr>'+
- '<tr><th>Fundort</th><td>1991 in den Ötztaler Alpen, etwa 3200 m hoch, an der Grenze zwischen Österreich und Italien</td></tr>'+
+ '<tr><th>Fundort</th><td>1991 im Ötztal in den Österreichischen Alpen, etwa 3200 m hoch <span class="fn">Stand der Forschung: siehe Anhang</span></td></tr>'+
  '<tr><th>Tätowierungen</th><td>rund 60 Striche und Kreuze auf dem Körper</td></tr>'+
  '</tbody></table>'+
  '<h3>Kleidung</h3>'+
  '<figure><img class="tall" src="img/oetzi-kleidung-replik.jpg" alt="Nachbildung der Kleidung von Ötzi" loading="lazy"><figcaption>Nachbildung der Kleidung von Ötzi im Archeoparc in Österreich. Foto: Wolfgang Sauber, CC BY-SA 3.0, über Wikimedia Commons.</figcaption></figure>'+
- '<ul><li>Mütze aus Bärenfell</li><li>Mantel aus zusammengenähten Fellstreifen</li><li>Hose und Beinlinge aus Fell</li><li>Schuhe mit Sohle aus Bärenfell und Oberteil aus Hirschleder, innen mit Gras gefüttert gegen die Kälte</li></ul>'+
+ '<ul><li>Mütze aus Bärenfell</li><li>Mantel aus zusammengenähten Fellstreifen</li><li>Hose und Beinlinge aus Fell</li><li>Schuhe aus gegerbtem Hirschleder, innen mit Gras gefüttert gegen die Kälte</li></ul>'+
  '<h3>Ausrüstung</h3>'+
  '<figure><img src="img/kupferbeil-replik.jpg" alt="Nachbildung eines Kupferbeils mit Holzstiel" loading="lazy"><figcaption>Nachbildung von Ötzis Kupferbeil mit Holzstiel. Foto: Bullenwächter (Andreas Franzkowiak), CC BY 3.0 (wahlweise GFDL), über Wikimedia Commons.</figcaption></figure>'+
- '<ul><li>Kupferbeil mit Holzstiel</li><li>Dolch mit Feuersteinklinge</li><li>Bogen aus Eibenholz und ein Köcher mit Pfeilen</li><li>Birkenrindenbehälter mit glühender Glut, zum Feuermachen</li><li>Gürteltasche mit kleinen Werkzeugen</li></ul>'+
+ '<ul><li>Beil mit Kupferklinge und Holzstiel</li><li>Dolch mit Feuersteinklinge</li><li>Bogen aus Eibenholz und ein Köcher mit Pfeilen</li><li>Birkenrindenbehälter mit glühender Glut, zum Feuermachen</li><li>Gürteltasche mit kleinen Werkzeugen</li><li>Werkzeug zum Schärfen der Steinwerkzeuge</li></ul>'+
  '<h3>Letzte Mahlzeit</h3>'+
- '<p>Im Magen fand man Reste von Fladenbrot aus Einkorn sowie Fleisch von Steinbock und Rothirsch. Dazu kamen Pollen von Pflanzen.</p>'+
+ '<p>Im Magen fand man Reste von Brot aus Getreidemehl, das mit Steinen gemahlen wurde, dazu Fleisch von Rothirsch und Steinbock sowie Pflanzenpollen.</p>'+
  '<h3>Wie starb Ötzi?</h3>'+
  '<p>Man vermutet, dass Ötzi durch einen Pfeilschuss starb. 2001 entdeckte man die Spitze eines Pfeils in seiner Schulter. Ganz sicher ist das aber nicht.</p>',
  quiz:[
@@ -521,7 +523,8 @@ var CH=[
   ['Jetztmensch (Homo sapiens)','Die einzige heute lebende Menschenart. Er stammt aus Afrika.']
  ].map(function(c){return '<button class="fc" data-act="flip" aria-expanded="false"><span class="fq">'+esc(c[0])+'</span><span class="fa">'+esc(c[1])+'</span></button>';}).join('')+
  '</div>',
- quiz:null}
+ quiz:null},
+{id:'anhang',title:'Anhang: Stand der Forschung',icon:'\uD83D\uDD2C',color:'#c9d4e6',desc:'Wo das Heft und die Forschung auseinandergehen',lern:ANHANG_HTML(),quiz:null}
 ];
 
 /* ---------- Ansichten ---------- */
