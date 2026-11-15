@@ -163,7 +163,7 @@ function prep(q){
 
 /* ---------- Inhalte ---------- */
 var EPOCHS=[
-  {n:'Urgeschichte',d:'2 Mio. bis 1000 v. Chr.',c:'#c48a57',t:'Das ist die längste Epoche. Es gab noch keine Schrift. Wir wissen nur durch Funde wie Werkzeuge, Knochen und Gräber Bescheid. Beispiel: Ötzi lebte um 3300 v. Chr.'},
+  {n:'Urgeschichte',d:'2 Mio. bis 1000 v. Chr.',c:'#c48a57',t:'Das ist die längste Epoche. In Mitteleuropa gab es damals noch keine Schrift. Wir wissen nur durch Funde wie Werkzeuge, Knochen und Gräber Bescheid. Beispiel: Ötzi lebte um 3300 v. Chr.'},
   {n:'Antike',d:'1000 v. Chr. bis 500 n. Chr.',c:'#e9cf8f',t:'Es gab Schrift und große Reiche, zum Beispiel die Griechen und die Römer. Die Römer bauten vor fast 2000 Jahren Städte und Straßen, auch am Rhein und an der Mosel.'},
   {n:'Mittelalter',d:'500 bis 1500 n. Chr.',c:'#9cc35a',t:'Burgen, Klöster und Dörfer prägten das Land. Ritter, Mönche und Bauern lebten zusammen. Beispiel: Viele Burgen wurden um 1200 gebaut.'},
   {n:'Neuzeit',d:'1500 n. Chr. bis heute',c:'#86cdf5',t:'Buchdruck, Entdeckungsreisen, Industrie, Eisenbahn und Computer. Diese Zeit kennen wir aus besonders vielen Quellen.'}
@@ -174,7 +174,7 @@ var TOOLS=[
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M20 62C10 46 22 14 42 14c18 0 26 18 20 36-5 14-30 20-42 12z" fill="#c9bfae" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 44l12-10M42 58l12-16M26 54l10-6" stroke="#3a2a1b" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>'},
   {n:'Feuersteinmesser',t:'Jungsteinzeit',f:'Eine scharfe Klinge aus Feuerstein, in einen Griff aus Holz geklemmt oder geklebt. Zum Schneiden von Fleisch, Fell und Pflanzen.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 58L50 26l6 6L14 64z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M50 26l10-8 4 5-9 9z" fill="#7a5a3a" stroke="#3a2a1b" stroke-width="2"/></svg>'},
-  {n:'Pfeile mit Schaft',t:'Jungsteinzeit',f:'Ein Holzschaft mit einer Spitze aus Feuerstein, am Ende mit Federn. Abgeschossen mit dem Bogen, vor allem zur Jagd.',
+  {n:'Pfeile mit Schaft',t:'Ende der Altsteinzeit bis Jungsteinzeit',f:'Ein Holzschaft mit einer Spitze aus Feuerstein, am Ende mit Federn. Abgeschossen mit dem Bogen, vor allem zur Jagd.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 70L58 22" stroke="#7a5a3a" stroke-width="3.5" stroke-linecap="round"/><path d="M58 22l-12 2 10 10z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2" stroke-linejoin="round"/><path d="M10 70l-1-11 11 1zM14 64l-7 2 2-7z" fill="#e7dcc4" stroke="#3a2a1b" stroke-width="1.5"/></svg>'},
   {n:'Steinbeil',t:'Jungsteinzeit',f:'Ein geschliffener Stein, an einem Holzstiel festgebunden. Zum Fällen von Bäumen und Zerkleinern von Holz.',
    s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 12L70 40 48 64 22 46z" fill="#9b9384" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 52L14 70" stroke="#7a5a3a" stroke-width="7" stroke-linecap="round"/><path d="M26 50l8 8" stroke="#c9a46a" stroke-width="3"/></svg>'},
@@ -231,7 +231,7 @@ var CH=[
  '<p>Wer Geschichte lernt, entwickelt ein <b>Geschichtsbewusstsein</b>. Man versteht, wie die Vergangenheit unser Leben heute beeinflusst. Geschichte ist wie eine Brücke zwischen früher und heute: Sie zeigt, woher unsere Traditionen kommen, und sie hilft, andere Kulturen zu respektieren.</p>'+
  '<h3>Was man in Geschichte lernt</h3>'+
  '<ul><li>wichtige Ereignisse und ihre Folgen</li><li>Entdeckungen und Erfindungen, die das Leben verändert haben</li><li>wie Menschen früher gelebt, gedacht und die Welt beeinflusst haben</li><li>wie sich die Welt bis heute verändert hat</li></ul>'+
- '<div class="box" style="--c:#ff9cc0"><b>August Bebel (1840–1913)</b>Sinngemäß sagte er: Wer die Vergangenheit kennt, kann die Gegenwart verstehen und die Zukunft gestalten.</div>',
+ '<div class="box" style="--c:#ff9cc0"><b>Hinweis</b>Wer die Vergangenheit kennt, kann die Gegenwart besser verstehen.</div>',
  quiz:[
   TF('Geschichte beschäftigt sich nur mit Königen und Kriegen.',false,'Geschichte erforscht auch Alltag, Familien, Arbeit, Essen und Werkzeuge.'),
   MC('Was ist die Aufgabe der Geschichtswissenschaft?',['Die Zukunft vorhersagen','Die Vergangenheit erforschen und erklären','Nur Jahreszahlen auswendig lernen','Die Gegenwart verändern'],1,'Geschichte fragt, was war, wie es war und warum es so war.'),
@@ -253,12 +253,12 @@ var CH=[
  '<tr><th>Mündliche Quelle</th><td>Erzählung, Lied, Bericht einer Zeitzeugin</td></tr>'+
  '</tbody></table>'+
  '<h3>Quelle oder Darstellung?</h3>'+
- '<p>Ein Schulbuch oder ein Film ist eine <b>Darstellung</b>. Sie wurde später geschrieben oder gedreht und erklärt die Vergangenheit. Das ist hilfreich, aber es ist keine Quelle aus der Zeit selbst.</p>'+
+ '<p>Ein Schulbuch oder ein Dokumentarfilm über die Steinzeit ist eine <b>Darstellung</b>. Sie wurde später geschrieben oder gedreht und erklärt die Vergangenheit. Das ist hilfreich, aber es ist keine Quelle aus der Zeit selbst.</p>'+
  '<h3>Quellen prüfen</h3>'+
  '<ul><li>Wer hat sie gemacht?</li><li>Wann und wo ist sie entstanden?</li><li>Warum wurde sie gemacht, und für wen?</li><li>Was fehlt vielleicht?</li></ul>'+
  '<h3>Überreste</h3>'+
  '<p>Überreste sind Gegenstände, die sich aus früheren Zeiten bis heute erhalten haben. Meist hat man sie nicht absichtlich für die Nachwelt zurückgelassen. Beispiele sind Ruinen, Werkzeuge oder Knochen.</p>'+
- '<p>Überreste sind also Dinge und keine Texte oder Bilder. Trotzdem helfen sie uns, den Alltag und die Kultur früherer Zeiten zu verstehen, auch wenn keine Briefe oder Bilder erhalten sind.</p>'+
+ '<p>Überreste sind meist Dinge aus früheren Zeiten, zum Beispiel Werkzeuge, Münzen oder Ruinen. Trotzdem helfen sie uns, den Alltag und die Kultur früherer Zeiten zu verstehen, auch wenn keine Briefe oder Bilder erhalten sind.</p>'+
  '<h3>Darstellungen im Geschichtsbuch</h3>'+
  '<p>Historikerinnen und Historiker werten Quellen aus und schreiben darüber Berichte und Erklärungen. Diese Texte landen später in Geschichtsbüchern. Die meisten Texte in unserem Geschichtsbuch sind deshalb Darstellungen, die sich auf Quellen stützen.</p>'+
  '<div class="box" style="--c:#86cdf5"><b>Merke</b>Ein einzelnes Foto oder ein einzelner Fund zeigt nur einen kleinen Ausschnitt. Deshalb braucht man viele Quellen.</div>',
@@ -273,7 +273,7 @@ var CH=[
   MC('Was sind Überreste?',['Texte, die absichtlich für die Nachwelt geschrieben wurden','Gegenstände, die sich aus früheren Zeiten erhalten haben','Bücher aus der Gegenwart','Lieder, die niemand aufgeschrieben hat'],1,'Überreste sind Gegenstände aus früheren Zeiten. Sie sind meist unabsichtlich erhalten geblieben.'),
   TF('Überreste sind meist absichtlich für spätere Zeiten hinterlassen worden.',false,'Die meisten Überreste sind unabsichtlich erhalten geblieben, etwa eine Ruine oder ein verlorenes Werkzeug.'),
   TF('Die meisten Texte in einem Geschichtsbuch sind Darstellungen.',true,'Sie wurden später geschrieben und stützen sich auf Quellen aus der Zeit selbst.'),
-  TF('Es gibt vier Quellenarten.',true,'Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle.')
+  TF('Oft unterscheidet man vier Hauptarten von Quellen.',true,'Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle. Je nach Lehrbuch gibt es auch andere Einteilungen.')
  ]},
 
 /* 4 */
@@ -284,13 +284,13 @@ var CH=[
  quiz:[
   TF('Geschichte ist die Wissenschaft von der Vergangenheit.',true,'Genau das ist die Definition.'),
   TF('Zeitmessung war schon immer wichtig, aber sie war nicht überall gleich.',true,'Die Menschen brauchten Zeitangaben überall, aber sie maßen die Zeit auf unterschiedliche Weise.'),
-  TF('Um eine Familiengeschichte zu erforschen, reichen Bildquellen meist nicht aus. Man hat nie alle Familienmitglieder auf einem Foto.',true,'Deshalb braucht man mehrere Quellen, zum Beispiel Briefe, Dokumente und Erzählungen.'),
+  TF('Um eine Familiengeschichte zu erforschen, reicht ein einzelnes Foto meist nicht aus. Es zeigt oft nur einen Ausschnitt.',true,'Deshalb braucht man mehrere Quellen, zum Beispiel Briefe, Dokumente und Erzählungen.'),
   TF('Eine Atomuhr gehört zur Neuzeit.',true,'Atomuhren gibt es erst seit der Mitte des 20. Jahrhunderts, also in der Neuzeit.'),
   MC('Römische Glaswaren aus dem 1. Jahrhundert n. Chr. gehören zur …',['Urgeschichte','Antike','Mittelalter','Neuzeit'],1,'Das 1. Jahrhundert n. Chr. liegt in der Antike.'),
   MC('Eine mittelalterliche Miniatur aus dem Jahr 1300 gehört zur …',['Antike','Mittelalter','Neuzeit','Urgeschichte'],1,'Das Jahr 1300 n. Chr. liegt im Mittelalter.'),
   TF('Eine Bildquelle ist immer eine Textquelle.',false,'Ein Bild ist eine Bildquelle. Eine Textquelle ist ein schriftliches Zeugnis.'),
   MC('Welche Quelle ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Ein Gegenstand aus der Vergangenheit ist eine Sachquelle.'),
-  TF('Es gibt fünf verschiedene Quellenarten.',false,'Es gibt vier: Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle.'),
+  TF('Es gibt mehrere Quellenarten, zum Beispiel Bild-, Text- und Sachquellen.',true,'Je nach Lehrbuch wird die Einteilung etwas anders gezählt. Oft genannt werden Text-, Bild-, Sach- und mündliche Quellen.'),
   TF('Ein Überrest ist immer ein schriftliches Dokument.',false,'Überreste sind Gegenstände, zum Beispiel Werkzeuge oder Knochen. Schriftliche Dokumente sind Textquellen.')
  ]},
 
@@ -309,11 +309,11 @@ var CH=[
  '<tr><th>Zeit und Ort</th><td>vor etwa 2,4 bis 1,4 Mio. Jahren, in Ostafrika</td></tr>'+
  '<tr><th>Größe</th><td>etwa 1,1 bis 1,4 m</td></tr>'+
  '<tr><th>Gehirn</th><td>größer als beim Vormenschen, etwa 500 bis 700 cm³</td></tr>'+
- '<tr><th>Fähigkeiten</th><td>Stellte die ersten bekannten Steinwerkzeuge her, zum Beispiel scharfe Abschläge zum Schneiden.</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Gehört zu den ersten Steinwerkzeug-Machern. Er stellte scharfe Steinsplitter zum Schneiden her.</td></tr>'+
  '<tr><th>Ernährung</th><td>Pflanzen, Früchte und Fleisch, das er teils von Tierresten sammelte</td></tr>'+
  '</tbody></table></div></details>'+
  '<details><summary>Urmensch (Homo erectus)</summary><div class="det"><table class="ztab"><tbody>'+
- '<tr><th>Zeit und Ort</th><td>vor etwa 1,9 Mio. bis etwa 110 000 Jahren, zuerst in Afrika, später auch in Asien und Europa</td></tr>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 1,9 Mio. bis etwa 110 000 Jahren, zuerst in Afrika, später vor allem in Asien</td></tr>'+
  '<tr><th>Größe</th><td>etwa 1,6 bis 1,8 m</td></tr>'+
  '<tr><th>Gehirn</th><td>etwa 900 bis 1100 cm³</td></tr>'+
  '<tr><th>Fähigkeiten</th><td>Stellte Faustkeile her und nutzte das Feuer. Er wanderte weit umher.</td></tr>'+
@@ -337,17 +337,17 @@ var CH=[
  '<p>Der Jetztmensch stammt aus Afrika. Von dort aus zog er über die ganze Erde. Die Jahreszahlen sind Schätzungen. Neue Funde verändern sie immer wieder.</p>'+
  '<ol class="wege">'+
  '<li><b>Afrika:</b> Der Jetztmensch entsteht, vor etwa 300 000 Jahren.</li>'+
+ '<li><b>Asien:</b> Über den Nahen Osten zieht er vor etwa 70 000 bis 50 000 Jahren nach Asien. Von dort geht es weiter nach Osten und Süden.</li>'+
  '<li><b>Europa:</b> Er kommt vor etwa 45 000 bis 40 000 Jahren an.</li>'+
- '<li><b>Asien:</b> Von dort aus geht es weiter nach Osten und Süden.</li>'+
  '<li><b>Australien:</b> Er erreicht den Kontinent vor mehr als 50 000 Jahren.</li>'+
- '<li><b>Nordamerika:</b> Über die Beringstraße, die in der Eiszeit eine Landbrücke war, vor etwa 20 000 bis 15 000 Jahren.</li>'+
- '<li><b>Südamerika:</b> Von Nordamerika aus, vor etwa 15 000 Jahren.</li>'+
+ '<li><b>Nordamerika:</b> Über die Beringstraße, die in der Eiszeit eine Landbrücke war, vor etwa 25 000 bis 16 000 Jahren. Das genaue Datum ist umstritten.</li>'+
+ '<li><b>Südamerika:</b> Von Nordamerika aus, vor etwa 15 000 Jahren. Das genaue Datum ist umstritten.</li>'+
  '</ol>',
  quiz:[
   MC('Welche Menschenart ist die älteste in dieser Reihe?',['Jetztmensch','Neandertaler','Urmensch','Vormensch'],3,'Der Vormensch lebte vor etwa 4 bis 2 Millionen Jahren und ist damit die älteste Art.'),
   MC('Welche Menschenart lebte in Europa und Westasien und hatte ein sehr großes Gehirn?',['Frühmensch','Neandertaler','Vormensch','Jetztmensch'],1,'Der Neandertaler lebte vor etwa 400 000 bis 40 000 Jahren in Europa und Westasien.'),
-  MC('Welche Menschenart stellte die ersten bekannten Steinwerkzeuge her?',['Vormensch','Frühmensch','Neandertaler','Jetztmensch'],1,'Die ältesten bekannten Steinwerkzeuge stammen wahrscheinlich vom Frühmenschen (Homo habilis).'),
-  MC('Welche Menschenart stellte Faustkeile her, nutzte Feuer und wanderte aus Afrika nach Asien und Europa?',['Urmensch','Vormensch','Frühmensch','Jetztmensch'],0,'Der Urmensch (Homo erectus) hat sich über große Teile der Alten Welt ausgebreitet.'),
+  MC('Welche Menschenart gehört zu den ersten Steinwerkzeug-Machern?',['Vormensch','Frühmensch','Neandertaler','Jetztmensch'],1,'Die ältesten Steinwerkzeuge sind etwa 3,3 Millionen Jahre alt, ihre Hersteller sind nicht sicher bekannt. Der Frühmensch (Homo habilis) gehört zu den ersten Werkzeugmachern.'),
+  MC('Welche Menschenart stellte Faustkeile her, nutzte Feuer und wanderte aus Afrika nach Asien?',['Urmensch','Vormensch','Frühmensch','Jetztmensch'],0,'Der Urmensch (Homo erectus) hat sich über große Teile der Alten Welt ausgebreitet.'),
   TF('Der Jetztmensch ist die einzige heute lebende Menschenart.',true,'Alle anderen Menschenarten sind ausgestorben.'),
   TF('Der Jetztmensch ist die älteste Menschenart.',false,'Er ist eine der jüngeren Arten. Die ältesten Menschenarten sind viel älter.'),
   MC('Welche Menschenart hatte das kleinste Gehirn?',['Vormensch','Neandertaler','Urmensch','Jetztmensch'],0,'Der Vormensch hatte ein Gehirn von etwa 400 bis 500 cm³, das ist am kleinsten.'),
@@ -360,9 +360,9 @@ var CH=[
  lern:
  '<p>Die <b>Altsteinzeit</b> ist der älteste Teil der Urgeschichte. Sie reicht von den ersten Werkzeugen, die über zwei Millionen Jahre alt sind, bis etwa 10 000 v. Chr. Die Menschen lebten vom Jagen und Sammeln. Sie zogen umher, also waren sie <b>Nomaden</b>.</p>'+
  '<table class="ztab"><tbody>'+
- '<tr><th>Wohnen: Lagerplatz</th><td>In der Nähe von Wasser und Wald, oft unter Felsen oder in Höhlen</td></tr>'+
+ '<tr><th>Wohnen: Lagerplatz</th><td>In der Nähe von Wasser und Wald, unter Felsen oder in Höhlen, aber auch im Freien</td></tr>'+
  '<tr><th>Behausung</th><td>Einfache Zelte aus Fellen, Zweigen und Stangen</td></tr>'+
- '<tr><th>Ernährung</th><td>Jagd auf Pferde, Hirsche, Mammuts und Rentiere. Gesammelt wurden Wildfrüchte, Wurzeln, Nüsse, Eier und Honig. Dazu kamen Fische und Wasser.</td></tr>'+
+ '<tr><th>Ernährung</th><td>Jagd auf Pferde, Rentiere, Hirsche und Mammuts. Gesammelt wurden vor allem Wildfrüchte, Wurzeln und Nüsse. Dazu kamen Fische.</td></tr>'+
  '<tr><th>Werkzeuge und Waffen</th><td>Speere, Faustkeile, Bohrer und Hammersteine. Material: Holz, Stein, Tierknochen und Rentiergeweih</td></tr>'+
  '<tr><th>Kleidung</th><td>Felle, zum Beispiel vom Rentier</td></tr>'+
  '<tr><th>Siedlungsweise</th><td>Gruppen aus etwa 25 bis 30 Menschen zogen umher. Sie blieben so lange an einem Ort, wie die Umgebung sie ernähren konnte.</td></tr>'+
@@ -372,7 +372,7 @@ var CH=[
   MC('Woraus bestanden die einfachen Behausungen?',['Aus Ziegelsteinen','Aus Fellen, Zweigen und Stangen','Aus Beton','Aus Glas'],1,'Die Menschen bauten einfache Zelte aus leicht verfügbarem Material.'),
   TF('Die Menschen der Altsteinzeit lebten in festen Dörfern.',false,'Sie waren Nomaden und zogen mit den Tieren und Pflanzen weiter.'),
   MC('Wie viele Menschen umfasste eine typische Gruppe?',['2 bis 3','25 bis 30','250 bis 300','2500 bis 3000'],1,'Eine Gruppe von etwa 25 bis 30 Menschen konnte sich gut versorgen.'),
-  MC('Womit jagten die Menschen der Altsteinzeit große Tiere?',['Mit Gewehren','Mit Speeren','Mit Pfeil und Bogen aus Metall','Mit Netzen aus Kunststoff'],1,'Speere mit Steinspitzen waren das wichtigste Jagdwerkzeug.'),
+  MC('Womit jagten die Menschen der Altsteinzeit große Tiere?',['Mit Gewehren','Mit Speeren','Mit Pfeil und Bogen aus Metall','Mit Netzen aus Kunststoff'],1,'Speere waren ein wichtiges Jagdwerkzeug. Ihre Spitzen bestanden aus Holz, Knochen oder Stein.'),
   MC('Welches Material war neben Stein noch wichtig für Werkzeuge?',['Glas','Eisen','Holz, Knochen und Geweih','Gold'],2,'Holz, Tierknochen und Rentiergeweih wurden vielfältig verarbeitet.'),
   MC('Warum zogen die Gruppen weiter?',['Weil ihnen langweilig war','Weil die Umgebung sie nicht mehr ernähren konnte','Weil sie in der Stadt arbeiten wollten','Weil es keine Tiere gab'],1,'Sie blieben so lange, wie es genug Nahrung gab.')
  ]},
@@ -400,7 +400,7 @@ var CH=[
 /* 8 */
 {id:'jung',title:'Jungsteinzeit',icon:'🌾',color:'#bfe27a',desc:'Sesshaft werden, Ackerbau, Viehzucht und Dörfer',
  lern:
- '<p>Die <b>Jungsteinzeit</b> begann im Vorderen Orient um 9000 v. Chr. und in Mitteleuropa um 5500 v. Chr. Danach folgten die Metallzeiten.</p>'+
+ '<p>Die <b>Jungsteinzeit</b> begann im Vorderen Orient um 9500 v. Chr. und in Mitteleuropa um 5500 v. Chr. Danach folgten die Metallzeiten.</p>'+
  '<h3>Die Neolithische Revolution</h3>'+
  '<p>Bisher lebten die Menschen als Jäger und Sammler. Jetzt wurden sie <b>sesshaft</b>: Sie bauten Getreide an und hielten Tiere. Diesen großen Wandel nennt man die <b>Neolithische Revolution</b>.</p>'+
  '<table class="ztab c"><thead><tr><th>Altsteinzeit</th><th>Jungsteinzeit</th></tr></thead><tbody>'+
@@ -410,17 +410,17 @@ var CH=[
  '</tbody></table>'+
  '<h3>Leben im Dorf</h3>'+
  '<ul><li><b>Häuser</b> aus Holz, Stroh und Lehm, an festen Orten</li>'+
- '<li><b>Ernährung:</b> Getreide wie Einkorn, Emmer und Gerste. Dazu Milch und Käse sowie Fleisch von Schaf, Ziege, Rind und Schwein.</li>'+
+ '<li><b>Ernährung:</b> Getreide wie Einkorn, Emmer und Gerste. Dazu Milch sowie Fleisch von Schaf, Ziege, Rind und Schwein.</li>'+
  '<li><b>Natur:</b> Wälder wurden gerodet, um Äcker und Holz zu gewinnen.</li></ul>'+
  '<h3>Getreide mahlen</h3>'+
  '<p>Das Getreide wurde zwischen zwei Steinen zu Mehl zerrieben: unten ein größerer Mahlstein, oben ein kleinerer Läufer, mit dem man hin und her rieb.</p>'+
  '<div class="box" style="--c:#86cdf5"><b>Vorteile</b>Es gab mehr Vorräte, und man musste nicht mehr ständig weiterziehen.</div>'+
- '<div class="box" style="--c:#ff9cc0"><b>Nachteile</b>Mäuse und Ratten fraßen die Vorräte und verbreiteten Krankheiten. Durch das enge Zusammenleben breiteten sich Krankheiten schnell aus. Andere Gruppen überfielen manchmal die Dörfer und nahmen die Vorräte mit.</div>',
+ '<div class="box" style="--c:#ff9cc0"><b>Nachteile</b>Mäuse fraßen die Vorräte und verbreiteten Krankheiten. Durch das enge Zusammenleben breiteten sich Krankheiten schnell aus. Andere Gruppen überfielen manchmal die Dörfer, und dabei starben Menschen.</div>',
  quiz:[
   MC('Wie nennt man den Übergang von der Jäger- und Sammlerzeit zu Ackerbau und Viehzucht?',['Industrielle Revolution','Neolithische Revolution','Französische Revolution','Digitale Revolution'],1,'Der Übergang heißt Neolithische Revolution.'),
-  MC('Welche Tiere wurden in der Jungsteinzeit gehalten?',['Löwen und Elefanten','Schaf, Ziege, Rind und Schwein','Pinguine und Robben','Hühner und Kaninchen'],1,'Schaf, Ziege, Rind und Schwein waren die ersten Haustiere.'),
+  MC('Welche Tiere wurden in der Jungsteinzeit gehalten?',['Löwen und Elefanten','Schaf, Ziege, Rind und Schwein','Pinguine und Robben','Hühner und Kaninchen'],1,'Schaf, Ziege, Rind und Schwein waren die ersten Nutztiere der Bauern. Der Hund wurde noch früher gezähmt.'),
   TF('In der Jungsteinzeit wurden Wälder gerodet, um Ackerland zu gewinnen.',true,'Für Äcker brauchte man freie Flächen. Deshalb wurden Wälder gerodet.'),
-  MC('Warum waren Mäuse und Ratten in den Dörfern ein Problem?',['Sie fraßen Vorräte und verbreiteten Krankheiten','Sie bauten Häuser','Sie hüteten die Tiere','Sie malten Bilder'],0,'Die Vorräte waren gefährdet, und Krankheiten breiteten sich aus.'),
+  MC('Warum waren Mäuse in den Dörfern ein Problem?',['Sie fraßen Vorräte und verbreiteten Krankheiten','Sie bauten Häuser','Sie hüteten die Tiere','Sie malten Bilder'],0,'Die Vorräte waren gefährdet, und Krankheiten breiteten sich aus.'),
   MC('Womit wurde Getreide zu Mehl gemahlen?',['Zwischen zwei Steinen','In einer Waschmaschine','Mit einer Säge','Mit einem Hammer aus Gold'],0,'Ein Mahlstein und ein Läufer zerrieben die Körner.'),
   TF('In der Jungsteinzeit gab es schon Brot.',true,'Aus Getreide und Wasser wurden Fladen und Brot gebacken.'),
   MC('Was war ein Vorteil der festen Dörfer?',['Man musste nie mehr arbeiten','Man hatte mehr Vorräte und musste nicht ständig weiterziehen','Man brauchte keine Kleidung mehr','Man konnte nicht mehr jagen'],1,'Wer sesshaft ist, kann Vorräte anlegen.')
@@ -447,7 +447,7 @@ var CH=[
 /* 10 */
 {id:'oetzi',title:'Ötzi',icon:'🧊',color:'#7fb6ff',desc:'Der Steckbrief der Gletschermumie aus den Alpen',
  lern:
- '<p><b>Ötzi</b> ist eine Gletschermumie. Sein Körper lag mehr als 5000 Jahre im Eis und blieb dadurch fast vollständig erhalten. So wissen wir heute viel über das Leben in der späten Jungsteinzeit.</p>'+
+ '<p><b>Ötzi</b> ist eine Gletschermumie. Sein Körper lag mehr als 5000 Jahre im Eis und blieb dadurch fast vollständig erhalten. So wissen wir heute viel über das Leben in der Kupferzeit, einer Zeit zwischen Jungsteinzeit und Bronzezeit.</p>'+
  '<table class="ztab"><tbody>'+
  '<tr><th>Name</th><td>Ötzi, nach dem Ötztal benannt</td></tr>'+
  '<tr><th>Größe</th><td>etwa 1,60 m</td></tr>'+
