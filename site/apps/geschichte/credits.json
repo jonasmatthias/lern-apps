@@ -1,0 +1,140 @@
+{
+  "items": [
+    {
+      "name": "Eigene Texte, Quizfragen, Lernkarten und Zeichnungen",
+      "author": "jonasmatthias (mit Claude erstellt)",
+      "license": "Code: MIT, Inhalte: CC BY 4.0",
+      "use": "Alle Kapitel, Zeitleiste, Steckbriefe, Werkzeuge, Ötzi-Steckbrief und die SVG-Zeichnungen",
+      "url": "https://github.com/jonasmatthias/lern-apps",
+      "note": "Die Texte sind eigene Formulierungen. Die Zeichnungen (Zeitleiste, Werkzeuge, Wanderungsweg) sind selbst gezeichnete Vektorgrafiken. Die Epochengrenzen folgen dem Schulheft. Inhalte von Claude können Fehler enthalten. Bitte vor dem Einsatz im Unterricht gegenlesen."
+    },
+    {
+      "name": "Nachbildung der Kleidung von Ötzi (Archeoparc)",
+      "author": "Wolfgang Sauber",
+      "license": "CC BY-SA 3.0",
+      "use": "Ötzi: Kleidung",
+      "url": "https://commons.wikimedia.org/wiki/File:Archeoparc_-_Museum_Ötzi_Kleidung.jpg",
+      "note": "Foto der Nachbildung im Archeoparc (Österreich). Lizenz: CC BY-SA 3.0. Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Nachbildung von Ötzis Kupferbeil (ReconstructedOetziAxe)",
+      "author": "Bullenwächter (Andreas Franzkowiak); Replik: ArchäoTechni",
+      "license": "CC BY 3.0 (wahlweise GFDL 1.2+)",
+      "use": "Ötzi: Ausrüstung",
+      "url": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg",
+      "note": "Es wurde die Lizenz CC BY 3.0 gewählt. Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Mahlstein mit Läufer (Saddle Quern and Milling Stone)",
+      "author": "Benutzer 고려 (Eigenes Werk laut Commons)",
+      "license": "CC BY 4.0",
+      "use": "Jungsteinzeit: Getreide mahlen",
+      "url": "https://commons.wikimedia.org/wiki/File:Saddle_Quern_and_Milling_Stone.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Nachbau eines jungsteinzeitlichen Hauses (Asparn an der Zaya)",
+      "author": "Wolfgang Glock",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Jungsteinzeit: Leben im Dorf",
+      "url": "https://commons.wikimedia.org/wiki/File:Asparn_Zaya_Jungsteinzeithaus.JPG",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Ausgrabung in Colchester (kleiner Fund)",
+      "author": "Tabitha Lawrence, Colchester Archaeological Trust",
+      "license": "CC BY 4.0",
+      "use": "Archäologen bei der Arbeit",
+      "url": "https://commons.wikimedia.org/wiki/File:Archaeologist_excavating_a_small_find_at_86_Lexden_Road,_Colchester,_Essex,_January_2023.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Gesichtsrekonstruktion von „Lucy“ (Australopithecus afarensis)",
+      "author": "Cicero Moraes",
+      "license": "CC BY 4.0",
+      "use": "Menschenarten: Vormensch",
+      "url": "https://commons.wikimedia.org/wiki/File:Lucy_-_Australopithecus_afarensis_-_forensic_facial_approximation.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Nachbildung des Schädels KNM-ER 1813 (Homo habilis)",
+      "author": "José-Manuel Benito Álvarez",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Menschenarten: Frühmensch",
+      "url": "https://commons.wikimedia.org/wiki/File:Homo_habilis-KNM_ER_1813.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Zeichnerische Rekonstruktion eines Homo erectus",
+      "author": "Tales from the Workshop",
+      "license": "CC0 (Public Domain)",
+      "use": "Menschenarten: Urmensch",
+      "url": "https://commons.wikimedia.org/wiki/File:Homo_erectus_artistic_reconstruction.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Schädel eines Neandertalers (Le Moustier)",
+      "author": "Gary Todd",
+      "license": "CC0 (Public Domain)",
+      "use": "Menschenarten: Neandertaler",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Moustier_Neanderthal_Skull_Neues_Museum_Berlin.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Schädel eines modernen Menschen (World Museum Liverpool)",
+      "author": "Rept0n1x",
+      "license": "CC BY-SA 3.0",
+      "use": "Menschenarten: Jetztmensch",
+      "url": "https://commons.wikimedia.org/wiki/File:Homo_sapiens_sapiens_(Modern_man),_World_Museum_Liverpool.JPG",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Keilschrift-Tontafel in akkadischer Sprache",
+      "author": "Original author unknown; Übersetzungshilfe Manuel Molina",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Quellen: Schriftquelle",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Höhlenmalerei in der Höhle von Lascaux",
+      "author": "JoJan",
+      "license": "CC BY 4.0",
+      "use": "Quellen: Bildquelle",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_015.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Faustkeile aus Feuerstein (Burnham Beeches, Abbildung)",
+      "author": "Wellcome Collection (Wellcome Library, London)",
+      "license": "CC BY 4.0",
+      "use": "Werkzeuge: Faustkeil",
+      "url": "https://commons.wikimedia.org/wiki/File:Acheulian_bifacial_tools_(hand-axes)_Wellcome_M0015373.jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Feuersteinklinge (Neolithic Flint Knife, FindID 596518)",
+      "author": "Martin Foreman, North Lincolnshire Museum",
+      "license": "CC BY-SA 4.0",
+      "use": "Werkzeuge: Feuersteinmesser",
+      "url": "https://commons.wikimedia.org/wiki/File:Neolithic_Flint_Knife_(FindID_596518).jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Steinbeile mit Holzschaft (Tafel XLVIII, Abbildung 441)",
+      "author": "Wellcome Collection (Wellcome Library, London)",
+      "license": "CC BY 4.0",
+      "use": "Werkzeuge: Steinbeil",
+      "url": "https://commons.wikimedia.org/wiki/File:Neolithic_hafted_stone_axe._Wellcome_M0015184.jpg",
+      "note": "Abbildung aus einem Werk des 19. Jahrhunderts. Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    },
+    {
+      "name": "Pfeilspitze aus Feuerstein (Neolithic leaf-shaped arrowhead, FindID 236002)",
+      "author": "Birmingham Museums Trust (Fotograf: Duncan); Fund über das Portable Antiquities Scheme",
+      "license": "CC BY-SA 4.0",
+      "use": "Werkzeuge: Pfeile mit Schaft",
+      "url": "https://commons.wikimedia.org/wiki/File:Neolithic_leaf-shaped_arrowhead_(FindID_236002).jpg",
+      "note": "Verkleinert auf 800 px, ohne Metadaten gespeichert."
+    }
+  ]
+}

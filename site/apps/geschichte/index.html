@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Geschichte-Lernheft Klasse 5</title>
+<link rel="stylesheet" href="../../shared/fonts.css">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --paper:#fbf7ef;--paper2:#f2eadb;--ink:#3a2a1b;--ink2:#6e5b44;--line:#e2d5bd;--ol:#3a2a1b;
+  --ok:#14733f;--okbg:#d7f3e1;--bad:#b8233c;--badbg:#fde0e5;--amber:#ffad33;
+  --display:"Patrick Hand","Segoe Print","Chalkboard SE","Comic Sans MS",cursive;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#1c1711;--paper2:#2a2218;--ink:#f3e8d4;--ink2:#c9b89b;--line:#4a3c2a;--ol:#120d08;
+    --ok:#7be3a6;--okbg:#0f3b27;--bad:#ff9aae;--badbg:#4b1525;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#1c1711;--paper2:#2a2218;--ink:#f3e8d4;--ink2:#c9b89b;--line:#4a3c2a;--ol:#120d08;
+  --ok:#7be3a6;--okbg:#0f3b27;--bad:#ff9aae;--badbg:#4b1525;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 var(--body);min-height:100vh;overflow-wrap:break-word}
+body::before{content:"";position:fixed;left:0;top:0;bottom:0;width:8px;background:var(--amber);z-index:20}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,summary:focus-visible{outline:3px solid #3f9ee8;outline-offset:2px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0}
+h1{font-size:44px}
+h2{font-size:30px}
+h3{font-size:24px;margin:24px 0 8px}
+p{margin:0 0 12px}
+ul,ol{margin:6px 0 14px;padding-left:22px}
+li{margin:4px 0}
+small{font-size:14px;color:var(--ink2)}
+.wrap{max-width:640px;margin:0 auto;padding:18px 16px 130px 22px}
+.btn{border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:10px;padding:12px 18px;font-weight:700;box-shadow:0 3px 0 var(--ink);min-height:48px}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.primary{background:var(--amber);color:#2b1d0e}
+.btn.wide{display:block;width:100%;margin-top:14px}
+.link{background:none;border:0;color:var(--ink2);text-decoration:underline;font-size:16px;padding:10px 4px;min-height:44px}
+.topbar{display:flex;align-items:center;gap:12px;margin:4px 0 10px}
+.topbar h2{flex:1}
+.sticker{width:54px;height:54px;border-radius:55% 45% 50% 50%/50% 55% 45% 50%;background:var(--c,var(--amber));display:grid;place-items:center;font-size:27px;transform:rotate(-6deg);flex:none}
+.hero{padding:6px 0 4px}
+.lead{font-size:19px}
+.sum{margin:14px 0 4px;color:var(--ink2)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:var(--amber);border-radius:6px}
+.rows{margin-top:16px}
+.row{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1.5px solid var(--line);padding:13px 2px}
+.row:active{background:var(--paper2)}
+.row .t{font-family:var(--display);font-size:25px;line-height:1.1;display:block}
+.row .s{color:var(--ink2);font-size:15px;display:block}
+.row .st{color:var(--amber);font-size:17px;letter-spacing:1px;white-space:nowrap}
+.tabs{display:flex;gap:10px;position:sticky;top:0;background:var(--paper);padding:10px 0;z-index:3;border-bottom:1.5px solid var(--line);margin:0 0 16px}
+.tab{flex:1;border:2px solid var(--ink);background:var(--paper);border-radius:10px;padding:10px;font-weight:700;min-height:46px}
+.tab[aria-selected="true"]{background:var(--amber);color:#2b1d0e;box-shadow:0 3px 0 var(--ink)}
+.box{margin:14px 0;padding:12px 14px;border-left:6px solid var(--c,var(--amber));background:var(--paper2);border-radius:0 10px 10px 0}
+.box b{font-family:var(--display);font-weight:400;font-size:22px;display:block;margin-bottom:4px}
+.box ul{margin:4px 0 0}
+.ztab{width:100%;border-collapse:collapse;font-size:16px;margin:10px 0 16px}
+.ztab th,.ztab td{border:1.5px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.ztab tbody th{background:var(--paper2);width:34%;font-weight:700}
+.ztab thead th{background:var(--paper2);font-weight:700}
+details{border-bottom:1.5px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:12px 26px 12px 0;position:relative;font-family:var(--display);font-size:25px;line-height:1.15}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:6px;font-family:var(--body);font-size:26px;color:var(--ink2)}
+details[open] summary::after{content:"\2212"}
+.det{padding:0 0 12px}
+.det .ztab{margin-top:0}
+figure{margin:14px 0;background:var(--paper2);border:1.5px solid var(--line);border-radius:14px;padding:10px}
+figure img{display:block;width:100%;height:auto;border-radius:10px}
+figure img.tall{width:auto;max-height:420px;margin:0 auto;object-fit:contain}
+figcaption{font-size:13.5px;color:var(--ink2);margin-top:8px;line-height:1.4}
+.fn{display:inline-block;font-size:13px;line-height:1.3;color:var(--ink2);border:1px dashed var(--ink2);border-radius:6px;padding:0 6px;margin:0 2px}
+svg.tl{display:block;width:100%;height:auto;margin:12px 0 4px}
+.ep-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.ep-btn{border:2px solid var(--ink);border-left:12px solid var(--c);border-radius:12px;background:var(--paper);padding:10px;min-height:52px;font-weight:700;text-align:left}
+.ep-btn[aria-pressed="true"]{background:var(--paper2);box-shadow:0 3px 0 var(--ink)}
+#epd{min-height:90px}
+.hint{color:var(--ink2)}
+.steps{display:grid;gap:10px;margin:12px 0}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--paper2);border-radius:12px;padding:12px}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--amber);color:#2b1d0e;display:grid;place-items:center;font:800 22px var(--display);border:2px solid var(--ink)}
+.step p{margin:0}
+.wege{list-style:none;padding:0;counter-reset:w}
+.wege li{counter-increment:w;position:relative;padding:10px 0 10px 44px;border-bottom:1.5px dashed var(--line)}
+.wege li::before{content:counter(w);position:absolute;left:0;top:9px;width:32px;height:32px;border-radius:50%;background:var(--amber);color:#2b1d0e;display:grid;place-items:center;font:800 18px var(--display);border:2px solid var(--ink)}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.tool{border:1.5px solid var(--line);border-radius:14px;padding:10px;background:var(--paper2);text-align:center}
+.tool svg{width:84px;height:84px;display:block;margin:0 auto 4px}
+.tool b{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.1;display:block}
+.tool small{display:block;margin-bottom:4px}
+.tool p{font-size:15.5px;margin:0;text-align:left}
+.cards{margin:12px 0}
+.fc{display:block;width:100%;text-align:left;border:2px solid var(--ink);background:var(--paper);border-radius:12px;padding:12px 14px;margin:8px 0;min-height:56px;box-shadow:0 3px 0 var(--ink)}
+.fc.open{background:var(--paper2)}
+.fc .fq{font-family:var(--display);font-size:24px;display:block;line-height:1.1}
+.fc .fa{display:none;margin-top:6px;color:var(--ink2)}
+.fc.open .fa{display:block}
+.qtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.count{font-weight:700;color:var(--ink2)}
+.dots{display:flex;gap:4px;margin:6px 0 14px}
+.dots i{flex:1;height:9px;border-radius:5px;background:var(--line);min-width:4px}
+.dots i.ok{background:var(--ok)}
+.dots i.bad{background:var(--bad)}
+.dots i.cur{background:var(--ink)}
+.qh{font-size:30px;margin:4px 0 4px}
+.ask{margin:0 0 12px}
+.opts{display:grid;gap:10px}
+.opt{position:relative;display:block;width:100%;text-align:left;padding:14px 16px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:12px;box-shadow:0 3px 0 var(--ink);font-size:17px;line-height:1.35;min-height:52px}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--okbg);border-color:var(--ok);box-shadow:0 3px 0 var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad);box-shadow:0 3px 0 var(--bad)}
+.fb{margin:16px 0 0;padding:12px 14px;border-radius:12px;border:2px solid var(--ink);background:var(--paper2)}
+.fb.good{background:var(--okbg);border-color:var(--ok)}
+.fb.nope{background:var(--badbg);border-color:var(--bad)}
+.fb b{font-family:var(--display);font-weight:400;font-size:23px;display:block}
+.result{text-align:center;padding-top:10px}
+.big{font:800 64px var(--display);line-height:1}
+.stars{font-size:34px;color:var(--amber);letter-spacing:4px;margin:10px 0}
+.credit{margin-top:24px;padding-top:12px;border-top:1.5px solid var(--line)}
+@media (max-width:380px){
+  .tools{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><p>Die App wird geladen …</p></div>
+<script>
+(function(){
+'use strict';
+
+/* ---------- Speicher (nur dieses Gerät, eigener Schlüssel) ---------- */
+var KEY='geschichte-app:v1';
+var P={best:{}};
+var STORE_OK=true;
+function loadStore(){try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&raw.best&&typeof raw.best==='object')return raw.best;}catch(e){STORE_OK=false;}return null;}
+function syncFromStore(){var d=loadStore();if(d){Object.keys(d).forEach(function(k){P.best[k]=Math.max(P.best[k]||0,d[k]||0);});}}
+function save(){
+  syncFromStore();
+  try{localStorage.setItem(KEY,JSON.stringify({best:P.best}));}catch(e){STORE_OK=false;}
+}
+(function(){try{localStorage.setItem(KEY+':probe','1');localStorage.removeItem(KEY+':probe');}catch(e){STORE_OK=false;}})();
+syncFromStore();
+
+/* ---------- Hilfen ---------- */
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function starN(p){return p>=0.9?3:p>=0.7?2:p>=0.4?1:0;}
+function stars(n){return '★'.repeat(n)+'☆'.repeat(3-n);}
+function MC(q,opts,a,why){return {q:q,opts:opts,a:a,why:why};}
+function TF(q,yes,why){return {q:q,opts:['Stimmt','Stimmt nicht'],a:yes?0:1,why:why,tf:true};}
+function byId(id){for(var i=0;i<CH.length;i++){if(CH[i].id===id)return CH[i];}return null;}
+function prep(q){
+  var n=q.opts.length,idx=[];
+  for(var k=0;k<n;k++)idx.push(k);
+  var ord=q.tf?idx:shuffle(idx);
+  return {q:q.q,opts:ord.map(function(k){return q.opts[k];}),a:ord.indexOf(q.a),why:q.why,tf:!!q.tf};
+}
+
+/* ---------- Inhalte ---------- */
+var EPOCHS=[
+  {n:'Urgeschichte',d:'2 Mio. bis 1000 v. Chr.',c:'#c48a57',t:'Das ist die längste Epoche. In Mitteleuropa gab es damals noch keine Schrift. Wir wissen nur durch Funde wie Werkzeuge, Knochen und Gräber Bescheid. Beispiel: Ötzi lebte um 3300 v. Chr.'},
+  {n:'Antike',d:'1000 v. Chr. bis 500 n. Chr.',c:'#e9cf8f',t:'Es gab Schrift und große Reiche, zum Beispiel die Griechen und die Römer. Die Römer bauten vor fast 2000 Jahren Städte und Straßen, auch am Rhein und an der Mosel.'},
+  {n:'Mittelalter',d:'500 bis 1500 n. Chr.',c:'#9cc35a',t:'Burgen, Klöster und Dörfer prägten das Land. Ritter, Mönche und Bauern lebten zusammen. Beispiel: Viele Burgen wurden um 1200 gebaut.'},
+  {n:'Neuzeit',d:'1500 n. Chr. bis heute',c:'#86cdf5',t:'Buchdruck, Entdeckungsreisen, Industrie, Eisenbahn und Computer. Diese Zeit kennen wir aus besonders vielen Quellen.'}
+];
+
+var TOOLS=[
+  {n:'Faustkeil',t:'Altsteinzeit',f:'Mit der Hand gehalten. Man konnte damit schlagen, schneiden und Felle oder Fleisch schaben.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M20 62C10 46 22 14 42 14c18 0 26 18 20 36-5 14-30 20-42 12z" fill="#c9bfae" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 44l12-10M42 58l12-16M26 54l10-6" stroke="#3a2a1b" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>'},
+  {n:'Feuersteinmesser',t:'Jungsteinzeit',f:'Eine scharfe Klinge aus Feuerstein, in einen Griff aus Holz geklemmt oder geklebt. Zum Schneiden von Fleisch, Fell und Pflanzen.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 58L50 26l6 6L14 64z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M50 26l10-8 4 5-9 9z" fill="#7a5a3a" stroke="#3a2a1b" stroke-width="2"/></svg>'},
+  {n:'Pfeile mit Schaft',t:'Jungsteinzeit',f:'Ein Holzschaft mit einer Spitze aus Feuerstein, am Ende mit Federn. Abgeschossen mit dem Bogen, vor allem zur Jagd.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 70L58 22" stroke="#7a5a3a" stroke-width="3.5" stroke-linecap="round"/><path d="M58 22l-12 2 10 10z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2" stroke-linejoin="round"/><path d="M10 70l-1-11 11 1zM14 64l-7 2 2-7z" fill="#e7dcc4" stroke="#3a2a1b" stroke-width="1.5"/></svg>'},
+  {n:'Steinbeil',t:'Jungsteinzeit',f:'Ein geschliffener Stein, an einem Holzstiel festgebunden. Zum Fällen von Bäumen und Zerkleinern von Holz.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 12L70 40 48 64 22 46z" fill="#9b9384" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 52L14 70" stroke="#7a5a3a" stroke-width="7" stroke-linecap="round"/><path d="M26 50l8 8" stroke="#c9a46a" stroke-width="3"/></svg>'},
+  {n:'Feuersteinbohrer',t:'Jungsteinzeit',f:'Eine kleine, spitze Klinge aus Feuerstein am Holzstab. Damit bohrte man Löcher, zum Beispiel in Holz oder Knochen.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 10v40" stroke="#7a5a3a" stroke-width="8" stroke-linecap="round"/><path d="M33 48L40 70L47 48z" fill="#8f8779" stroke="#3a2a1b" stroke-width="2" stroke-linejoin="round"/></svg>'},
+  {n:'Beil mit Kupferklinge',t:'frühe Bronzezeit',f:'Die Klinge ist aus Kupfer, der Griff aus Holz. Kupfer lässt sich einschmelzen und neu gießen. Zum Fällen von Bäumen und Bearbeiten von Holz.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 66L50 30" stroke="#7a5a3a" stroke-width="5" stroke-linecap="round"/><path d="M46 22h16l8 10-8 8-14-4z" fill="#d07a4a" stroke="#3a2a1b" stroke-width="2.2" stroke-linejoin="round"/></svg>'},
+  {n:'Messer aus Bronze',t:'Bronzezeit',f:'Eine gegossene Klinge aus Bronze mit Griff. Zum Schneiden und Schaben, auch beim Verarbeiten von Fellen.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 60L62 22l4 6-52 40z" fill="#d9a441" stroke="#3a2a1b" stroke-width="2.5" stroke-linejoin="round"/><path d="M62 22l4-4 6 4-4 6z" fill="#7a5a3a" stroke="#3a2a1b" stroke-width="2"/></svg>'},
+  {n:'Zange aus Eisen',t:'Eisenzeit',f:'Zwei Arme, die am Ende zusammenlaufen. Mit ihr konnte man heiße oder kleine Metallteile festhalten und bearbeiten.',
+   s:'<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M22 12L40 60M58 12L40 60" stroke="#6b6b6b" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="40" cy="60" r="4" fill="#6b6b6b"/></svg>'}
+];
+
+function ANHANG_HTML(){return "<p>Die Angaben in der App folgen dem Unterrichtsheft und den Arbeitsblättern. Wo der heutige Forschungsstand davon abweicht oder genauer ist, steht es hier. Diesen Anhang liest du am besten nach der Geschichtsarbeit.</p><p><small>Stand: November 2026. Die Forschung entwickelt sich weiter. Die Zahlen sind Richtwerte („etwa“).</small></p><div class=\"box\" style=\"--c:#c9d4e6\"><b>Zeitleiste und Epochen</b><p><strong>Heft:</strong> Urgeschichte 2 Mio. bis 1000 v. Chr., Antike bis 500 n. Chr., Mittelalter bis 1500 n. Chr., Neuzeit bis heute.</p><p><strong>Forschung:</strong> Die Grenzen sind eine Vereinbarung des Heftes. Andere Lehrwerke ziehen sie anders, zum Beispiel wird das Ende der Urgeschichte oft mit der Schrift verbunden. Schrift entstand in Mesopotamien schon um 3300 v. Chr., in Mitteleuropa viel später.</p><p><small>Quelle: de.wikipedia.org (Keilschrift)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Menschenarten: Zeiträume</b><p><strong>Heft:</strong> Die Jahreszahlen der Steckbriefe (siehe Menschenarten).</p><p><strong>Forschung:</strong> Die Zeiträume sind Richtwerte. Die Vormenschen (Australopithecus) sind je nach Art zwischen etwa 4,2 und 2 Mio. Jahren belegt. Die untere Grenze von 1 Mio. Jahren im Heft liegt nach heutigem Wissen zu tief. Homo erectus endete nach heutigem Stand eher bei etwa 110 000 bis 140 000 Jahren. Der moderne Mensch entstand vor etwa 300 000 Jahren in Afrika.</p><p><small>Quelle: humanorigins.si.edu (Smithsonian Human Origins)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Vormensch: Werkzeuge</b><p><strong>Heft:</strong> Einfache Werkzeuge.</p><p><strong>Forschung:</strong> Umstritten. Die ältesten Steinwerkzeuge (etwa 3,3 Mio. Jahre) sind älter als die Gattung Homo, und ihre Hersteller sind nicht sicher bekannt. Ob Australopithecinen sie herstellten, ist offen.</p><p><small>Quelle: nature.com/articles/nature14464 (Lomekwi 3) · nhm.ac.uk (Homo habilis: early maker of stone tools)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Vormensch: Ernährung</b><p><strong>Heft:</strong> Pflanzen und Fleisch.</p><p><strong>Forschung:</strong> Überwiegend pflanzlich (Blätter, Früchte, Samen, Wurzeln, Nüsse), dazu Insekten. Fleisch spielte eine geringere Rolle.</p><p><small>Quelle: humanorigins.si.edu (Australopithecus afarensis)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Frühmensch: Werkzeuge</b><p><strong>Heft:</strong> Einfache Werkzeuge und einfache sprachliche Laute.</p><p><strong>Forschung:</strong> Homo habilis gilt als einer der frühesten Werkzeugmacher. Die Oldowan-Werkzeuge werden etwa auf 2,6 Mio. Jahre datiert. Die ältesten Steinwerkzeuge sind aber älter, und ob Homo habilis der erste Werkzeugmacher war, ist nicht sicher. Über Sprache lässt sich aus Knochen nur wenig sagen.</p><p><small>Quelle: nhm.ac.uk (Homo habilis) · humanorigins.si.edu (Homo habilis)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Urmensch: Ende und Verbreitung</b><p><strong>Heft:</strong> Vor 2 Mio. bis 40 000 Jahren; zuerst in Afrika, dann in Europa und Asien.</p><p><strong>Forschung:</strong> Beginn um 1,9 Mio. Jahre und die Ausbreitung nach Asien sind gut belegt, zum Beispiel Dmanisi (Georgien), China und Indonesien. Das Ende liegt nach heutigem Stand eher bei etwa 110 000 bis 140 000 Jahren. Ob Homo erectus Europa erreichte, ist nicht sicher.</p><p><small>Quelle: humanorigins.si.edu (Homo erectus)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Neandertaler: Zeit und Ort</b><p><strong>Heft:</strong> Vor etwa 130 000 bis 40 000 Jahren; zuerst Afrika, dann Europa und Asien.</p><p><strong>Forschung:</strong> Neandertaler lebten in Europa und Westasien. Afrika gehörte nicht zu ihrem Verbreitungsgebiet. Die Entwicklung zu dieser Art reicht bis etwa 400 000 Jahre zurück. Ob sie sprechen konnten, ist umstritten.</p><p><small>Quelle: humanorigins.si.edu (Neandertaler)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Neandertaler: Ernährung</b><p><strong>Heft:</strong> Im Heft mit Fragezeichen offen gelassen.</p><p><strong>Forschung:</strong> Fleisch großer Tiere (zum Beispiel Mammut, Wisent, Hirsch) und Pflanzen. Die Pflanzenkost ist durch Zahnstein-Analysen nachgewiesen, etwa bei Neandertalern aus El Sidrón in Spanien.</p><p><small>Quelle: scinexx.de (Neandertaler und Heilpflanzen, El Sidrón)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jetztmensch: Ausbreitung</b><p><strong>Heft:</strong> Vor etwa 100 000 Jahren weltweit.</p><p><strong>Forschung:</strong> Der moderne Mensch entstand vor etwa 300 000 Jahren in Afrika. Die große Auswanderung aus Afrika erfolgte nach heutiger Forschung vor etwa 70 000 bis 60 000 Jahren. Einzelne Spuren außerhalb Afrikas sind älter.</p><p><small>Quelle: humanorigins.si.edu (Homo sapiens) · shh.mpg.de/742617/human-dispersals-africa</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Wanderung: Daten aus Aufgabe 3</b><p><strong>Heft:</strong> Europa vor 40 000 Jahren, Asien vor 35 000 bis 25 000, Australien vor 40 000, Nordamerika vor 11 000 (Beringstraße vor etwa 18 000), Südamerika ohne Datum.</p><p><strong>Forschung:</strong> Asien wurde früher erreicht, vor etwa 70 000 bis 50 000 Jahren. Australien schon vor mehr als 50 000 Jahren, Europa etwa vor 45 000 bis 40 000 Jahren. Für Nordamerika werden meist etwa 16 000 bis 21 000 Jahre genannt, der genaue Zeitpunkt ist umstritten. Die Datierung von Monte Verde in Chile (bisher etwa 14 500 Jahre) wird inzwischen jünger bewertet. Das Datum für Südamerika ist daher umstritten.</p><p><small>Quelle: shh.mpg.de/742617/human-dispersals-africa · news.uoregon.edu (Erlandson) · nationalgeographic.com (Monte Verde)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Beginn</b><p><strong>Heft:</strong> Um 9000 bis 8000 v. Chr.</p><p><strong>Forschung:</strong> Im Vorderen Orient begann die Jungsteinzeit (Präkeramisches Neolithikum A) nach Kalibrierung etwa 9500 bis 8800 v. Chr. In Mitteleuropa setzte sie um 5500 v. Chr. ein.</p><p><small>Quelle: de.wikipedia.org (Präkeramisches Neolithikum A)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Milch und Käse</b><p><strong>Heft:</strong> Käse wurde selbst hergestellt, dazu Milch, Brot und Fleisch.</p><p><strong>Forschung:</strong> Milchreste in Keramik der Linearbandkeramik (um 5500 v. Chr., etwa 7400 Jahre alt) zeigen, dass Milch genutzt wurde. Ob schon früh Käse hergestellt wurde, ist umstritten: Fettreste in durchlöcherten Gefäßen aus Polen und von der dalmatinischen Küste werden als Käse gedeutet.</p><p><small>Quelle: sci.news (Casanova u. a., PNAS 2022)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Mäuse und Ratten</b><p><strong>Heft:</strong> Mäuse und Ratten fraßen Vorräte und verbreiteten Krankheiten.</p><p><strong>Forschung:</strong> Hausmäuse sind in Europa seit der frühen Jungsteinzeit belegt. Hausratten kamen erst zur Römerzeit und später nach Europa, Wanderratten erst im 18. Jahrhundert. Ratten im Dorf der Jungsteinzeit sind also nicht belegt.</p><p><small>Quelle: archaeologie-online.de (Hausratte besiedelte Europa mindestens zweimal)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Jungsteinzeit: Überfälle</b><p><strong>Heft:</strong> Nomaden plünderten die Dörfer.</p><p><strong>Forschung:</strong> Gewalt zwischen Gruppen ist belegt, zum Beispiel in Talheim bei Heilbronn (um 5000 v. Chr., Massengrab mit etwa 34 Toten). Die Motive sind umstritten. Dass dabei Vorräte geraubt wurden, ist nicht belegt.</p><p><small>Quelle: stadtarchiv.heilbronn.de (Massengrab Talheim)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Haustiere</b><p><strong>Heft:</strong> Schaf, Ziege, Rind und Schwein.</p><p><strong>Forschung:</strong> Diese Tiere waren die ersten Nutztiere der Bauern. Der Hund wurde viel früher gezähmt: älteste Funde sind etwa 15 800 Jahre alt (Türkei) und etwa 14 300 Jahre alt (England).</p><p><small>Quelle: lmu.de (Pressemitteilung zu den ältesten Hunde-DNA)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Altsteinzeit: Lagerplätze</b><p><strong>Heft:</strong> Nahe Wasser und Wald, häufig unter Felsen oder im Sand; einfache Behausung aus Fellen, Zweigen und Stöcken.</p><p><strong>Forschung:</strong> Felsdächer waren häufig. Höhlen wurden seltener genutzt, sind aber besser erhalten und deshalb in der Forschung überrepräsentiert. Es gab auch offene Lagerplätze mit zeltartigen Bauten, zum Beispiel Gönnersdorf am Rhein. In Osteuropa bauten Menschen Hütten aus Mammutknochen.</p><p><small>Quelle: de.wikipedia.org (Gönnersdorf) · earth.com (Mammutknochen als Baumaterial)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Altsteinzeit: Jagd und Sammeln</b><p><strong>Heft:</strong> Waldelefanten, Wollnashörner, Pferde und Hirsche; Wildfrüchte, Wurzeln, Eier, Bienenhonig; Fische; Wasser.</p><p><strong>Forschung:</strong> Pferd, Rentier und Hirsch sind an vielen Fundplätzen belegt. Mammutjagd ist an einigen Plätzen belegt, an anderen nicht. Pflanzenkost war wichtig. Honig ist nicht direkt belegt. Felsbilder mit Honigsammlern gelten als Deutung und sind meist jünger. Bienenwachs in Keramik ist erst ab der Jungsteinzeit nachgewiesen.</p><p><small>Quelle: Roffet-Salque u. a. (Nature 2015, Bienenwachs in Keramik) · nzz.ch (Palaeodiät)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Altsteinzeit: Speere</b><p><strong>Heft:</strong> Speere als Jagdwaffe.</p><p><strong>Forschung:</strong> Die ältesten bekannten Holzspeere stammen aus Schöningen in Niedersachsen. Ihre Datierung ist umstritten: Lange galten etwa 300 000 Jahre als gesichert, eine Studie von 2025 datiert die Fundschicht auf etwa 200 000 Jahre. Steinspitzen sind später belegt, aber älter als früher angenommen.</p><p><small>Quelle: wissenschaft.de (Älteste Holzspeere der Welt neu datiert)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Ötzi: Größe und Gewicht</b><p><strong>Heft:</strong> Ca. 154 cm, ca. 50 kg, etwa 45 Jahre alt.</p><p><strong>Forschung:</strong> Die Mumie misst etwa 154 cm, das ist die Angabe im Heft. Das Südtiroler Archäologiemuseum schätzt Ötzis Größe zu Lebzeiten auf etwa 160 cm und sein Gewicht auf etwa 50 kg.</p><p><small>Quelle: iceman.it (Presseinformationen des Südtiroler Archäologiemuseums)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Ötzi: Fundort und Zeit</b><p><strong>Heft:</strong> Ötztal in den Österreichischen Alpen; Jungsteinzeit.</p><p><strong>Forschung:</strong> Ötzi wurde 1991 am Similaun in den Ötztaler Alpen gefunden, an der Grenze zwischen Österreich und Italien. Heute liegt die Mumie im Südtiroler Archäologiemuseum in Bozen (Südtirol). Das Museum ordnet ihn der Kupferzeit zu, dem Übergang von der Jungsteinzeit zur Bronzezeit.</p><p><small>Quelle: iceman.it (Presseinformationen)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Pfeile mit Schaft</b><p><strong>Heft:</strong> Jungsteinzeit.</p><p><strong>Forschung:</strong> Ältere Pfeile sind belegt: Die Stellmoor-Pfeile stammen aus der Zeit um 10 000 v. Chr., also vom Ende der Altsteinzeit. In Südafrika gibt es Pfeilspitzen von etwa 64 000 Jahren, in Europa Hinweise auf Pfeil und Bogen von etwa 54 000 Jahren.</p><p><small>Quelle: de.wikipedia.org (Geschichte des Bogens in Europa) · wissenschaft.de (Pfeil und Bogen schon vor 54 000 Jahren)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Beil mit Kupferklinge</b><p><strong>Heft:</strong> Frühe Bronzezeit.</p><p><strong>Forschung:</strong> Beile mit Kupferklinge gehören in die Kupferzeit, den Übergang zur Bronzezeit.</p><p><small>Quelle: iceman.it (Presseinformationen)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Zange aus Eisen</b><p><strong>Heft:</strong> Eisenzeit.</p><p><strong>Forschung:</strong> Eiserne Zangen sind aus der Eisenzeit belegt, zum Beispiel eine erhaltene Zange aus der Spätlatènezeit (um 120 v. Chr.) aus der Höhensiedlung Schwarzenbach.</p><p><small>Quelle: Höhensiedlung Schwarzenbach, Spätlatène (Fundbericht nicht geöffnet)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Überreste</b><p><strong>Heft:</strong> Dinge, die meist unabsichtlich zurückgelassen wurden. Keine schriftlichen Dokumente, sondern Objekte.</p><p><strong>Forschung:</strong> Nach der klassischen Definition sind Überreste alles, was unmittelbar von den Ereignissen übriggeblieben ist, etwa Gebäude, Gegenstände oder eine Rechnung. Briefe gelten meist als Traditionsquellen. Ob ein Schriftstück Überrest oder Tradition ist, hängt von der Frage ab. In der Schule werden Überreste oft als Sachquellen (Gegenstände) behandelt.</p><p><small>Quelle: de.wikipedia.org (Quelle, Geschichtswissenschaft) · histadfontes02.uzh.ch (Brandt, Quellentypologie)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Anzahl der Quellenarten</b><p><strong>Heft:</strong> Vier Quellenarten: Text-, Bild-, Gegenstands- oder Sachquellen und mündliche Quellen.</p><p><strong>Forschung:</strong> Die Zahl hängt vom Schema ab. Die Wikipedia zählt vier Grundkategorien (Sach-, Bild-, abstrakte und Textquellen) und ordnet Ton- und Filmquellen den Bildquellen zu. Lehrbücher unterscheiden sich, manche zählen Ton- oder Filmquellen gesondert.</p><p><small>Quelle: de.wikipedia.org (Quelle, Geschichtswissenschaft)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Darstellung oder Quelle</b><p><strong>Heft:</strong> Darstellungen sind später geschriebene Texte, zum Beispiel ein Geschichtsbuch.</p><p><strong>Forschung:</strong> Ob ein Text Quelle oder Darstellung ist, hängt von Entstehungszeit und Frage ab. Ein Buch von 1980 über Karl den Großen ist eine Darstellung über Karl, aber eine Quelle für die Zeit um 1980.</p><p><small>Quelle: histadfontes02.uzh.ch (Brandt, Quellentypologie)</small></p></div><div class=\"box\" style=\"--c:#c9d4e6\"><b>Bebel-Zitat</b><p><strong>Heft:</strong> Zitat von August Bebel (1840–1913).</p><p><strong>Forschung:</strong> Für diesen Satz wurde kein Beleg gefunden. Die Zuschreibung an August Bebel ist weit verbreitet, aber nicht nachgewiesen. Die früheste gefundene Verwendung stammt aus einer Bundestagsrede von Helmut Kohl (1. Juni 1995). Ob Kohl den Satz geprägt hat, ist nicht belegt.</p><p><small>Quelle: onlinebooks.library.upenn.edu (Bebel) · projekt-gutenberg.org (Die Frau und der Sozialismus)</small></p></div>";}
+var CH=[
+/* 1 */
+{id:'zeit',title:'Zeitleiste',icon:'⏳',color:'#ffad33',desc:'Die vier Epochen von der Urgeschichte bis heute',
+ lern:
+ '<p>Die Geschichte wird in <b>Epochen</b> eingeteilt. Das sind Zeitabschnitte, mit denen man Ereignisse ordnen kann. Die Grenzen folgen diesem Heft. Andere Bücher setzen sie manchmal anders.</p>'+
+ '<svg class="tl" viewBox="0 0 360 130" role="img" aria-label="Zeitleiste mit vier Epochen: Urgeschichte, Antike, Mittelalter und Neuzeit">'+
+ '<rect x="0" y="40" width="150" height="48" fill="#c48a57"/><rect x="150" y="40" width="75" height="48" fill="#e9cf8f"/><rect x="225" y="40" width="65" height="48" fill="#9cc35a"/><rect x="290" y="40" width="70" height="48" fill="#86cdf5"/>'+
+ '<g font-family="Patrick Hand,cursive" fill="#3a2a1b" text-anchor="middle"><text x="75" y="69" font-size="17">Urgeschichte</text><text x="187" y="69" font-size="14">Antike</text><text x="257" y="69" font-size="13">Mittelalter</text><text x="325" y="69" font-size="14">Neuzeit</text></g>'+
+ '<path d="M0 34V40M225 34V40M360 34V40M150 88V94M290 88V94" stroke="#3a2a1b" stroke-width="2"/>'+
+ '<g font-family="Atkinson Hyperlegible,sans-serif" font-size="13" fill="#3a2a1b"><text x="0" y="28">2 Mio. v. Chr.</text><text x="225" y="28" text-anchor="middle">500 n. Chr.</text><text x="360" y="28" text-anchor="end">heute</text><text x="150" y="110" text-anchor="middle">1000 v. Chr.</text><text x="290" y="110" text-anchor="middle">1500 n. Chr.</text></g>'+
+ '</svg>'+
+ '<p class="hint">Die Zeitleiste ist nicht maßstabsgetreu. Tippe auf eine Epoche:</p>'+
+ '<div class="ep-btns">'+
+ '<button class="ep-btn" style="--c:#c48a57" data-act="epoch" data-ep="0" aria-pressed="false">Urgeschichte</button>'+
+ '<button class="ep-btn" style="--c:#e9cf8f" data-act="epoch" data-ep="1" aria-pressed="false">Antike</button>'+
+ '<button class="ep-btn" style="--c:#9cc35a" data-act="epoch" data-ep="2" aria-pressed="false">Mittelalter</button>'+
+ '<button class="ep-btn" style="--c:#86cdf5" data-act="epoch" data-ep="3" aria-pressed="false">Neuzeit</button>'+
+ '</div>'+
+ '<div id="epd" aria-live="polite"></div>'+
+ '<div class="box" style="--c:#ffad33"><b>v. Chr. und n. Chr.</b>„v. Chr.“ heißt „vor Christi Geburt“. Dort zählen die Jahreszahlen rückwärts, auf das Jahr Christi Geburt zu. „n. Chr.“ heißt „nach Christi Geburt“ und zählt vorwärts.</div>',
+ quiz:[
+  MC('Welche Epoche dauert am längsten?',['Urgeschichte','Antike','Mittelalter','Neuzeit'],0,'Die Urgeschichte reicht von etwa 2 Millionen Jahren bis 1000 v. Chr. Das ist länger als alle anderen Epochen zusammen.'),
+  MC('In welche Epoche gehört Ötzi, der um 3300 v. Chr. lebte?',['Neuzeit','Mittelalter','Antike','Urgeschichte'],3,'Ötzi lebte vor dem Jahr 1000 v. Chr., also in der Urgeschichte.'),
+  MC('Ein Ereignis aus dem Jahr 1835 gehört zur …',['Antike','Mittelalter','Neuzeit','Urgeschichte'],2,'Die Neuzeit beginnt um 1500 n. Chr. und reicht bis heute.'),
+  MC('Was bedeutet „500 n. Chr.“?',['500 Jahre vor Christi Geburt','500 Jahre nach Christi Geburt','Das Jahr 5000','500 Jahre vor der Steinzeit'],1,'„n. Chr.“ heißt „nach Christi Geburt“.'),
+  TF('Die Zeitleiste ist maßstabsgetreu: Jede Epoche ist gleich lang.',false,'Die Zeitleiste ist schematisch. Die Urgeschichte ist viel länger als die anderen Epochen zusammen.')
+ ]},
+
+/* 2 */
+{id:'was',title:'Was ist Geschichte?',icon:'📖',color:'#ff9cc0',desc:'Wissenschaft von der Vergangenheit und wozu sie gut ist',
+ lern:
+ '<p><b>Geschichte</b> bedeutet zweierlei: die <i>Vergangenheit</i> selbst und die <i>Wissenschaft</i>, die sie erforscht. Geschichtswissenschaftlerinnen und -wissenschaftler fragen: Wie haben Menschen früher gelebt? Was war anders als heute? Wie ist unsere Gegenwart entstanden?</p>'+
+ '<div class="box" style="--c:#ff9cc0"><b>Merksatz</b>Geschichte ist die Wissenschaft von der Vergangenheit.</div>'+
+ '<h3>Geschichte betrifft alle</h3>'+
+ '<p>Nicht nur Könige und Kriege sind Geschichte. Auch Familien, Kinder, Arbeit, Essen, Kleidung und Werkzeuge gehören dazu.</p>'+
+ '<h3>Wozu lernen wir das?</h3>'+
+ '<ul><li>Wir verstehen besser, warum die Welt heute so ist, wie sie ist.</li><li>Wir lernen, Aussagen zu prüfen: Wer sagt das, und woher weiß er es?</li><li>Wir erfahren, wie andere Menschen gelebt und gedacht haben.</li></ul>'+
+ '<h3>Zeit messen</h3>'+
+ '<p>Zeit zu messen war schon immer wichtig, zum Beispiel für Ernte, Feste und Handel. Die Menschen taten das aber nicht überall gleich: mit Sonnenständen, Schattenstäben, Wasseruhren oder Kerzen.</p>'+
+ '<h3>Geschichtsbewusstsein</h3>'+
+ '<p>Wer Geschichte lernt, entwickelt ein <b>Geschichtsbewusstsein</b>. Man versteht, wie die Vergangenheit unser Leben heute beeinflusst. Geschichte ist wie eine Brücke zwischen früher und heute: Sie zeigt, woher unsere Traditionen kommen, und sie hilft, andere Kulturen zu respektieren.</p>'+
+ '<h3>Was man in Geschichte lernt</h3>'+
+ '<ul><li>wichtige Ereignisse und ihre Folgen</li><li>Entdeckungen und Erfindungen, die das Leben verändert haben</li><li>wie Menschen früher gelebt, gedacht und die Welt beeinflusst haben</li><li>wie sich die Welt bis heute verändert hat</li></ul>'+
+ '<div class="box" style="--c:#ff9cc0"><b>Zitat laut Arbeitsblatt</b>August Bebel (1840–1913) wird dieser Satz zugeschrieben: „Nur wer die Vergangenheit kennt, kann die Gegenwart verstehen und die Zukunft gestalten.“</div>',
+ quiz:[
+  TF('Geschichte beschäftigt sich nur mit Königen und Kriegen.',false,'Geschichte erforscht auch Alltag, Familien, Arbeit, Essen und Werkzeuge.'),
+  MC('Was ist die Aufgabe der Geschichtswissenschaft?',['Die Zukunft vorhersagen','Die Vergangenheit erforschen und erklären','Nur Jahreszahlen auswendig lernen','Die Gegenwart verändern'],1,'Geschichte fragt, was war, wie es war und warum es so war.'),
+  TF('Zeitmessung war früher überall gleich.',false,'Die Menschen maßen die Zeit an verschiedenen Orten mit unterschiedlichen Methoden.'),
+  MC('Warum lohnt es sich, Geschichte zu lernen?',['Damit man später nichts mehr vergisst','Damit man die Gegenwart besser versteht','Weil es in jeder Prüfung vorkommt','Damit man nicht mehr rechnen muss'],1,'Wer die Vergangenheit kennt, versteht besser, wie die Gegenwart entstanden ist.'),
+  TF('Auch Alltagsdinge wie Essen, Kleidung und Werkzeuge gehören zur Geschichte.',true,'Alles, was Menschen früher gemacht und benutzt haben, kann Geschichte erzählen.'),
+  TF('Wer Geschichte lernt, versteht besser, wie die Vergangenheit das Leben heute beeinflusst.',true,'Dieses Verständnis nennt man Geschichtsbewusstsein.'),
+  MC('Was bedeutet Geschichtsbewusstsein?',['Alle Jahreszahlen auswendig können','Verstehen, wie die Vergangenheit das heutige Leben beeinflusst','Ein gutes Gedächtnis für Namen haben','An Legenden glauben'],1,'Wer Geschichtsbewusstsein hat, sieht die Verbindung zwischen früher und heute.')
+ ]},
+
+/* 3 */
+{id:'quellen',title:'Quellen, Überreste, Darstellungen',icon:'🔎',color:'#86cdf5',desc:'Quellenarten, Überreste und Darstellungen unterscheiden',
+ lern:
+ '<p>Eine <b>Quelle</b> ist ein Zeugnis aus der Vergangenheit, das direkt aus der Zeit stammt, die wir untersuchen. Ohne Quellen wüssten wir nichts über die Vergangenheit.</p>'+
+ '<table class="ztab c"><thead><tr><th>Quellenart</th><th>Beispiele</th></tr></thead><tbody>'+
+ '<tr><th>Schriftquelle (Textquelle)</th><td>Brief, Urkunde, Tagebuch, Keilschrift-Tafel</td></tr>'+
+ '<tr><th>Bildquelle</th><td>Höhlenmalerei, Gemälde, Foto, Wandbild</td></tr>'+
+ '<tr><th>Sachquelle (Gegenstandsquelle)</th><td>Faustkeil, Knochen, Tonscherbe, Münze, Haus</td></tr>'+
+ '<tr><th>Mündliche Quelle</th><td>Erzählung, Lied, Bericht einer Zeitzeugin</td></tr>'+
+ '</tbody></table>'+
+ '<figure><img src="img/keilschrift-tontafel.jpg" alt="Keilschrift-Tontafel mit akkadischer Schrift" loading="lazy"><figcaption>Schriftquelle: Keilschrift-Tontafel in akkadischer Sprache. Bild: gemeinfrei (Public Domain), Übersetzungshilfe Manuel Molina, über Wikimedia Commons.</figcaption></figure>'+
+ '<figure><img src="img/hoehlenmalerei-lascaux.jpg" alt="Höhlenmalerei mit Tieren in der Höhle von Lascaux" loading="lazy"><figcaption>Bildquelle: Höhlenmalerei in der Höhle von Lascaux (Frankreich), etwa 17 000 Jahre alt. Foto: JoJan, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<h3>Quelle oder Darstellung?</h3>'+
+ '<p>Ein Schulbuch oder ein Dokumentarfilm über die Steinzeit ist eine <b>Darstellung</b>. Sie wurde später geschrieben oder gedreht und erklärt die Vergangenheit. Das ist hilfreich, aber es ist keine Quelle aus der Zeit selbst.</p>'+
+ '<h3>Quellen prüfen</h3>'+
+ '<ul><li>Wer hat sie gemacht?</li><li>Wann und wo ist sie entstanden?</li><li>Warum wurde sie gemacht, und für wen?</li><li>Was fehlt vielleicht?</li></ul>'+
+ '<h3>Überreste</h3>'+
+ '<p>Überreste sind Gegenstände, die sich aus früheren Zeiten bis heute erhalten haben. Meist hat man sie nicht absichtlich für die Nachwelt zurückgelassen. Beispiele sind Ruinen, Werkzeuge oder Knochen.</p>'+
+ '<p>Überreste sind Objekte, keine schriftlichen Dokumente. Trotzdem helfen sie uns, den Alltag und die Kultur früherer Zeiten zu verstehen, auch wenn keine Briefe oder Bilder erhalten sind.</p>'+
+ '<h3>Darstellungen im Geschichtsbuch</h3>'+
+ '<p>Historikerinnen und Historiker werten Quellen aus und schreiben darüber Berichte und Erklärungen. Diese Texte landen später in Geschichtsbüchern. Die meisten Texte in unserem Geschichtsbuch sind deshalb Darstellungen, die sich auf Quellen stützen.</p>'+
+ '<div class="box" style="--c:#86cdf5"><b>Merke</b>Ein einzelnes Foto oder ein einzelner Fund zeigt nur einen kleinen Ausschnitt. Deshalb braucht man viele Quellen.</div>',
+ quiz:[
+  MC('Ein Faustkeil aus der Altsteinzeit ist eine …',['Bildquelle','Sachquelle','Textquelle','mündliche Quelle'],1,'Ein Gegenstand, den Menschen hergestellt und benutzt haben, ist eine Sachquelle (auch Gegenstandsquelle).'),
+  MC('Eine Höhlenmalerei aus der Altsteinzeit ist eine …',['Bildquelle','Sachquelle','Textquelle','mündliche Quelle'],0,'Ein Bild aus der Vergangenheit ist eine Bildquelle.'),
+  MC('Ein Brief aus dem Jahr 1900 ist eine …',['Textquelle','Bildquelle','Sachquelle','mündliche Quelle'],0,'Schriftliche Zeugnisse wie Briefe heißen Schrift- oder Textquellen.'),
+  MC('Die Erzählung von Oma über ihre Kindheit ist eine …',['mündliche Quelle','Bildquelle','Sachquelle','Darstellung'],0,'Was man erzählt und weitergibt, ist eine mündliche Quelle. Erinnerungen können aber ungenau sein.'),
+  TF('Ein Schulbuch über die Steinzeit ist eine Quelle aus der Steinzeit.',false,'Das Schulbuch ist eine Darstellung. Es wurde heute geschrieben und erklärt die Steinzeit.'),
+  MC('Warum muss man Quellen prüfen?',['Weil sie immer richtig sind','Weil man wissen muss, wer, wann und warum sie entstanden ist','Weil sie alt sein müssen','Weil es sonst keine Note gibt'],1,'Nur wenn man die Entstehung kennt, kann man beurteilen, was eine Quelle aussagt.'),
+  MC('Welche dieser Quellen ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Das Steinbeil ist ein Gegenstand aus der Vergangenheit, also eine Sachquelle.'),
+  MC('Was sind Überreste?',['Texte, die absichtlich für die Nachwelt geschrieben wurden','Gegenstände, die sich aus früheren Zeiten erhalten haben','Bücher aus der Gegenwart','Lieder, die niemand aufgeschrieben hat'],1,'Überreste sind Gegenstände aus früheren Zeiten. Sie sind meist unabsichtlich erhalten geblieben.'),
+  TF('Überreste sind meist absichtlich für spätere Zeiten hinterlassen worden.',false,'Die meisten Überreste sind unabsichtlich erhalten geblieben, etwa eine Ruine oder ein verlorenes Werkzeug.'),
+  TF('Die meisten Texte in einem Geschichtsbuch sind Darstellungen.',true,'Sie wurden später geschrieben und stützen sich auf Quellen aus der Zeit selbst.'),
+  TF('Man unterscheidet vier Quellenarten.',true,'Textquelle, Bildquelle, Gegenstands- oder Sachquelle und mündliche Quelle. Es gibt auch andere Einteilungen.')
+ ]},
+
+/* 4 */
+{id:'fach',title:'Fachwissen prüfen',icon:'✅',color:'#9cc35a',desc:'Teste dein Wissen zu Geschichte und Quellen',
+ lern:
+ '<p>Hier prüfst du, was du aus den ersten Kapiteln behalten hast. Die Aussagen sind wie in einer Klassenarbeit formuliert.</p>'+
+ '<div class="box" style="--c:#9cc35a"><b>Das solltest du können</b><ul><li>Geschichte als Wissenschaft erklären</li><li>Quellenarten, Überreste und Darstellungen unterscheiden</li><li>Zeit messen und Jahreszahlen einordnen</li><li>Epochen den richtigen Zeiten zuordnen</li></ul></div>',
+ quiz:[
+  TF('Geschichte ist die Wissenschaft von der Vergangenheit.',true,'Genau das ist die Definition.'),
+  TF('Zeitmessung war schon immer wichtig, aber sie war nicht überall gleich.',true,'Die Menschen brauchten Zeitangaben überall, aber sie maßen die Zeit auf unterschiedliche Weise.'),
+  TF('Um eine Familiengeschichte zu erforschen, reicht ein einzelnes Foto meist nicht aus. Es zeigt oft nur einen Ausschnitt.',true,'Deshalb braucht man mehrere Quellen, zum Beispiel Briefe, Dokumente und Erzählungen.'),
+  TF('Eine Atomuhr gehört zur Neuzeit.',true,'Atomuhren gibt es erst seit der Mitte des 20. Jahrhunderts, also in der Neuzeit.'),
+  MC('Römische Glaswaren aus dem 1. Jahrhundert n. Chr. gehören zur …',['Urgeschichte','Antike','Mittelalter','Neuzeit'],1,'Das 1. Jahrhundert n. Chr. liegt in der Antike.'),
+  MC('Eine mittelalterliche Miniatur aus dem Jahr 1300 gehört zur …',['Antike','Mittelalter','Neuzeit','Urgeschichte'],1,'Das Jahr 1300 n. Chr. liegt im Mittelalter.'),
+  TF('Eine Bildquelle ist immer eine Textquelle.',false,'Ein Bild ist eine Bildquelle. Eine Textquelle ist ein schriftliches Zeugnis.'),
+  MC('Welche Quelle ist eine Gegenstandsquelle?',['Ein Tagebuch','Ein Steinbeil','Ein Foto einer Familie','Ein Lied'],1,'Ein Gegenstand aus der Vergangenheit ist eine Sachquelle.'),
+  TF('Im Unterricht unterscheidet man fünf Quellenarten.',false,'Im Unterricht sind es vier Quellenarten: Text-, Bild-, Sach- und mündliche Quellen. Andere Lehrbücher zählen auch Ton- oder Filmquellen.'),
+  TF('Ein Überrest ist immer ein schriftliches Dokument.',false,'Überreste sind meist Gegenstände, zum Beispiel Werkzeuge oder Knochen. Ein Brief wurde dagegen meist absichtlich geschrieben.')
+ ]},
+
+/* 5 */
+{id:'menschen',title:'Menschenarten',icon:'👣',color:'#cdb0ff',desc:'Vormensch bis Jetztmensch und die Wanderung über die Erde',
+ lern:
+ '<p>Der Mensch hat sich über Millionen Jahre entwickelt. Es gab viele Menschenarten, die meisten sind ausgestorben. Heute lebt nur noch eine: der <b>Jetztmensch</b> (Homo sapiens), also wir.</p>'+
+ '<details open><summary>Vormensch (Australopithecus)</summary><div class="det">'+
+ '<figure><img src="img/lucy-rekonstruktion.jpg" alt="Gesichtsrekonstruktion des Vormenschen Lucy" loading="lazy"><figcaption>Gesichtsrekonstruktion von „Lucy“, einem Vormenschen. Bild: Cicero Moraes, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 4,5 bis 1 Mio. Jahren, in Afrika</td></tr>'+
+ '<tr><th>Größe</th><td>etwa 100 bis 150 cm</td></tr>'+
+ '<tr><th>Gehirn</th><td>klein, etwa 400 bis 500 cm³</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Geht aufrecht auf zwei Beinen, klettert aber noch gern auf Bäume. Nutzt einfache Werkzeuge.</td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Fleisch</td></tr>'+
+ '</tbody></table></div></details>'+
+ '<details><summary>Frühmensch (Homo habilis)</summary><div class="det">'+
+ '<figure><img class="tall" src="img/homo-habilis-schaedel.jpg" alt="Nachbildung des Schädels KNM-ER 1813 (Homo habilis)" loading="lazy"><figcaption>Nachbildung des Schädels KNM-ER 1813 (Homo habilis), gefunden am Koobi Fora in Kenia. Bild: José-Manuel Benito Álvarez, gemeinfrei, über Wikimedia Commons.</figcaption></figure>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 2,4 bis 1,5 Mio. Jahren, in Afrika</td></tr>'+
+ '<tr><th>Größe</th><td>etwa 100 bis 145 cm</td></tr>'+
+ '<tr><th>Gehirn</th><td>größer als beim Vormenschen, etwa 500 bis 700 cm³</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Nutzt einfache Werkzeuge aus Stein und hat einfache sprachliche Laute.</td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Tiere</td></tr>'+
+ '</tbody></table></div></details>'+
+ '<details><summary>Urmensch (Homo erectus)</summary><div class="det">'+
+ '<figure><img class="tall" src="img/homo-erectus-rekonstruktion.jpg" alt="Zeichnerische Rekonstruktion des Kopfes eines Homo erectus" loading="lazy"><figcaption>Zeichnerische Rekonstruktion des Kopfes eines Homo erectus. Bild: Tales from the Workshop, CC0, über Wikimedia Commons.</figcaption></figure>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 2 Mio. bis 40 000 Jahren, zuerst in Afrika, dann in Europa und Asien</td></tr>'+
+ '<tr><th>Größe</th><td>160 bis 180 cm</td></tr>'+
+ '<tr><th>Gehirn</th><td>etwa 900 bis 1100 cm³</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Nutzte Feuer, einfache Steinwerkzeuge und einfache Sprache. Er wanderte weit umher.</td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Tiere</td></tr>'+
+ '</tbody></table></div></details>'+
+ '<details><summary>Neandertaler</summary><div class="det">'+
+ '<figure><img src="img/neandertaler-schaedel.jpg" alt="Schädel eines Neandertalers" loading="lazy"><figcaption>Schädel eines Neandertalers aus Le Moustier (Frankreich), ausgestellt im Neuen Museum Berlin. Foto: Gary Todd, CC0, über Wikimedia Commons.</figcaption></figure>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 130 000 bis 40 000 Jahren, in Europa und Westasien</td></tr>'+
+ '<tr><th>Größe</th><td>etwa 160 cm, kräftiger Körperbau</td></tr>'+
+ '<tr><th>Gehirn</th><td>sehr groß, etwa 1200 bis 1700 cm³</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Stellen Steinwerkzeuge und Waffen her, denken und sprechen. Sie nutzen Feuer und bestatten teilweise ihre Toten.</td></tr>'+
+ '<tr><th>Ernährung</th><td>vor allem Fleisch großer Tiere wie Mammut, Wisent und Hirsch, dazu Pflanzen</td></tr>'+
+ '</tbody></table></div></details>'+
+ '<details><summary>Jetztmensch (Homo sapiens)</summary><div class="det">'+
+ '<figure><img class="tall" src="img/homo-sapiens-schaedel.jpg" alt="Schädel eines modernen Menschen" loading="lazy"><figcaption>Schädel eines modernen Menschen (Homo sapiens), World Museum Liverpool. Foto: Rept0n1x, CC BY-SA 3.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Zeit und Ort</th><td>vor etwa 300 000 Jahren in Afrika. Vor etwa 100 000 Jahren breitete er sich über die ganze Welt aus.</td></tr>'+
+ '<tr><th>Größe</th><td>etwa 180 cm</td></tr>'+
+ '<tr><th>Gehirn</th><td>etwa 1350 cm³</td></tr>'+
+ '<tr><th>Fähigkeiten</th><td>Werkzeuge und Waffen herstellen, Häuser aus Holz bauen, außerdem Nähnadeln, Kleidung, Schmuck und Höhlenmalereien</td></tr>'+
+ '<tr><th>Ernährung</th><td>Pflanzen und Fleisch</td></tr>'+
+ '</tbody></table></div></details>'+
+ '<h3>Wie der Jetztmensch die Erde besiedelte</h3>'+
+ '<p>Der Jetztmensch stammt aus Afrika. Von dort aus zog er über die ganze Erde. Die Angaben folgen dem Unterrichtsheft (Aufgabe 3). Die Jahreszahlen sind Schätzungen.</p>'+
+ '<ol class="wege">'+
+ '<li><b>Afrika:</b> Der Jetztmensch entsteht, vor etwa 300 000 Jahren.</li>'+
+ '<li><b>Europa:</b> Er kommt vor etwa 40 000 Jahren an.</li>'+
+ '<li><b>Asien:</b> Von dort geht es weiter nach Osten und Süden, vor etwa 35 000 bis 25 000 Jahren.</li>'+
+ '<li><b>Australien:</b> Er erreicht den Kontinent vor etwa 40 000 Jahren.</li>'+
+ '<li><b>Nordamerika:</b> Nach dem Heft kam er vor etwa 11 000 Jahren dort an. Über die Beringstraße, die in der Eiszeit eine Landbrücke war, zog er vor etwa 18 000 Jahren.</li>'+
+ '<li><b>Südamerika:</b> Von Nordamerika aus, im Heft ohne Datum.</li>'+
+ '</ol>',
+ quiz:[
+  MC('Welche Menschenart ist die älteste in dieser Reihe?',['Jetztmensch','Neandertaler','Urmensch','Vormensch'],3,'Der Vormensch lebte vor etwa 4,5 bis 1 Millionen Jahren und ist damit die älteste Art.'),
+  MC('Welche Menschenart lebte in Europa und Westasien und hatte ein sehr großes Gehirn?',['Frühmensch','Neandertaler','Vormensch','Jetztmensch'],1,'Der Neandertaler lebte vor etwa 130 000 bis 40 000 Jahren in Europa und Westasien.'),
+  MC('Welche Menschenart gehört zu den ersten Steinwerkzeug-Machern?',['Vormensch','Frühmensch','Neandertaler','Jetztmensch'],1,'Die ältesten Steinwerkzeuge sind etwa 3,3 Millionen Jahre alt, ihre Hersteller sind nicht sicher bekannt. Der Frühmensch (Homo habilis) gehört zu den ersten Werkzeugmachern.'),
+  MC('Welche Menschenart stellte Faustkeile her, nutzte Feuer und wanderte aus Afrika nach Asien?',['Urmensch','Vormensch','Frühmensch','Jetztmensch'],0,'Der Urmensch (Homo erectus) hat sich über große Teile der Alten Welt ausgebreitet.'),
+  TF('Der Jetztmensch ist die einzige heute lebende Menschenart.',true,'Alle anderen Menschenarten sind ausgestorben.'),
+  TF('Der Jetztmensch ist die älteste Menschenart.',false,'Er ist eine der jüngeren Arten. Die ältesten Menschenarten sind viel älter.'),
+  MC('Welche Menschenart hatte das kleinste Gehirn?',['Vormensch','Neandertaler','Urmensch','Jetztmensch'],0,'Der Vormensch hatte ein Gehirn von etwa 400 bis 500 cm³, das ist am kleinsten.'),
+  MC('Woher stammt der Jetztmensch ursprünglich?',['Europa','Asien','Afrika','Amerika'],2,'Der Jetztmensch entstand in Afrika.'),
+  MC('Über welche Landbrücke gelangten Menschen nach Nordamerika?',['Landenge von Panama','Beringstraße','Sueskanal','Straße von Gibraltar'],1,'In der Eiszeit lag der Meeresspiegel niedriger. Dadurch war die Beringstraße eine Landbrücke.')
+ ]},
+
+/* 6 */
+{id:'altstein',title:'Altsteinzeit',icon:'🦣',color:'#e3a27a',desc:'Lager, Jagd, Werkzeuge und Kleidung der Jäger und Sammler',
+ lern:
+ '<p>Die <b>Altsteinzeit</b> ist der älteste Teil der Urgeschichte. Sie reicht von den ersten Werkzeugen, die über zwei Millionen Jahre alt sind, bis etwa 10 000 v. Chr. Die Menschen lebten vom Jagen und Sammeln. Sie zogen umher, also waren sie <b>Nomaden</b>.</p>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Wohnen: Lagerplatz</th><td>In der Nähe von Wasser und Wald, häufig unter Felsen, auch in Höhlen oder im Freien</td></tr>'+
+ '<tr><th>Behausung</th><td>Einfache Zelte aus Fellen, Zweigen und Stangen</td></tr>'+
+ '<tr><th>Ernährung</th><td>Jagd auf Waldelefanten, Wollnashörner, Pferde und Hirsche. Gesammelt wurden Wildfrüchte, Wurzeln, Eier und Honig. Dazu kamen Fische und Wasser.</td></tr>'+
+ '<tr><th>Werkzeuge und Waffen</th><td>Speere, Faustkeile, Bohrer und Hammersteine. Material: Holz, Stein, Tierknochen und Rentiergeweih</td></tr>'+
+ '<tr><th>Kleidung</th><td>Felle, zum Beispiel vom Rentier</td></tr>'+
+ '<tr><th>Siedlungsweise</th><td>Gruppen aus etwa 25 bis 30 Menschen zogen umher. Sie blieben so lange an einem Ort, wie die Umgebung sie ernähren konnte.</td></tr>'+
+ '</tbody></table>',
+ quiz:[
+  MC('Wo schlugen die Menschen der Altsteinzeit ihr Lager auf?',['Mitten in der Wüste','In der Nähe von Wasser und Wald','Auf hohen Bergen über 3000 m','In festen Häusern aus Stein'],1,'Wasser und Wald boten Nahrung und Schutz.'),
+  MC('Woraus bestanden die einfachen Behausungen?',['Aus Ziegelsteinen','Aus Fellen, Zweigen und Stangen','Aus Beton','Aus Glas'],1,'Die Menschen bauten einfache Zelte aus leicht verfügbarem Material.'),
+  TF('Die Menschen der Altsteinzeit lebten in festen Dörfern.',false,'Sie waren Nomaden und zogen mit den Tieren und Pflanzen weiter.'),
+  MC('Wie viele Menschen umfasste eine typische Gruppe?',['2 bis 3','25 bis 30','250 bis 300','2500 bis 3000'],1,'Eine Gruppe von etwa 25 bis 30 Menschen konnte sich gut versorgen.'),
+  MC('Womit jagten die Menschen der Altsteinzeit große Tiere?',['Mit Gewehren','Mit Speeren','Mit Pfeil und Bogen aus Metall','Mit Netzen aus Kunststoff'],1,'Speere waren ein wichtiges Jagdwerkzeug. Ihre Spitzen bestanden aus Holz, Knochen oder Stein.'),
+  MC('Welches Material war neben Stein noch wichtig für Werkzeuge?',['Glas','Eisen','Holz, Knochen und Geweih','Gold'],2,'Holz, Tierknochen und Rentiergeweih wurden vielfältig verarbeitet.'),
+  MC('Warum zogen die Gruppen weiter?',['Weil ihnen langweilig war','Weil die Umgebung sie nicht mehr ernähren konnte','Weil sie in der Stadt arbeiten wollten','Weil es keine Tiere gab'],1,'Sie blieben so lange, wie es genug Nahrung gab.')
+ ]},
+
+/* 7 */
+{id:'archaeo',title:'Archäologen bei der Arbeit',icon:'🏺',color:'#d8b07a',desc:'Wie Funde vorsichtig freigelegt und untersucht werden',
+ lern:
+ '<p>Die Menschen der Frühzeit haben keine Bücher hinterlassen. Deshalb suchen <b>Archäologinnen und Archäologen</b> im Boden nach Spuren. Dabei arbeiten sie nach festen Regeln.</p>'+
+ '<div class="steps">'+
+ '<div class="step"><span class="n">1</span><p>Vorsichtig eine Erdschicht nach der anderen abtragen. Jede Schicht stammt aus einer anderen Zeit. Die tiefsten Schichten sind meist die ältesten.</p></div>'+
+ '<div class="step"><span class="n">2</span><p>Den Fund langsam mit kleinen Schabern und Pinseln freilegen.</p></div>'+
+ '<div class="step"><span class="n">3</span><p>Den Fund genau zeichnen und fotografieren und seine Lage notieren. Erst danach darf er aus der Erde genommen werden.</p></div>'+
+ '</div>'+
+ '<figure><img src="img/ausgrabung.jpg" alt="Eine Ausgrabung: Ein kleiner Fund wird vorsichtig freigelegt" loading="lazy"><figcaption>Ausgrabung in Colchester (England): Ein kleiner Fund wird freigelegt. Foto: Tabitha Lawrence, Colchester Archaeological Trust, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<div class="box" style="--c:#d8b07a"><b>Warum so vorsichtig?</b>Nur so bleiben die Funde heil. Außerdem verrät die Lage im Boden viel: Wie alt ist der Fund, und was lag daneben?</div>'+
+ '<h3>Warum suchen sie nach alten Dingen?</h3>'+
+ '<p>Die Funde geben einen Einblick in die frühere Zeit. Mit ihnen gewinnt man Forschungsmaterial, um mehr über die Vergangenheit zu erfahren.</p>',
+ quiz:[
+  MC('Was machen Archäologen zuerst, wenn sie an einer Fundstelle arbeiten?',['Den Fund sofort herausziehen','Eine Erdschicht nach der anderen vorsichtig abtragen','Die Erde mit dem Bagger wegschieben','Den Boden mit Wasser fluten'],1,'Schicht für Schicht zu arbeiten schützt die Funde und zeigt, aus welcher Zeit sie stammen.'),
+  MC('Was passiert, nachdem ein Fund freigelegt ist?',['Er wird weggeworfen','Er wird genau gezeichnet und fotografiert, bevor man ihn aus der Erde nimmt','Er wird sofort zerbrochen','Er wird vergraben'],1,'Die Lage im Boden muss vor dem Bergen festgehalten werden.'),
+  MC('Warum arbeiten Archäologen so vorsichtig?',['Damit die Funde nicht kaputtgehen und ihre Lage erhalten bleibt','Damit es länger dauert','Weil sie Angst vor der Erde haben','Damit sie mehr Geld bekommen'],0,'Funde sind unersetzlich, und ihre Lage gibt wichtige Hinweise.'),
+  TF('Archäologen dürfen Funde sofort aus der Erde ziehen.',false,'Erst wird der Fund freigelegt, dann dokumentiert, und erst dann geborgen.'),
+  MC('Womit legen Archäologen einen Fund vorsichtig frei?',['Mit Hammer und Meißel','Mit kleinen Schabern und Pinseln','Mit einem Rasenmäher','Mit einem Bohrhammer'],1,'Feine Werkzeuge verhindern, dass der Fund beschädigt wird.')
+ ]},
+
+/* 8 */
+{id:'jung',title:'Jungsteinzeit',icon:'🌾',color:'#bfe27a',desc:'Sesshaft werden, Ackerbau, Viehzucht und Dörfer',
+ lern:
+ '<p>Die <b>Jungsteinzeit</b> begann im Vorderen Orient um 9000 bis 8000 v. Chr. und in Mitteleuropa um 5500 v. Chr. Danach folgten die Metallzeiten.</p>'+
+ '<h3>Die Neolithische Revolution</h3>'+
+ '<p>Bisher lebten die Menschen als Jäger und Sammler. Jetzt wurden sie <b>sesshaft</b>: Sie bauten Getreide an und hielten Tiere. Diesen großen Wandel nennt man die <b>Neolithische Revolution</b>.</p>'+
+ '<table class="ztab c"><thead><tr><th>Altsteinzeit</th><th>Jungsteinzeit</th></tr></thead><tbody>'+
+ '<tr><td>Nomaden, Jagen und Sammeln</td><td>sesshaft, Dörfer</td></tr>'+
+ '<tr><td>Wildtiere und Wildpflanzen</td><td>Ackerbau und Viehzucht</td></tr>'+
+ '<tr><td>Werkzeuge aus Stein, Holz und Knochen</td><td>geschliffene Steinbeile, Feuersteinmesser, Mahlsteine</td></tr>'+
+ '</tbody></table>'+
+ '<h3>Leben im Dorf</h3>'+
+ '<figure><img src="img/jungsteinzeit-haus.jpg" alt="Nachbau eines Hauses der Jungsteinzeit" loading="lazy"><figcaption>Nachbau eines jungsteinzeitlichen Hauses im Museum für Urgeschichte in Asparn an der Zaya (Niederösterreich). Foto: Wolfgang Glock, gemeinfrei (Public Domain), über Wikimedia Commons.</figcaption></figure>'+
+ '<ul><li><b>Häuser</b> aus Holz, Stroh und Lehm, an festen Orten</li>'+
+ '<li><b>Ernährung:</b> Getreide wie Einkorn, Emmer und Gerste. Dazu Milch, Käse und Fleisch von Schaf, Ziege, Rind und Schwein.</li>'+
+ '<li><b>Natur:</b> Wälder wurden gerodet, um Äcker und Holz zu gewinnen.</li></ul>'+
+ '<h3>Getreide mahlen</h3>'+
+ '<figure><img src="img/getreidemuehle.jpg" alt="Mahlstein mit Läufer zum Zerreiben von Getreide" loading="lazy"><figcaption>Mahlstein mit Läufer: So wurde Getreide zu Mehl zerrieben. Foto: Benutzer 고려, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<p>Das Getreide wurde zwischen zwei Steinen zu Mehl zerrieben: unten ein größerer Mahlstein, oben ein kleinerer Läufer, mit dem man hin und her rieb.</p>'+
+ '<div class="box" style="--c:#86cdf5"><b>Vorteile</b>Es gab mehr Vorräte, und man musste nicht mehr ständig weiterziehen.</div>'+
+ '<div class="box" style="--c:#ff9cc0"><b>Nachteile</b>Mäuse und Ratten fraßen die Vorräte und verbreiteten Krankheiten. Durch das enge Zusammenleben breiteten sich Krankheiten schnell aus. Nomaden und andere Gruppen überfielen manchmal die Dörfer.</div>',
+ quiz:[
+  MC('Wie nennt man den Übergang von der Jäger- und Sammlerzeit zu Ackerbau und Viehzucht?',['Industrielle Revolution','Neolithische Revolution','Französische Revolution','Digitale Revolution'],1,'Der Übergang heißt Neolithische Revolution.'),
+  MC('Welche Tiere wurden in der Jungsteinzeit gehalten?',['Löwen und Elefanten','Schaf, Ziege, Rind und Schwein','Pinguine und Robben','Hühner und Kaninchen'],1,'Schaf, Ziege, Rind und Schwein waren die ersten Nutztiere der Bauern. Der Hund wurde noch früher gezähmt.'),
+  TF('In der Jungsteinzeit wurden Wälder gerodet, um Ackerland zu gewinnen.',true,'Für Äcker brauchte man freie Flächen. Deshalb wurden Wälder gerodet.'),
+  MC('Warum waren Mäuse in den Dörfern ein Problem?',['Sie fraßen Vorräte und verbreiteten Krankheiten','Sie bauten Häuser','Sie hüteten die Tiere','Sie malten Bilder'],0,'Die Vorräte waren gefährdet, und Krankheiten breiteten sich aus.'),
+  MC('Womit wurde Getreide zu Mehl gemahlen?',['Zwischen zwei Steinen','In einer Waschmaschine','Mit einer Säge','Mit einem Hammer aus Gold'],0,'Ein Mahlstein und ein Läufer zerrieben die Körner.'),
+  TF('In der Jungsteinzeit gab es schon Brot.',true,'Aus Getreide und Wasser wurden Fladen und Brot gebacken.'),
+  MC('Was war ein Vorteil der festen Dörfer?',['Man musste nie mehr arbeiten','Man hatte mehr Vorräte und musste nicht ständig weiterziehen','Man brauchte keine Kleidung mehr','Man konnte nicht mehr jagen'],1,'Wer sesshaft ist, kann Vorräte anlegen.')
+ ]},
+
+/* 9 */
+{id:'werk',title:'Werkzeuge und ihre Funktion',icon:'🪓',color:'#4fd1c5',desc:'Acht Werkzeuge von der Steinzeit bis zur Eisenzeit',
+ lern:
+ '<p>Schon in der Altsteinzeit begannen die Menschen, Steine, Holz, Knochen, Fell oder Baumrinde zu Werkzeugen zu verarbeiten. Die Werkzeuge wurden mit der Zeit immer besser.</p>'+
+ '<figure><img src="img/faustkeil.jpg" alt="Abbildung mehrerer Faustkeile aus Feuerstein" loading="lazy"><figcaption>Faustkeile aus Feuerstein, abgebildet aus Burnham Beeches (England). Bild: Wellcome Collection, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<figure><img class="tall" src="img/steinbeil.jpg" alt="Abbildung von Steinbeilen mit Holzschaft" loading="lazy"><figcaption>Steinbeil mit Holzschaft (Abbildung 441, Tafel XLVIII) aus einem Werk des 19. Jahrhunderts. Bild: Wellcome Collection, CC BY 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<div class="tools">'+
+ TOOLS.map(function(t){return '<div class="tool">'+t.s+'<b>'+esc(t.n)+'</b><small>'+esc(t.t)+'</small><p>'+esc(t.f)+'</p></div>';}).join('')+
+ '</div>'+
+ '<figure><img src="img/pfeilspitze.jpg" alt="Blattförmige Pfeilspitze aus Feuerstein" loading="lazy"><figcaption>Pfeilspitze aus Feuerstein (blattförmig), Fund aus England. Foto: Birmingham Museums Trust (Fotograf: Duncan), CC BY-SA 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<figure><img src="img/feuersteinmesser.jpg" alt="Feuersteinklinge, ein Messer aus der Jungsteinzeit, in drei Ansichten" loading="lazy"><figcaption>Feuersteinklinge aus der Jungsteinzeit (Fund aus Epworth, England), in drei Ansichten. Foto: Martin Foreman, North Lincolnshire Museum, CC BY-SA 4.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<div class="box" style="--c:#4fd1c5"><b>Reihenfolge der Materialien</b>Stein, dann Kupfer, dann Bronze, dann Eisen. Die Zeiten überschneiden sich, und sie sind in verschiedenen Regionen unterschiedlich lang.</div>',
+ quiz:[
+  MC('Welche Funktion hatte der Faustkeil?',['Bäume fällen','Schneiden, Schaben und Schlagen','Fische fangen','Getreide mahlen'],1,'Der Faustkeil lag in der Hand und diente zum Schlagen, Schneiden und Schaben.'),
+  MC('Womit wurde ein Baum gefällt?',['Mit einem Steinbeil','Mit einem Feuersteinbohrer','Mit einer Zange','Mit einem Pfeil'],0,'Das Steinbeil hatte einen Holzstiel und eine geschliffene Klinge.'),
+  MC('Wozu diente der Feuersteinbohrer?',['Zum Bohren von Löchern, zum Beispiel in Holz oder Knochen','Zum Jagen von Tieren','Zum Mahlen von Getreide','Zum Kochen von Wasser'],0,'Mit der spitzen Klinge bohrte man Löcher.'),
+  MC('Welches Werkzeug gehört zur Bronzezeit?',['Faustkeil','Messer aus Bronze','Pfeil mit Schaft','Feuersteinbohrer'],1,'Bronze war das typische Metall der Bronzezeit. Der Faustkeil gehört zur Altsteinzeit.'),
+  MC('Welche Reihenfolge der Materialien stimmt?',['Eisen, Bronze, Stein','Stein, Kupfer, Bronze, Eisen','Bronze, Stein, Eisen','Kupfer, Eisen, Stein'],1,'Die Menschen nutzten zuerst Stein, dann Kupfer, dann Bronze und schließlich Eisen.'),
+  TF('Pfeile mit Schaft dienten vor allem zur Jagd.',true,'Mit dem Bogen schoss man die Pfeile auf Tiere ab.'),
+  MC('Welche Funktion hatte das Feuersteinmesser?',['Schneiden von Fleisch, Fell und Pflanzen','Feuer löschen','Wasser schöpfen','Stoffe färben'],0,'Die scharfe Feuersteinklinge eignete sich gut zum Schneiden.')
+ ]},
+
+/* 10 */
+{id:'oetzi',title:'Ötzi',icon:'🧊',color:'#7fb6ff',desc:'Der Steckbrief der Gletschermumie aus den Alpen',
+ lern:
+ '<p><b>Ötzi</b> ist eine Gletschermumie. Sein Körper lag mehr als 5000 Jahre im Eis und blieb dadurch fast vollständig erhalten. So wissen wir heute viel über das Leben in der späten Jungsteinzeit.</p>'+
+ '<table class="ztab"><tbody>'+
+ '<tr><th>Name</th><td>Ötzi, nach dem Ötztal benannt</td></tr>'+
+ '<tr><th>Größe</th><td>ca. 154 cm</td></tr>'+
+ '<tr><th>Gewicht</th><td>etwa 50 kg</td></tr>'+
+ '<tr><th>Alter</th><td>etwa 45 Jahre, als er starb</td></tr>'+
+ '<tr><th>Lebenszeit</th><td>um 3300 v. Chr., also vor etwa 5300 Jahren</td></tr>'+
+ '<tr><th>Fundort</th><td>1991 im Ötztal in den Österreichischen Alpen, etwa 3200 m hoch</td></tr>'+
+ '<tr><th>Tätowierungen</th><td>rund 60 Striche und Kreuze auf dem Körper</td></tr>'+
+ '</tbody></table>'+
+ '<h3>Kleidung</h3>'+
+ '<figure><img class="tall" src="img/oetzi-kleidung-replik.jpg" alt="Nachbildung der Kleidung von Ötzi" loading="lazy"><figcaption>Nachbildung der Kleidung von Ötzi im Archeoparc in Österreich. Foto: Wolfgang Sauber, CC BY-SA 3.0, über Wikimedia Commons.</figcaption></figure>'+
+ '<ul><li>Mütze aus Bärenfell</li><li>Mantel aus zusammengenähten Fellstreifen</li><li>Hose und Beinlinge aus Fell</li><li>Schuhe aus gegerbtem Hirschleder, innen mit Gras gefüttert gegen die Kälte</li></ul>'+
+ '<h3>Ausrüstung</h3>'+
+ '<figure><img src="img/kupferbeil-replik.jpg" alt="Nachbildung eines Kupferbeils mit Holzstiel" loading="lazy"><figcaption>Nachbildung von Ötzis Kupferbeil mit Holzstiel. Foto: Bullenwächter (Andreas Franzkowiak), CC BY 3.0 (wahlweise GFDL), über Wikimedia Commons.</figcaption></figure>'+
+ '<ul><li>Beil mit Kupferklinge und Holzstiel</li><li>Dolch mit Feuersteinklinge und Scheide</li><li>Bogen aus Eibenholz und ein Köcher mit Pfeilen</li><li>Birkenrindenbehälter mit glühender Glut, zum Feuermachen</li><li>Gürteltasche mit kleinen Werkzeugen</li><li>Werkzeug zum Schärfen der Steinwerkzeuge</li></ul>'+
+ '<h3>Letzte Mahlzeit</h3>'+
+ '<p>Im Magen fand man Reste von Brot aus Getreidemehl, das mit Steinen gemahlen wurde, dazu Fleisch von Rothirsch und Steinbock sowie Pflanzenpollen.</p>'+
+ '<h3>Wie starb Ötzi?</h3>'+
+ '<p>Man vermutet, dass Ötzi durch einen Pfeilschuss starb. 2001 entdeckte man die Spitze eines Pfeils in seiner Schulter. Ganz sicher ist das aber nicht.</p>',
+ quiz:[
+  MC('Wo wurde Ötzi gefunden?',['In Ägypten','In den Ötztaler Alpen','In einer Höhle in Norddeutschland','Am Nordpol'],1,'Ötzi wurde 1991 in den Ötztaler Alpen gefunden.'),
+  MC('Wie alt ist Ötzi ungefähr?',['etwa 500 Jahre','etwa 5300 Jahre','etwa 50 000 Jahre','etwa 1000 Jahre'],1,'Er lebte um 3300 v. Chr., also vor etwa 5300 Jahren.'),
+  MC('Welches Werkzeug aus Metall hatte Ötzi bei sich?',['Ein Kupferbeil','Eine Bronzezange','Ein Eisenschwert','Einen Stahlhammer'],0,'Ötzi trug ein Beil mit Kupferklinge bei sich.'),
+  MC('Was war seine letzte Mahlzeit, laut Forschung?',['Fisch und Kartoffeln','Brot mit Fleisch von Steinbock und Hirsch','Reis mit Gemüse','Nur Beeren'],1,'Im Magen fand man Reste von Brot aus Einkorn und Fleisch von Steinbock und Rothirsch.'),
+  TF('Ötzi ist eine Gletschermumie. Sein Körper blieb im Eis erhalten.',true,'Das Eis hat seinen Körper konserviert.'),
+  TF('Ötzi trug Kleidung aus Fell und Leder.',true,'Mütze, Mantel und Schuhe bestanden aus Fell und Leder.'),
+  MC('Womit wurde Feuer gemacht?',['Mit Streichhölzern','Mit einer glühenden Glut in einem Birkenrindenbehälter','Mit einem Feuerzeug','Mit Strom'],1,'Ötzi trug glühende Glut in einem Behälter aus Birkenrinde bei sich.')
+ ]},
+
+/* 11 */
+{id:'lern',title:'Lernzettel',icon:'📝',color:'#ffe94d',desc:'Das Wichtigste auf einen Blick, mit Karteikarten',
+ lern:
+ '<p>Hier steht das Wichtigste aus allen Kapiteln. Tippe auf eine Karte, um die Erklärung zu sehen.</p>'+
+ '<div class="cards">'+
+ [
+  ['Quelle','Ein Zeugnis aus der Vergangenheit, zum Beispiel ein Werkzeug, ein Bild, ein Text oder eine Erzählung.'],
+  ['Sachquelle (Gegenstandsquelle)','Ein Gegenstand aus der Vergangenheit, zum Beispiel ein Faustkeil oder ein Knochen.'],
+  ['Bildquelle','Ein Bild aus der Vergangenheit, zum Beispiel eine Höhlenmalerei oder ein Gemälde.'],
+  ['Schriftquelle (Textquelle)','Ein schriftliches Zeugnis, zum Beispiel ein Brief, eine Urkunde oder eine Keilschrift-Tafel.'],
+  ['Mündliche Quelle','Eine Erzählung, ein Lied oder ein Bericht, der mündlich weitergegeben wurde.'],
+  ['Darstellung','Eine später geschriebene Beschreibung der Vergangenheit, zum Beispiel ein Schulbuch.'],
+  ['Überrest','Ein Gegenstand aus früheren Zeiten, der meist unabsichtlich erhalten geblieben ist, zum Beispiel eine Ruine oder ein Werkzeug.'],
+  ['Geschichtsbewusstsein','Verstehen, wie die Vergangenheit das heutige Leben beeinflusst.'],
+  ['Epoche','Ein Zeitabschnitt der Geschichte: Urgeschichte, Antike, Mittelalter und Neuzeit.'],
+  ['v. Chr. / n. Chr.','„vor Christi Geburt“ und „nach Christi Geburt“.'],
+  ['Altsteinzeit','Die Zeit der Jäger und Sammler, die als Nomaden umherzogen. Werkzeuge aus Stein, Holz und Knochen.'],
+  ['Neolithische Revolution','Der Übergang von Jagen und Sammeln zu festen Dörfern, Ackerbau und Viehzucht.'],
+  ['Jungsteinzeit','Die Zeit der sesshaften Bauern. Man nutzte geschliffene Steinbeile und Mahlsteine.'],
+  ['Archäologin / Archäologe','Eine Person, die Funde im Boden freilegt und untersucht, um die Vergangenheit zu erforschen.'],
+  ['Erdschicht','Eine Schicht im Boden. Die tieferen Schichten sind meist älter.'],
+  ['Gletschermumie','Ein Körper, der im Eis konserviert wurde, zum Beispiel Ötzi.'],
+  ['Jetztmensch (Homo sapiens)','Die einzige heute lebende Menschenart. Er stammt aus Afrika.']
+ ].map(function(c){return '<button class="fc" data-act="flip" aria-expanded="false"><span class="fq">'+esc(c[0])+'</span><span class="fa">'+esc(c[1])+'</span></button>';}).join('')+
+ '</div>',
+ quiz:null},
+{id:'anhang',title:'Anhang: Stand der Forschung (nach der Arbeit lesen)',icon:'\uD83D\uDD2C',color:'#c9d4e6',desc:'Wo das Heft und die Forschung auseinandergehen',lern:ANHANG_HTML(),quiz:null}
+];
+
+/* ---------- Ansichten ---------- */
+var S={view:'home',ch:null,tab:'lernen',Q:null};
+
+function homeHTML(){
+  syncFromStore();
+  var quizzed=CH.filter(function(c){return c.quiz;});
+  var done=quizzed.filter(function(c){return starN(P.best[c.id]||0)>=2;}).length;
+  var rows=CH.map(function(c){
+    var n=starN(P.best[c.id]||0);
+    return '<button class="row" data-act="open" data-ch="'+c.id+'" style="--c:'+c.color+'">'+
+      '<span class="sticker" aria-hidden="true">'+c.icon+'</span>'+
+      '<span><span class="t">'+esc(c.title)+'</span><span class="s">'+esc(c.desc)+'</span></span>'+
+      '<span class="st" aria-label="'+(c.quiz?n+' von 3 Sternen':'Lesekapitel')+'">'+(c.quiz?stars(n):'📚')+'</span></button>';
+  }).join('');
+  return '<section class="hero"><h1>Geschichte-Lernheft</h1>'+
+    '<p class="lead">Klasse 5: Die Frühzeit des Menschen. Lies die Kapitel, übe mit den Fragen und sammle Sterne.</p>'+
+    '<p class="sum">Kapitel mit mindestens zwei Sternen: '+done+' von '+quizzed.length+'</p>'+
+    '<div class="bar" aria-hidden="true"><i style="width:'+Math.round(100*done/quizzed.length)+'%"></i></div></section>'+
+    '<div class="rows">'+rows+'</div>'+
+    '<button class="btn primary wide" data-act="mix">Gemischt üben: 10 Fragen aus allen Kapiteln</button>'+
+    '<p><small>Der Fortschritt wird nur auf diesem Gerät gespeichert.</small></p>'+
+    (STORE_OK?'':'<p class="box"><small>Dieser Browser erlaubt kein Speichern. Die Sterne bleiben nur bis zum Neuladen der Seite erhalten.</small></p>');
+}
+
+function chapterHTML(c){
+  var lernen=(S.tab!=='ueben')||!c.quiz;
+  var head='<div class="topbar"><div class="sticker" style="--c:'+c.color+'" aria-hidden="true">'+c.icon+'</div><h2>'+esc(c.title)+'</h2></div>'+
+    '<button class="link" data-act="home">← Alle Kapitel</button>';
+  var tabs=c.quiz?'<div class="tabs" role="tablist" aria-label="Ansicht"><button class="tab" role="tab" aria-selected="'+lernen+'" data-act="tab" data-tab="lernen">Lernen</button><button class="tab" role="tab" aria-selected="'+(!lernen)+'" data-act="tab" data-tab="ueben">Üben</button></div>':'';
+  var body;
+  if(!lernen){
+    var n=starN(P.best[c.id]||0);
+    body='<section class="prose"><p>'+c.quiz.length+' Fragen zu diesem Kapitel. Nach jeder Antwort siehst du die Lösung mit einer kurzen Erklärung.</p>'+
+      '<p>Deine bisher beste Leistung: <b>'+stars(n)+'</b></p>'+
+      '<button class="btn primary wide" data-act="start" data-ch="'+c.id+'">Üben starten</button></section>';
+  } else {
+    body='<section class="prose">'+c.lern+'</section>'+
+      (c.quiz?'<button class="btn primary wide" data-act="tab" data-tab="ueben">Zum Üben</button>':'<button class="btn primary wide" data-act="mix">Gemischt üben: 10 Fragen aus allen Kapiteln</button>');
+  }
+  return head+tabs+body;
+}
+
+function quizHTML(){
+  var Q=S.Q, n=Q.list.length, q=Q.list[Q.i];
+  var dots=Q.list.map(function(_,k){var c=k<Q.i?(Q.res[k]?'ok':'bad'):(k===Q.i?'cur':'');return '<i class="'+c+'"></i>';}).join('');
+  var opts=q.opts.map(function(o,k){
+    var cls='opt';
+    if(Q.answered){ if(k===q.a)cls+=' ok'; else if(k===Q.picked)cls+=' bad'; }
+    return '<button class="'+cls+'" data-act="answer" data-k="'+k+'"'+(Q.answered?' disabled':'')+'>'+esc(o)+'</button>';
+  }).join('');
+  var fb='';
+  if(Q.answered){
+    var right=Q.picked===q.a;
+    fb='<div class="fb '+(right?'good':'nope')+'" role="status"><b>'+(right?'Richtig!':'Nicht ganz.')+'</b>'+esc(q.why)+'</div>'+
+      '<button class="btn primary wide" data-act="next">'+(Q.i+1<n?'Weiter':'Ergebnis anzeigen')+'</button>';
+  }
+  return '<div class="qtop"><button class="link" data-act="abort">Abbrechen</button><span class="count">Frage '+(Q.i+1)+' von '+n+'</span></div>'+
+    '<div class="dots" aria-hidden="true">'+dots+'</div>'+
+    '<h2 class="qh">'+esc(q.q)+'</h2>'+
+    '<p class="ask"><small>'+(q.tf?'Stimmt das?':'Welche Antwort passt?')+'</small></p>'+
+    '<div class="opts">'+opts+'</div>'+fb;
+}
+
+function resultHTML(){
+  var Q=S.Q, n=Q.list.length, pct=Q.score/n, st=starN(pct);
+  var msg=st===3?'Sehr gut! Du kennst dich aus.':st===2?'Gut gemacht!':st===1?'Auf dem Weg. Lies das Kapitel noch einmal und übe weiter.':'Lies das Kapitel noch einmal. Dann klappt es beim nächsten Mal.';
+  var back=Q.ch==='mix'?'<button class="btn wide" data-act="home">Zur Startseite</button>':'<button class="btn wide" data-act="open" data-ch="'+Q.ch+'">Zurück zum Kapitel</button>';
+  return '<section class="result"><div class="big">'+Q.score+' / '+n+'</div><p class="stars" aria-label="'+st+' von 3 Sternen">'+stars(st)+'</p><p class="lead">'+msg+'</p>'+
+    '<button class="btn primary wide" data-act="again" data-ch="'+Q.ch+'">Nochmal üben</button>'+back+'</section>';
+}
+
+function render(){
+  var app=document.getElementById('app'), h='';
+  if(S.view==='home')h=homeHTML();
+  else if(S.view==='chapter')h=chapterHTML(S.ch);
+  else if(S.view==='quiz')h=quizHTML();
+  else if(S.view==='result')h=resultHTML();
+  app.innerHTML=h;
+}
+function go(v,extra){
+  S.view=v;
+  if(extra){for(var k in extra){if(Object.prototype.hasOwnProperty.call(extra,k))S[k]=extra[k];}}
+  render();
+  window.scrollTo(0,0);
+}
+
+/* ---------- Quiz ---------- */
+function startQuiz(c){
+  var pool=c?c.quiz:CH.reduce(function(a,x){return a.concat(x.quiz||[]);},[]);
+  var list=shuffle(pool);
+  if(!c)list=list.slice(0,10);
+  S.Q={ch:c?c.id:'mix',list:list.map(prep),i:0,res:[],score:0,answered:false,picked:-1};
+  go('quiz');
+}
+function answer(k){
+  var Q=S.Q;
+  if(!Q||Q.answered)return;
+  Q.answered=true; Q.picked=k;
+  var ok=k===Q.list[Q.i].a;
+  Q.res[Q.i]=ok;
+  if(ok)Q.score++;
+  render();
+  var f=document.querySelector('.fb');
+  if(f){f.setAttribute('tabindex','-1');f.focus();}
+}
+function nextQ(){
+  var Q=S.Q;
+  Q.i++; Q.answered=false; Q.picked=-1;
+  if(Q.i>=Q.list.length){finish();}
+  else{render();window.scrollTo(0,0);}
+}
+function finish(){
+  var Q=S.Q, pct=Q.score/Q.list.length;
+  if(Q.ch!=='mix'){P.best[Q.ch]=Math.max(P.best[Q.ch]||0,pct);save();}
+  go('result');
+}
+
+/* ---------- Epochen ---------- */
+function showEpoch(i){
+  var e=EPOCHS[i]; if(!e)return;
+  var btns=document.querySelectorAll('.ep-btn');
+  for(var k=0;k<btns.length;k++){btns[k].setAttribute('aria-pressed',k===i?'true':'false');}
+  var d=document.getElementById('epd');
+  if(d)d.innerHTML='<div class="box" style="--c:'+e.c+'"><b>'+esc(e.n)+' ('+esc(e.d)+')</b>'+esc(e.t)+'</div>';
+}
+
+/* ---------- Eingaben (Ereignis-Delegation) ---------- */
+document.getElementById('app').addEventListener('click',function(e){
+  var t=e.target.closest?e.target.closest('[data-act]'):null;
+  if(!t)return;
+  var a=t.getAttribute('data-act'), ch=t.getAttribute('data-ch');
+  if(a==='open'){go('chapter',{ch:byId(ch),tab:'lernen'});}
+  else if(a==='tab'){S.tab=t.getAttribute('data-tab');render();window.scrollTo(0,0);}
+  else if(a==='home'){go('home');}
+  else if(a==='start'){startQuiz(byId(ch));}
+  else if(a==='mix'){startQuiz(null);}
+  else if(a==='again'){startQuiz(byId(ch));}
+  else if(a==='answer'){answer(+t.getAttribute('data-k'));}
+  else if(a==='next'){nextQ();}
+  else if(a==='abort'){
+    if(S.Q&&S.Q.ch!=='mix'){go('chapter',{ch:byId(S.Q.ch),tab:'ueben'});}
+    else{go('home');}
+  }
+  else if(a==='epoch'){showEpoch(+t.getAttribute('data-ep'));}
+  else if(a==='flip'){var on=t.classList.toggle('open');t.setAttribute('aria-expanded',on?'true':'false');}
+});
+
+render();
+})();
+</script>
+</body>
+</html>
