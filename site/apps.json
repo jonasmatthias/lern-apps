@@ -17,6 +17,14 @@
       "path": "apps/ntw/index.html"
     },
     {
+      "id": "ntw-ka2",
+      "title": "NTW-Klassenarbeit 2, Klasse 5",
+      "desc": "Hund, System der Tiere, Wirbeltiere, Bestimmungsschlüssel, Beobachtungsprotokoll und Diagramme selbst zeichnen",
+      "icon": "🐾",
+      "color": "#c9a7ff",
+      "path": "apps/ntw-ka2/index.html"
+    },
+    {
       "id": "geschichte",
       "title": "Geschichte-Lernheft Klasse 5",
       "desc": "Frühzeit des Menschen: Zeitleiste, Quellen, Steinzeit, Werkzeuge, Ötzi und Anhang zum Stand der Forschung",
