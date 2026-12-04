@@ -1,0 +1,316 @@
+{
+  "items": [
+    {
+      "name": "Eigene Texte, Quizfragen, Lernkarten, Diagramm-Werkstatt und Zeichnungen",
+      "author": "jonasmatthias (mit Claude erstellt)",
+      "license": "Code: MIT, Inhalte: CC BY 4.0",
+      "use": "Alle Themen, Übungen und selbst gezeichneten Grafiken (Wirbelsäule, Gebiss, System der Tiere, Bestimmungsschlüssel, Diagramme)",
+      "url": "https://github.com/jonasmatthias/lern-apps",
+      "note": "Die Texte und Aufgaben sind eigene Formulierungen. Die Fachaussagen wurden an offenen Quellen geprüft (unter „Quellen zum Nachlesen“ bei jedem Thema); Texte aus Wikipedia, Schulbüchern und Arbeitsblättern wurden nicht übernommen. Das Schulbuch lag nicht vor. Inhalte von Claude können Fehler enthalten und sollten vor dem Einsatz im Unterricht gegengelesen werden."
+    },
+    {
+      "name": "Ambystoma mexicanum-pigmented wild type: Axolotl in Wildfarbe (Aufnahme in Dresden)",
+      "author": "Karol007 (Wikimedia-Commons-Benutzer)",
+      "license": "CC BY-SA 3.0 (zusätzlich GFDL; genutzt unter CC BY-SA 3.0)",
+      "use": "Merken: Steckbrief mit antippbaren Punkten (Kiemen, Auge, Maul, Vorderbein, Haut); Quizfotos (Teil im roten Ring, Larvenmerkmal)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum-pigmented_wild_type.JPG",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Aufnahme vom 21.01.2011."
+    },
+    {
+      "name": "Ajolote albino: helle Zuchtform des Axolotls im Aquarium (Acuario Michin, Guadalajara)",
+      "author": "Moisés Álvarez Domínguez (Wikimedia-Commons-Benutzer)",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Abschnitt Farben (helle Zuchtform); Quizfoto (Warum ist dieser Axolotl hell?)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ajolote_albino.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Aufnahme vom 09.06.2018. Auf Commons als Albino beschrieben; die App nennt das Tier nur „helle Zuchtform“."
+    },
+    {
+      "name": "Axolotl (Ambystoma mexicanum) egg clutch: Gelege mit Larven kurz vor dem Schlüpfen in klaren Gallerthüllen, auf Moos",
+      "author": "Brandon Antonio Segura Torres und Priscilla Vieto Bonilla (Wikimedia-Commons-Benutzer Micro.Cosmonauta)",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Eier in Gallerthülle ohne feste Schale (Amphibien-Merkmal, Fortpflanzung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Puesta_de_huevos_de_axolote_Ambystoma_mexicanum.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Aufnahme laut Commons vom 22.06.2024 (eigenes Werk, Wiki Science Competition 2025). Ersetzt das frühere, nur 382 x 243 px große Foto von Sarefo."
+    },
+    {
+      "name": "Border collie guidant un troupeau (Border Collie lenkt Schafe an einem Zaun)",
+      "author": "Aliénor Wayne (Wikimedia-Commons-Benutzerin Aliénor Wayne)",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Bild zum Hütehund; Quizfrage „Hütehund oder Herdenschutzhund?“ (Foto mit neutraler Bildbeschreibung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Border_collie_guidant_un_troupeau.jpg",
+      "note": "Verändert: auf 800 px verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Great Pyrenees Sheep Dog Guarding the Flock (Pyrenäenberghund bei einer Schafherde)",
+      "author": "Don DeBold (Flickr, über Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "use": "Merken: Bild zum Herdenschutzhund; Quizfrage „Hütehund oder Herdenschutzhund?“ (Foto mit neutraler Bildbeschreibung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_Pyrenees_Sheep_Dog_Guarding_the_Flock_(5113678413).jpg",
+      "note": "Verändert: auf 800 px verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "2013 K300 Champion Team (Schlittenhundegespann beim Kuskokwim 300)",
+      "author": "Andrea Pokrzywinski (Flickr, über Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "use": "Merken: Bild zu den Schlittenhunden",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_K300_Champion_Team_(8406232569).jpg",
+      "note": "Verändert: auf 800 px verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Assistance dog (Blindenführhund mit Führgeschirr und Haltebügel)",
+      "author": "smerikal (Flickr, über Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "use": "Merken: Bild zum Blindenführhund; Quizfrage „Welche Aufgabe, welcher Hund?“ (Foto mit neutraler Bildbeschreibung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Assistance_dog.jpg",
+      "note": "Verändert: auf 800 px verkleinert, Metadaten entfernt. Quelle: https://www.flickr.com/photos/smerikal/5555789969/ (Commons: FlickreviewR pass, cc-by-sa-2.0). Ersetzt das frühere CC0-Foto „Guide dog at RSM 2024“ (nur englische Weste, kein Bügel)."
+    },
+    {
+      "name": "Skelett eines Hundes von der Seite (Handbuch der Anatomie der Tiere für Künstler)",
+      "author": "Wilhelm Ellenberger und Hermann Baum; Zeichner: Hermann Dittrich",
+      "license": "Gemeinfrei (Public Domain, PD-old-auto-expired)",
+      "use": "Skelett, Wirbelsäule (Merken: antippbares Bild mit 11 Punkten; Quiz: Ringfragen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Dog_anatomy_lateral_skeleton_view_(full).jpg",
+      "note": "Quelle laut Commons: University of Wisconsin Digital Collections; Lizenzvorlage dort: PD-Art, PD-old-auto-expired (Vorlage mit Todesjahr 1946; Commons-Wikitext am 04.12.2026 erneut gelesen). Verändert: Kopf- und Fußzeile abgeschnitten, auf 800 px Breite verkleinert (vorher 1170 px), als JPEG neu komprimiert (Qualität 82, 50 KB, Graustufen), Metadaten entfernt. Die Beschriftung auf Commons nennt das Werk „Handbuch der Anatomie der Tiere für Künstler“ (Datum 1889 und 1911–1925); ein Bandtitel „Der Hund“ und eine Tafelnummer sind dort nicht belegt. Im Bild steht „Fig. 3.“."
+    },
+    {
+      "name": "Labrador Retriever, Porträt (Commons: Labrador Retriever portrait.jpg)",
+      "author": "Herwig Kavallar",
+      "license": "Gemeinfrei (Public Domain, vom Urheber freigegeben)",
+      "use": "Labrador als Beispiel für einen großen, lauffreudigen Hund",
+      "url": "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_portrait.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Bernhardiner im Schnee (Commons: Rey nieve.jpg)",
+      "author": "Rafael Dominguez Rodriguez (User:Yosoychicho)",
+      "license": "CC BY-SA 4.0",
+      "use": "Bernhardiner als Beispiel für eine sehr große Rasse mit hohen Kosten",
+      "url": "https://commons.wikimedia.org/wiki/File:Rey_nieve.jpg",
+      "note": "Verändert: auf 800 px Höhe verkleinert, Metadaten entfernt. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de"
+    },
+    {
+      "name": "Yorkshire Terrier Blue and Tan, Ausstellung Worms 2017 (Commons: Blue and Tan Yorkshire Terrier.jpg)",
+      "author": "Sciencia58",
+      "license": "CC0 1.0 (Public Domain Dedication)",
+      "use": "Yorkshireterrier als Beispiel für einen sehr kleinen Hund",
+      "url": "https://commons.wikimedia.org/wiki/File:Blue_and_Tan_Yorkshire_Terrier.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Ersetzt das frühere Foto (Yorkshire Terrier, May 2021.jpg von MichalPL, CC BY-SA 4.0), auf dem der Hund an einem Pfosten angebunden zu sein schien. Lizenztext: https://creativecommons.org/publicdomain/zero/1.0/deed.de"
+    },
+    {
+      "name": "Dog approaching another dog with hostile intentions (Abb. 5 aus Darwin, The Expression of the Emotions in Man and Animals, 1872)",
+      "author": "Mr. Riviere (Briton Rivière), Zeichnung für Charles Darwin, 1872",
+      "license": "gemeinfrei (Public Domain, Commons-Lizenzbaustein PD-old)",
+      "use": "Merken: Abbildung eines drohenden Hundes; Übung „Was siehst du?“ und „Welche Stimmung?“ (Quizbild)",
+      "url": "https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_5.png",
+      "note": "Verändert: von PNG in JPEG umgewandelt, auf 800 px Breite verkleinert, Metadaten entfernt. Die Hundezeichnungen (SVG) in diesem Modul sind eigene Arbeiten und liegen als Code im Modul, nicht als Datei."
+    },
+    {
+      "name": "Gerris by webrunner: Wasserläufer (Gattung Gerris) auf der Wasseroberfläche",
+      "author": "Webrunner (Wikimedia-Commons-Benutzer)",
+      "license": "CC BY-SA 3.0 (zusätzlich GFDL, wir nutzen CC BY-SA 3.0)",
+      "use": "Merken: Wasserläufer ist ein Insekt (Wanze); Quizfoto (Gruppe der Wirbellosen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Gerris_by_webrunner.JPG",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Aufnahme vom 23.05.2010. Lizenztext: https://creativecommons.org/licenses/by-sa/3.0/deed.de"
+    },
+    {
+      "name": "Carcinus maenas white background: Strandkrabbe (Carcinus maenas), freigestellt auf weißem Grund",
+      "author": "Hans Hillewaert (Benutzer Lycaon)",
+      "license": "CC BY-SA 3.0",
+      "use": "Merken: Krabbe ist ein Krebstier und wirbellos; Quizfoto (Wirbeltier oder wirbellos)",
+      "url": "https://commons.wikimedia.org/wiki/File:Carcinus_maenas_white_background.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf der Commons-Dateiseite ist das Bild bereits freigestellt (weißer Hintergrund), abgeleitet von File:Carcinus maenas.jpg, Aufnahme vom 28.09.2005. Auf dem Foto sind nicht alle zehn Beine zu sehen, die Bildunterschrift weist darauf hin. Lizenztext: https://creativecommons.org/licenses/by-sa/3.0/deed.de"
+    },
+    {
+      "name": "Hydrophis platurus 118933110: Seeschlange (Hydrophis platurus) schwimmt an der Wasseroberfläche",
+      "author": "keesgroenendijk (iNaturalist-Benutzername laut Commons-Dateiseite; https://www.inaturalist.org/users/1420134)",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Seeschlange ist ein Reptil, das Luft atmet; Quizfoto (Warum ist die Seeschlange kein Fisch?)",
+      "url": "https://commons.wikimedia.org/wiki/File:Hydrophis_platurus_118933110.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Aufnahme vom 31.03.2021. Lizenzprüfung durch den iNaturalist-Review-Bot auf Commons bestätigt (status=pass, 27.01.2022). Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de"
+    },
+    {
+      "name": "Lacerta agilis (Zauneidechse) Männchen auf einem Stein",
+      "author": "Christoph Caina (Wikimedia-Commons-Benutzer CChris)",
+      "license": "CC BY-SA 3.0",
+      "use": "Merken (Sachlich beobachten, Foto der Zauneidechse); Quizfragen zum genauen Beobachten (Foto lesen, Augen zählen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_2.JPG",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Aufnahme vom 17.05.2012. Der Lizenzabschnitt der Dateiseite nennt CC BY-SA 3.0; die Credit-Zeile im Wikitext nennt CC BY 3.0 (in Runde 2 erneut geprüft). In der App gilt vorsorglich die strengere Angabe CC BY-SA 3.0 samt Namensnennung. Die Bildunterschrift auf der Merken-Seite nennt Urheber und Lizenz und verlinkt die Lizenz (creativecommons.org) und die Dateiseite (Wikimedia Commons); sie gilt auch für das Foto in den zwei Quizfragen."
+    },
+    {
+      "name": "LissotritonVulgarisMaleWater: Teichmolch-Männchen (Lissotriton vulgaris) in Wassertracht im Aquarium",
+      "author": "Piet Spaans (Benutzer Viridiflavus)",
+      "license": "CC BY-SA 2.5",
+      "use": "Merken: Foto zur Art Teichmolch; Quizfoto: Merkmale auf dem Foto beobachten",
+      "url": "https://commons.wikimedia.org/wiki/File:LissotritonVulgarisMaleWater.JPG",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Bergmolch (Ichthyosaura alpestris) auf einem Stein",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "use": "Merken: Foto zur Art Bergmolch",
+      "url": "https://commons.wikimedia.org/wiki/File:Bergmolch_Ichthyosaura_alpestris.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Kammmolch (Triturus cristatus) bei Göttingen: dunkler Körper mit weißen Punkten an den Seiten",
+      "author": "Kryp",
+      "license": "CC0 1.0 (gemeinfrei)",
+      "use": "Merken: Foto zur Art Kammmolch (Seiten); Quizfoto: Körperseiten beim Kammmolch",
+      "url": "https://commons.wikimedia.org/wiki/File:Kammmolch-Goettingen-01.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Nördlicher Kammmolch (Triturus cristatus), Unteransicht: gelborange Bauchseite mit großen schwarzen Flecken",
+      "author": "Rrausch1974",
+      "license": "CC BY-SA 3.0 (auf Commons zusätzlich GFDL; genutzt unter CC BY-SA 3.0)",
+      "use": "Merken: Foto zur Art Kammmolch (Bauch)",
+      "url": "https://commons.wikimedia.org/wiki/File:Noerdl_kammmolch_unteransicht.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Gelbbauchunke (Bombina variegata) im Geo-Naturpark Bergstraße-Odenwald, Unteransicht im Wasser",
+      "author": "Hwbund",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Foto zur Art Gelbbauchunke (Bauch); Quizfoto: Art nach Foto",
+      "url": "https://commons.wikimedia.org/wiki/File:Gelbbauchunke_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg",
+      "note": "Verändert: auf 800 px Höhe verkleinert (Hochformat), Metadaten entfernt."
+    },
+    {
+      "name": "Bauchseite einer jungen Rotbauchunke (Bombina bombina) auf einer Hand: dunkler Bauch mit orangeroten Flecken und weißen Punkten",
+      "author": "Christian Fischer (Benutzer Fice)",
+      "license": "CC BY-SA 3.0",
+      "use": "Merken: Foto zur Art Rotbauchunke (Bauch)",
+      "url": "https://commons.wikimedia.org/wiki/File:BombinaBombinaJuv.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Eigene Aufnahme des Urhebers (Commons: Source = own, hochgeladen vom Urheber selbst, Lizenzvorlage cc-by-sa-3.0 mit Namensnennung Christian Fischer). Ersetzt das frühere Foto Bombina_bombina_3.jpg (Maciej Bonk, nur über EOL belegt, ohne Lizenzprüfung)."
+    },
+    {
+      "name": "Feuersalamander (Salamandra salamandra): schwarz mit gelben Flecken",
+      "author": "Holger Krisp",
+      "license": "CC BY 4.0",
+      "use": "Merken: Foto zur Art Feuersalamander",
+      "url": "https://commons.wikimedia.org/wiki/File:Feuersalamander_(Salamandra_salamandra)_2.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Alpensalamander (Salamandra atra) in den Allgäuer Alpen: einfarbig schwarz",
+      "author": "Remarbenny987",
+      "license": "CC BY-SA 3.0",
+      "use": "Merken: Foto zur Art Alpensalamander; Quizfoto: Art nach Foto",
+      "url": "https://commons.wikimedia.org/wiki/File:Alpensalamander_Allg%C3%A4uer_Alpen.JPG",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt."
+    },
+    {
+      "name": "Red fox 2025 05 30: Rotfuchs (Vulpes vulpes, Fähe) in Frankreich",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "use": "Merken: Beispiel Rotfuchs; Quizfoto (Ordnung, wissenschaftlicher Name)",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_fox_2025_05_30.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image (Rotfuchs, Vulpes vulpes) gekennzeichnet, Permission-Feld leer. Ersetzt ein früheres Foto, dessen Dateiseite einen Zusatzhinweis des Urhebers enthielt (Link zur Website und E-Mail-Benachrichtigung)."
+    },
+    {
+      "name": "Salamandra salamandra Odenwald: Feuersalamander beim Verlassen seines Verstecks (Kleiner Odenwald bei Heidelberg)",
+      "author": "Michael Linnenbach",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Beispiel Feuersalamander; Quizfoto (Klasse, Ordnung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_Odenwald.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Dasselbe Foto bebildert den Artikel Feuersalamander der deutschen Wikipedia."
+    },
+    {
+      "name": "Erinaceus europaeus 2: Braunbrustigel in Pori, Finnland",
+      "author": "kallerna",
+      "license": "CC BY-SA 3.0 (zusätzlich GFDL; genutzt unter CC BY-SA 3.0)",
+      "use": "Quizfoto: Ordnung Insektenfresser",
+      "url": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_2.JPG",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image (Erinaceus europaeus) gekennzeichnet."
+    },
+    {
+      "name": "Rehbock (April 2025)",
+      "author": "Romzig",
+      "license": "CC0 1.0 (gemeinfrei erklärt)",
+      "use": "Quizfoto: Ordnung Paarhufer",
+      "url": "https://commons.wikimedia.org/wiki/File:Rehbock_(April_2025).jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons in der Kategorie Quality images of Capreolus capreolus geführt."
+    },
+    {
+      "name": "Afrikanischer Wildesel (Somali-Wildesel, Equus africanus somaliensis), Zoo Hannover; Commons-Titel: Afrikanischer Esel (Equus asinus), Zoo Hannover",
+      "author": "XenonX3",
+      "license": "CC0 1.0 (gemeinfrei erklärt)",
+      "use": "Quizfoto: Ordnung Unpaarhufer",
+      "url": "https://commons.wikimedia.org/wiki/File:Afrikanischer_Esel_(Equus_asinus),_Zoo_Hannover.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Dasselbe Foto bebildert den Artikel Unpaarhufer der deutschen Wikipedia. Die Commons-Kategorie führt das Tier als Equus africanus somaliensis (Somali-Wildesel, Verwandter des Hausesels); die Ordnung Unpaarhufer stimmt in jedem Fall."
+    },
+    {
+      "name": "Humpback whale (Megaptera novaeangliae) calf Moorea 2: junger Buckelwal bei Moorea",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "use": "Quizfoto: Klasse Säugetiere (Wal)",
+      "url": "https://commons.wikimedia.org/wiki/File:Humpback_whale_(Megaptera_novaeangliae)_calf_Moorea_2.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Dasselbe Foto bebildert den Artikel Wale der deutschen Wikipedia."
+    },
+    {
+      "name": "180429-Waldmaus-01: Waldmaus (Apodemus sylvaticus)",
+      "author": "BlueBreezeWiki",
+      "license": "CC BY-SA 3.0",
+      "use": "Quizfoto: Ordnung Nagetiere",
+      "url": "https://commons.wikimedia.org/wiki/File:180429-Waldmaus-01.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Dasselbe Foto bebildert den Artikel Nagetiere der deutschen Wikipedia."
+    },
+    {
+      "name": "Europäischer Hecht (Esox lucius)",
+      "author": "HalbsHännile",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Steckbrief Fische; Quizfoto Tier erkennen (Fisch)",
+      "url": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ischer_Hecht.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Dasselbe Foto bebildert den Artikel Hecht der deutschen Wikipedia."
+    },
+    {
+      "name": "Bufo bufo (Erdkröte), Ukraine",
+      "author": "George Chernilevsky",
+      "license": "gemeinfrei (Public Domain, vom Urheber freigegeben)",
+      "use": "Merken: Steckbrief Amphibien; Quizfoto Tier erkennen (Amphib)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bufo_bufo_2015_G1.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image (Bufo bufo) gekennzeichnet. Lizenzbaustein PD-self."
+    },
+    {
+      "name": "Lacerta agilis (Zauneidechse), Weibchen, Ukraine",
+      "author": "George Chernilevsky",
+      "license": "gemeinfrei (Public Domain, vom Urheber freigegeben)",
+      "use": "Merken: Steckbrief Reptilien; Quizfoto Tier erkennen (Reptil)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lacerta_agilis_female_2013_G1.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image, Featured Picture und Bild des Tages gekennzeichnet. Lizenzbaustein PD-self."
+    },
+    {
+      "name": "Elster (Pica pica) in Madrid",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 3.0",
+      "use": "Merken: Steckbrief Vögel; Quizfoto Tier erkennen (Vogel)",
+      "url": "https://commons.wikimedia.org/wiki/File:Pica_pica_-_01.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image (Pica pica) gekennzeichnet."
+    },
+    {
+      "name": "Duck-billed platypus (Ornithorhynchus anatinus), Scottsdale, Tasmanien",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "use": "Merken: Ausnahmen (Säugetier legt Eier)",
+      "url": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale_3.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image gekennzeichnet. Das bekanntere Foto File:Platypus.jpg wurde nicht genutzt, weil es nur unter GFDL steht."
+    },
+    {
+      "name": "Three Aptenodytes patagonicus at Edinburgh Zoo 2: drei Königspinguine",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "use": "Quizfoto Tier erkennen (Vogel, flugunfähig); Bildnachweis am Ende der Merken-Seite",
+      "url": "https://commons.wikimedia.org/wiki/File:Three_Aptenodytes_patagonicus_at_Edinburgh_Zoo_2.jpg",
+      "note": "Verändert: auf 800 px Höhe bzw. Breite verkleinert (Hochformat 533 x 800 px), Metadaten entfernt. Auf Commons als Quality Image (Aptenodytes patagonicus) gekennzeichnet."
+    },
+    {
+      "name": "Blindschleiche (Anguis fragilis), Blaubeuren",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "use": "Quizfoto Tier erkennen (Reptil ohne Beine); Bildnachweis am Ende der Merken-Seite",
+      "url": "https://commons.wikimedia.org/wiki/File:Blindschleiche_Anguis_fragilis.jpg",
+      "note": "Verändert: auf 800 px Breite verkleinert, Metadaten entfernt. Auf Commons als Quality Image (Anguis fragilis) gekennzeichnet."
+    }
+  ]
+}
