@@ -32,6 +32,7 @@ const swPath = join(OUT, 'sw.js');
 const sw = readFileSync(swPath, 'utf8')
   .replace('__VERSION__', version)
   .replace('__PRECACHE__', JSON.stringify(precache, null, 2));
+if (/__(VERSION|PRECACHE)__/.test(sw)) throw new Error('sw.js: Platzhalter nicht ersetzt');
 writeFileSync(swPath, sw);
 writeFileSync(join(OUT, 'version.json'), JSON.stringify({ version, files: precache.length }) + '\n');
 console.log(`Build ok: Version ${version}, ${precache.length} Dateien im Offline-Cache`);
