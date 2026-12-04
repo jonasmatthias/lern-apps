@@ -1,5 +1,6 @@
 /* Service Worker der Lern-Apps.
-   __VERSION__ und __PRECACHE__ werden von scripts/build.mjs ersetzt (Inhalts-Hash).
+   Die Platzhalter für Version und Dateiliste (Zeilen mit const VERSION und const PRECACHE) ersetzt
+   scripts/build.mjs durch den Inhalts-Hash und die Dateiliste. Hier im Kommentar dürfen sie nicht stehen.
    Strategie: Alles wird beim Installieren vorab zwischengespeichert (offline-fähig).
    Ändert sich ein Inhalt, ändert sich der Hash, der Browser installiert eine neue Version
    im Hintergrund und die Shell zeigt "Neue Version verfügbar". */
