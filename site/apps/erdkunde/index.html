@@ -97,9 +97,9 @@ var THEMEN = [
   "icon": "🧭",
   "color": "#3c8fe0",
   "intro": [
-   "In diesem Thema lernst du, dich auf Karten und in der Landschaft zu orientieren. Eine Windrose zeigt alle Himmelsrichtungen. Zwischenrichtungen wie Nordost liegen genau zwischen zwei Hauptrichtungen.",
-   "Du übst außerdem den Sonnenlauf und den Kompass. Die Nordhalbkugel ist der nördliche Teil der Erde, in dem auch Deutschland liegt. Dazu kommen die Lage von Orten zueinander, Wegbeschreibungen mit links und rechts sowie die Kontinente und Ozeane.",
-   "Lies zuerst den Merke-Kasten, wenn ein Abschnitt einen hat. Bei Richtungsfragen hilft ein Blick auf die Windrose. Wenn du nicht weiterkommst, hilft dir der Tipp. Bei Karten-Aufgaben klickst du auf die Stelle, die gesucht ist."
+   "In diesem Thema lernst du, dich zu orientieren. Die Windrose ist ein Zeichen, das alle Himmelsrichtungen zeigt. Du übst außerdem den Sonnenlauf, den Kompass, die Lage von Orten zueinander, Wegbeschreibungen und die Kontinente und Ozeane.",
+   "Deutschland liegt auf der Nordhalbkugel. So nennt man den nördlichen Teil der Erde, also die Hälfte, die nördlich vom Äquator liegt. Der Äquator ist die gedachte Linie in der Mitte zwischen Nord- und Südpol.",
+   "So gehst du vor: Lies zuerst die Merke, wenn ein Abschnitt eine hat. Bei Zahlen gibst du nur die Zahl ohne Einheit ein. Bei Karten-Aufgaben klickst du auf den gesuchten Ort. Wenn du nicht weiterkommst, hilft dir der Tipp."
   ],
   "sections": [
    {
@@ -110,9 +110,9 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Die 8 Richtungen der Windrose",
       "text": [
-       "Die vier Hauptrichtungen sind Norden (N), Osten (O), Süden (S) und Westen (W).",
-       "Zwischen ihnen liegen die Zwischenrichtungen Nordosten (NO), Südosten (SO), Südwesten (SW) und Nordwesten (NW).",
-       "Wenn du dich vom Norden aus im Uhrzeigersinn drehst, also so wie die Zeiger einer Uhr laufen, kommst du nacheinander zu NO, O, SO, S, SW, W und NW."
+       "Die Windrose zeigt alle Himmelsrichtungen. Die vier Hauptrichtungen sind Norden (N), Osten (O), Süden (S) und Westen (W).",
+       "Zwischen zwei Hauptrichtungen liegen die Zwischenrichtungen: Nordosten (NO), Südosten (SO), Südwesten (SW) und Nordwesten (NW). Auf einer Windrose mit 16 Richtungen gibt es noch mehr, zum Beispiel NNO (Nord-Nordost).",
+       "Wenn du auf der Windrose vom Norden aus im Uhrzeigersinn weiterzählst, kommst du nacheinander zu NO, O, SO, S, SW, W und NW. Der Uhrzeigersinn ist die Richtung, in die sich die Zeiger einer Uhr drehen."
       ],
       "explanation": "Lerntext zu den acht Richtungen der Windrose."
      },
@@ -177,8 +177,8 @@ var THEMEN = [
        "SSO"
       ],
       "answer": 1,
-      "explanation": "Zwischen N und NO liegt NNO (Nord-Nordost). ONO liegt zwischen O und NO, NNW zwischen N und NW.",
-      "hint": "Die gesuchte Richtung ist eine Nord-Richtung, die sich ein Stück nach Osten dreht. Die Windrose mit 16 Richtungen hilft dir dabei."
+      "explanation": "NNO (Nord-Nordost) liegt genau zwischen Norden und Nordosten. ONO liegt zwischen Osten und Nordosten, NNW zwischen Norden und Nordwesten und SSO zwischen Süden und Südosten.",
+      "hint": "Die richtige Abkürzung beginnt mit zwei N. Welcher Buchstabe steht für Osten?"
      }
     ]
    },
@@ -192,7 +192,7 @@ var THEMEN = [
       "answers": [
        "Osten"
       ],
-      "explanation": "Die Erde dreht sich von West nach Ost. Deshalb scheint die Sonne im Osten aufzugehen.",
+      "explanation": "Die Erde dreht sich von West nach Ost. Deshalb geht die Sonne ungefähr im Osten auf.",
       "hint": "Die Sonne wandert am Himmel von einer Seite zur anderen. Denk daran, wie sich die Erde dreht."
      },
      {
@@ -202,7 +202,7 @@ var THEMEN = [
       "answers": [
        "Westen"
       ],
-      "explanation": "Die Sonne scheint vom Osten über den Himmel zu wandern. Deshalb geht sie ungefähr im Westen unter.",
+      "explanation": "Die Sonne wandert vom Osten über den Himmel. Deshalb geht sie ungefähr im Westen unter.",
       "hint": "Die gesuchte Richtung liegt dem Sonnenaufgang gegenüber."
      },
      {
@@ -210,9 +210,10 @@ var THEMEN = [
       "type": "fill",
       "prompt": "Mittags steht die Sonne in Deutschland im ____.",
       "answers": [
-       "Süden"
+       "Süden",
+       "Sueden"
       ],
-      "explanation": "Mittags steht die Sonne in Deutschland im Süden. Auf den meisten Karten zeigt der Norden nach oben, der Süden liegt dann unten.",
+      "explanation": "Deutschland liegt auf der Nordhalbkugel. Hier steht die Sonne mittags immer im Süden.",
       "hint": "Auf einer Karte zeigt der Norden meist nach oben. Was liegt dann unten?"
      },
      {
@@ -222,13 +223,13 @@ var THEMEN = [
       "answers": [
        "Norden"
       ],
-      "explanation": "Die Sonne zieht in Deutschland über den Südteil des Himmels. Im Norden bleibt sie immer unter dem Horizont, der Linie, an der Himmel und Erde scheinbar zusammentreffen.",
+      "explanation": "Die Sonne zieht in Deutschland über den Süden des Himmels und bleibt im Norden unter dem Horizont. Der Horizont ist die Linie, an der Himmel und Erde scheinbar zusammentreffen.",
       "hint": "Schau dir an, wo die Sonne mittags steht. Welche Richtung liegt genau gegenüber?"
      },
      {
       "id": "ori-09",
       "type": "choice",
-      "prompt": "Die Magnetnadel ist ein kleiner, frei drehbarer Magnet im Kompass. Was zeigt sie dir an?",
+      "prompt": "Im Kompass dreht sich eine Magnetnadel. Das ist ein kleiner Magnet, der sich frei drehen kann. Was zeigt sie dir an?",
       "options": [
        "Den genauen Ort auf der Karte",
        "Die Richtung Norden",
@@ -236,8 +237,8 @@ var THEMEN = [
        "Die Richtung zur Sonne"
       ],
       "answer": 1,
-      "explanation": "Die Erde wirkt wie ein riesiger Magnet. Die Nadel richtet sich daran aus und zeigt deshalb grob nach Norden.",
-      "hint": "Der Kompass zeigt dir keinen Ort und keine Entfernung, sondern nur eine Himmelsrichtung."
+      "explanation": "Die Erde wirkt wie ein riesiger Magnet. Die Nadel richtet sich daran aus und zeigt deshalb ungefähr nach Norden.",
+      "hint": "Die Nadel zeigt immer in dieselbe Himmelsrichtung, auch wenn die Sonne weiterwandert."
      }
     ]
    },
@@ -247,7 +248,7 @@ var THEMEN = [
      {
       "id": "ori-10",
       "type": "match",
-      "prompt": "Ordne jede Stadt der Himmelsrichtung zu, in der sie von Hannover aus liegt.",
+      "prompt": "Jeder Ort hat zwei Zahlen. Die erste ist die Breite, sie zeigt die Lage nach Norden oder Süden. Die zweite ist die Länge, sie zeigt die Lage nach Osten oder Westen. Hannover liegt bei 52,4 Grad Nord und 9,7 Grad Ost. Ordne jede Stadt der Richtung zu, in der sie von Hannover aus liegt. Hamburg: 53,6 Grad Nord und 10,0 Grad Ost. Göttingen: 51,5 Grad Nord und 9,9 Grad Ost. Osnabrück: 52,3 Grad Nord und 8,0 Grad Ost. Berlin: 52,5 Grad Nord und 13,4 Grad Ost. Die Werte sind gerundet.",
       "pairs": [
        {
         "left": "Hamburg",
@@ -267,7 +268,18 @@ var THEMEN = [
        }
       ],
       "explanation": "Hamburg liegt nördlich, Göttingen südlich, Osnabrück westlich und Berlin östlich von Hannover.",
-      "hint": "Stell dich in Hannover in die Mitte der Windrose. In welche Richtung musst du schauen, um die Stadt zu sehen?"
+      "hint": "Vergleiche bei jeder Stadt die Breite und die Länge mit Hannover. Der größere Unterschied zeigt die Hauptrichtung. Ein Unterschied bei der Breite bedeutet Norden oder Süden, bei der Länge Osten oder Westen."
+     },
+     {
+      "id": "ori-25",
+      "type": "fill",
+      "prompt": "Braunschweig liegt bei 52,27 Grad Nord und 10,52 Grad Ost. Wolfsburg liegt bei 52,42 Grad Nord und 10,79 Grad Ost. Vergleiche die Zahlen. Braunschweig liegt ____ von Wolfsburg.",
+      "answers": [
+       "südwestlich",
+       "suedwestlich"
+      ],
+      "explanation": "Braunschweig hat die kleinere Breite und die kleinere Länge. Es liegt deshalb südlich und westlich von Wolfsburg, also südwestlich.",
+      "hint": "Vergleiche zuerst die Nord-Zahlen: Ist Braunschweig weiter nördlich oder südlich? Danach kommen die Ost-Zahlen."
      }
     ]
    },
@@ -320,14 +332,38 @@ var THEMEN = [
       "unit": "m",
       "value": 1500,
       "tolerance": 0.02,
-      "explanation": "1,2 km sind 1 200 m, weil 1 km 1 000 m sind. Zusammen mit den 300 m ergibt das 1 200 m + 300 m = 1 500 m.",
+      "explanation": "1,2 km sind 1 200 m, weil 1 km 1 000 m sind. Addiert man die 300 m dazu, ergibt das 1 200 m + 300 m = 1 500 m.",
       "hint": "Rechne die Kilometer zuerst in Meter um. Dann addiere beide Strecken."
+     },
+     {
+      "id": "ori-24",
+      "type": "choice",
+      "prompt": "Ina wohnt in der Brinkstraße. Auf einem Stadtplan zeigt der Nordpfeil (das Zeichen für Norden) nach oben. Ina geht zuerst nach Westen bis zur Hauptstraße. Dann geht sie nach Norden bis zum Markt. In welcher Richtung liegt der Markt von Inas Haus aus?",
+      "options": [
+       "Nordosten",
+       "Nordwesten",
+       "Südwesten",
+       "Südosten"
+      ],
+      "answer": 1,
+      "explanation": "Ina geht erst nach Westen und dann nach Norden. Der Markt liegt deshalb im Nordwesten von ihrem Haus.",
+      "hint": "Die gesuchte Richtung liegt zwischen den beiden Richtungen, in die Ina gegangen ist."
      }
     ]
    },
    {
     "title": "Kontinente und Ozeane",
     "items": [
+     {
+      "id": "ori-21",
+      "type": "merke",
+      "prompt": "Kontinente und Ozeane",
+      "text": [
+       "Ein Kontinent ist ein riesiges Stück festes Land. Die Erde hat sieben Kontinente: Afrika, Antarktika, Asien, Australien, Europa, Nordamerika und Südamerika. Asien ist der größte Kontinent, Australien der kleinste. Antarktika liegt rund um den Südpol. Deutschland liegt in Europa.",
+       "Ein Ozean ist eine riesige Wasserfläche. Der Pazifische Ozean ist der größte Ozean der Erde. Der Atlantische Ozean liegt zwischen Amerika und Europa sowie Afrika. Der Indische Ozean liegt zwischen Afrika, Asien und Australien. Der Arktische Ozean liegt rund um den Nordpol und ist der kleinste Ozean."
+      ],
+      "explanation": "Lerntext zu Kontinenten und Ozeanen."
+     },
      {
       "id": "ori-15",
       "type": "fill",
@@ -365,6 +401,28 @@ var THEMEN = [
       "hint": "Finde zuerst die eindeutigen Paare: der größte und der kleinste Kontinent."
      },
      {
+      "id": "ori-22",
+      "type": "fill",
+      "prompt": "Der Ozean zwischen Afrika und Südamerika heißt ____.",
+      "answers": [
+       "Atlantischer Ozean",
+       "Atlantik"
+      ],
+      "explanation": "Der Atlantische Ozean liegt zwischen Afrika im Osten und Südamerika im Westen.",
+      "hint": "Dieser Ozean ist der zweitgrößte der Erde."
+     },
+     {
+      "id": "ori-23",
+      "type": "fill",
+      "prompt": "Der kleinste Ozean der Erde heißt ____.",
+      "answers": [
+       "Arktischer Ozean",
+       "Nordpolarmeer"
+      ],
+      "explanation": "Der Arktische Ozean liegt rund um den Nordpol und ist der kleinste Ozean der Erde.",
+      "hint": "Er liegt im hohen Norden, rund um den Nordpol."
+     },
+     {
       "id": "ori-17",
       "type": "map",
       "prompt": "Klicke auf den Kontinent Afrika.",
@@ -375,7 +433,7 @@ var THEMEN = [
        "lon": 20
       },
       "tolerance_km": 800,
-      "explanation": "Afrika liegt südlich von Europa. Der Äquator, die gedachte Linie in der Mitte zwischen Nord- und Südpol, verläuft quer durch diesen Kontinent.",
+      "explanation": "Afrika liegt südlich von Europa. Der Äquator verläuft quer durch diesen Kontinent.",
       "hint": "Der Kontinent liegt südlich des Mittelmeers."
      },
      {
@@ -404,7 +462,7 @@ var THEMEN = [
       },
       "tolerance_km": 1200,
       "explanation": "Der Pazifische Ozean liegt zwischen Asien und Australien im Westen und Amerika im Osten. Er ist der größte Ozean der Erde.",
-      "hint": "Suche im Pazifik, weit östlich von Asien und westlich von Amerika."
+      "hint": "Der Ozean liegt zwischen Asien und Amerika. Klicke in die große Wasserfläche dazwischen."
      },
      {
       "id": "ori-20",
@@ -430,9 +488,9 @@ var THEMEN = [
   "icon": "🗺️",
   "color": "#2fa35a",
   "intro": [
-   "In diesem Thema lernst du, wie man Orte auf der Erde genau beschreibt. Dafür nutzt man das Gradnetz, ein gedachtes Netz aus Breiten- und Längengraden. Außerdem lernst du, wie ein GPS-Gerät seinen Standort findet, und du kennst danach die 16 Bundesländer mit ihren Hauptstädten.",
-   "Lies zuerst die Merke in jedem Abschnitt. Sie erklärt den neuen Stoff. Danach beantwortest du die Aufgaben der Reihe nach. Bei Zahlen gibst du nur die Zahl ohne Einheit ein. Bei der Karte klickst du auf den Ort, den die Aufgabe nennt.",
-   "Brauchst du Hilfe, nutze den Tipp. Die Erklärung nach der Antwort zeigt dir, warum die Lösung stimmt. So arbeitest du dich Schritt für Schritt vor."
+   "In diesem Thema lernst du, Orte auf der Erde genau anzugeben. Dafür nutzt du das Gradnetz. Das ist ein gedachtes Netz aus Breitengraden und Längengraden. Mit zwei Zahlen, der Koordinate, liegt ein Ort fest. Du erfährst auch, wie ein GPS-Gerät seinen Standort findet. GPS ist ein Ortungssystem mit Satelliten im Weltall. Am Ende kennst du die 16 Bundesländer und die Hauptstadt jedes Landes, die Landeshauptstadt.",
+   "So gehst du vor: Lies zuerst die Merke in jedem Abschnitt. Sie erklärt den neuen Stoff. Danach löst du die Aufgaben der Reihe nach. Bei Zahlen gibst du nur die Zahl ohne Einheit ein. Bei der Karte klickst du auf den Ort, den die Aufgabe nennt.",
+   "Brauchst du Hilfe, nutze den Tipp. Nach jeder Antwort zeigt dir die Erklärung, warum die Lösung stimmt. So arbeitest du dich Schritt für Schritt vor."
   ],
   "sections": [
    {
@@ -476,10 +534,10 @@ var THEMEN = [
      {
       "id": "koo-04",
       "type": "calc",
-      "prompt": "Wie viele Grad liegen zwischen dem Südpol und dem Nordpol? Antworte in Grad, nur mit der Zahl.",
+      "prompt": "Wie viele Grad liegen zwischen dem Südpol und dem Nordpol? Antworte nur mit der Zahl, in Grad.",
       "value": 180,
       "tolerance": 0.001,
-      "unit": "Grad",
+      "unit": "",
       "explanation": "Der Südpol liegt bei 90 Grad Süd, der Nordpol bei 90 Grad Nord. Rechnung: 90 + 90 = 180 Grad.",
       "hint": "Rechne den Weg vom Südpol bis zum Äquator und dann vom Äquator bis zum Nordpol."
      }
@@ -516,24 +574,24 @@ var THEMEN = [
      {
       "id": "koo-07",
       "type": "choice",
-      "prompt": "Welche Koordinate passt ungefähr zu Hannover?",
+      "prompt": "Frankfurt am Main liegt bei etwa 50,1 Grad nördlicher Breite. Zwischen welchen zwei Breitengraden liegt die Stadt?",
       "options": [
-       "56 Grad nördlicher Breite und 10 Grad östlicher Länge",
-       "52 Grad nördlicher Breite und 13 Grad östlicher Länge",
-       "52 Grad nördlicher Breite und 10 Grad östlicher Länge",
-       "47 Grad nördlicher Breite und 10 Grad östlicher Länge"
+       "Zwischen 48 und 50 Grad Nord",
+       "Zwischen 50 und 52 Grad Nord",
+       "Zwischen 52 und 54 Grad Nord",
+       "Zwischen 54 und 56 Grad Nord"
       ],
-      "answer": 2,
-      "explanation": "Hannover liegt bei etwa 52 Grad Nord und 9,7 Grad Ost, gerundet also bei 52 Grad Nord und 10 Grad Ost. Die übrigen Angaben passen nicht: 56 Grad Nord liegt in Dänemark, 52 Grad Nord und 13 Grad Ost liegt nahe Berlin, 47 Grad Nord liegt in den Alpen.",
-      "hint": "Hannover liegt südlich von Hamburg."
+      "answer": 1,
+      "explanation": "Frankfurt liegt bei etwa 50,1 Grad Nord. Das ist mehr als 50 und weniger als 52 Grad, also liegt die Stadt zwischen dem 50. und dem 52. Breitengrad.",
+      "hint": "Vergleiche die Zahl 50,1 mit den Zahlen 48, 50, 52 und 54."
      },
      {
       "id": "koo-08",
       "type": "calc",
-      "prompt": "Ein Ort liegt auf 53 Grad nördlicher Breite. Wie viele Grad sind es von diesem Ort bis zum Nordpol? Antworte in Grad, nur mit der Zahl.",
+      "prompt": "Ein Ort liegt auf 53 Grad nördlicher Breite. Wie viele Grad sind es von diesem Ort bis zum Nordpol? Antworte nur mit der Zahl, in Grad.",
       "value": 37,
       "tolerance": 0.001,
-      "unit": "Grad",
+      "unit": "",
       "explanation": "Der Nordpol liegt bei 90 Grad Nord. Rechnung: 90 - 53 = 37 Grad.",
       "hint": "Der Äquator liegt bei 0 Grad, der Nordpol bei 90 Grad."
      }
@@ -572,10 +630,33 @@ var THEMEN = [
       "type": "fill",
       "prompt": "Für die Höhe und die genaue Zeit braucht der Empfänger meist noch ein weiteres Signal. Es ist das ____ Signal.",
       "answers": [
-       "vierte"
+       "vierte",
+       "4"
       ],
       "explanation": "Mit drei Signalen wird die Lage bestimmt. Das vierte Signal liefert zusätzlich die Höhe und die genaue Zeit.",
       "hint": "Du hast schon drei Satelliten gezählt. Welche Zahl kommt danach?"
+     },
+     {
+      "id": "koo-23",
+      "type": "fill",
+      "prompt": "Ein Gerät, das die Signale der Satelliten auffängt, heißt ____.",
+      "answers": [
+       "Satellitenempfänger",
+       "Satellitenempfaenger",
+       "GPS-Empfänger"
+      ],
+      "explanation": "Der Satellitenempfänger fängt die Signale der Satelliten auf. Daraus berechnet das Gerät die Position.",
+      "hint": "Das Gerät steckt zum Beispiel in einem Navigationsgerät oder einem Smartphone. Sein Name enthält das Wort Satellit."
+     },
+     {
+      "id": "koo-27",
+      "type": "fill",
+      "prompt": "Das Gerät zeigt die Position dann als Koordinate in einer digitalen ____.",
+      "answers": [
+       "Karte"
+      ],
+      "explanation": "Das Gerät zeigt den Standort als Koordinate in einer digitalen Karte an.",
+      "hint": "Lies im Lerntext zu GPS den Satz über die Anzeige am Gerät noch einmal."
      }
     ]
    },
@@ -595,17 +676,13 @@ var THEMEN = [
      },
      {
       "id": "koo-13",
-      "type": "choice",
-      "prompt": "Welches Bundesland liegt ganz im Norden und grenzt an Dänemark?",
-      "options": [
-       "Niedersachsen",
-       "Schleswig-Holstein",
-       "Mecklenburg-Vorpommern",
-       "Brandenburg"
-      ],
-      "answer": 1,
-      "explanation": "Schleswig-Holstein liegt ganz im Norden und hat eine Grenze zu Dänemark. Niedersachsen und Mecklenburg-Vorpommern grenzen nicht an Dänemark, und Brandenburg liegt im Osten.",
-      "hint": "Das Land liegt zwischen Nordsee und Ostsee."
+      "type": "calc",
+      "prompt": "Wie viele Bundesländer hat Deutschland? Antworte nur mit der Zahl.",
+      "value": 16,
+      "tolerance": 0.001,
+      "unit": "",
+      "explanation": "Deutschland hat 16 Bundesländer. Davon sind 13 Flächenländer und 3 Stadtstaaten.",
+      "hint": "Der Lerntext nennt die Zahl der Stadtstaaten und die Zahl der Flächenländer. Zähle beides zusammen."
      },
      {
       "id": "koo-14",
@@ -622,9 +699,23 @@ var THEMEN = [
       "hint": "Denk an das Land mit den Alpen im Süden."
      },
      {
+      "id": "koo-24",
+      "type": "choice",
+      "prompt": "Welches Bundesland hat die meisten Einwohner?",
+      "options": [
+       "Bayern",
+       "Nordrhein-Westfalen",
+       "Berlin",
+       "Niedersachsen"
+      ],
+      "answer": 1,
+      "explanation": "Nordrhein-Westfalen hat rund 18 Millionen Einwohner und damit mehr als jedes andere Bundesland. Bayern ist zwar das flächengrößte Land, hat aber deutlich weniger Einwohner.",
+      "hint": "Denk daran, wie viele Menschen in einem Land wohnen, nicht wie groß es ist."
+     },
+     {
       "id": "koo-15",
       "type": "match",
-      "prompt": "Deutschland-Puzzle, Teil 1: Ordne den Ländern im Norden ihre Landeshauptstadt zu.",
+      "prompt": "Ordne den Ländern im Norden ihre Landeshauptstadt zu.",
       "pairs": [
        {
         "left": "Schleswig-Holstein",
@@ -644,12 +735,12 @@ var THEMEN = [
        }
       ],
       "explanation": "Kiel, Hannover und Schwerin sind die Hauptstädte von Schleswig-Holstein, Niedersachsen und Mecklenburg-Vorpommern. Hamburg ist ein Stadtstaat, deshalb ist die Stadt zugleich das Land und seine Hauptstadt.",
-      "hint": "Bei einem der Länder heißen Land und Hauptstadt gleich."
+      "hint": "Eines der Länder besteht nur aus einer einzigen Stadt."
      },
      {
       "id": "koo-16",
       "type": "match",
-      "prompt": "Deutschland-Puzzle, Teil 2: Ordne den Ländern im Westen und Nordwesten ihre Landeshauptstadt zu.",
+      "prompt": "Ordne den Ländern im Westen Deutschlands ihre Landeshauptstadt zu.",
       "pairs": [
        {
         "left": "Bremen",
@@ -674,7 +765,7 @@ var THEMEN = [
      {
       "id": "koo-17",
       "type": "match",
-      "prompt": "Deutschland-Puzzle, Teil 3: Ordne den Ländern im Osten ihre Landeshauptstadt zu.",
+      "prompt": "Ordne den Ländern im Osten ihre Landeshauptstadt zu.",
       "pairs": [
        {
         "left": "Brandenburg",
@@ -693,13 +784,13 @@ var THEMEN = [
         "right": "Magdeburg"
        }
       ],
-      "explanation": "Potsdam gehört zu Brandenburg, Berlin ist Hauptstadt Deutschlands und zugleich ein eigenes Land. Dresden ist die Hauptstadt von Sachsen, Magdeburg die von Sachsen-Anhalt.",
+      "explanation": "Potsdam ist die Hauptstadt von Brandenburg, und Berlin ist zugleich Hauptstadt Deutschlands und ein eigenes Land. Dresden ist die Hauptstadt von Sachsen, Magdeburg die von Sachsen-Anhalt.",
       "hint": "Zwei Länder heißen fast gleich. Achte auf den Zusatz im Namen."
      },
      {
       "id": "koo-18",
       "type": "match",
-      "prompt": "Deutschland-Puzzle, Teil 4: Ordne den Ländern in der Mitte und im Süden ihre Landeshauptstadt zu.",
+      "prompt": "Ordne den Ländern in der Mitte und im Süden ihre Landeshauptstadt zu.",
       "pairs": [
        {
         "left": "Hessen",
@@ -724,8 +815,58 @@ var THEMEN = [
     ]
    },
    {
-    "title": "Karte: Hauptstädte finden",
+    "title": "Deutschland-Puzzle",
     "items": [
+     {
+      "id": "koo-28",
+      "type": "merke",
+      "prompt": "Himmelsrichtungen auf der Karte",
+      "text": [
+       "Auf einer Karte zeigt der Norden nach oben, der Süden nach unten, der Osten nach rechts und der Westen nach links. Das sind die vier Haupthimmelsrichtungen.",
+       "Zwischen zwei Haupthimmelsrichtungen liegen Zwischenrichtungen. Nordost liegt zwischen Norden und Osten. Südwest liegt zwischen Süden und Westen.",
+       "Eine Windrose zeigt alle Himmelsrichtungen. Auf einer Windrose mit 16 Teilen findest du auch Richtungen wie Nordnordost (NNO)."
+      ],
+      "explanation": "Lerntext zur Einführung. Hier gibt es keine Antwort."
+     },
+     {
+      "id": "koo-25",
+      "type": "match",
+      "prompt": "Ordne jedem Land die Himmelsrichtung zu, in der es in Deutschland liegt.",
+      "pairs": [
+       {
+        "left": "Schleswig-Holstein",
+        "right": "Norden"
+       },
+       {
+        "left": "Nordrhein-Westfalen",
+        "right": "Westen"
+       },
+       {
+        "left": "Bayern",
+        "right": "Süden"
+       },
+       {
+        "left": "Sachsen",
+        "right": "Osten"
+       }
+      ],
+      "explanation": "Schleswig-Holstein liegt im Norden, Bayern im Süden, Nordrhein-Westfalen im Westen und Sachsen im Osten Deutschlands.",
+      "hint": "Denk an die Windrose. Auf einer Karte zeigt der Norden nach oben, der Osten nach rechts."
+     },
+     {
+      "id": "koo-26",
+      "type": "choice",
+      "prompt": "Welches Bundesland grenzt sowohl an Polen als auch an Tschechien?",
+      "options": [
+       "Brandenburg",
+       "Sachsen",
+       "Bayern",
+       "Thüringen"
+      ],
+      "answer": 1,
+      "explanation": "Sachsen grenzt an beide Länder. Bayern grenzt zwar an Tschechien, aber nicht an Polen. Brandenburg grenzt an Polen, aber nicht an Tschechien.",
+      "hint": "Das Land liegt ganz im Osten Deutschlands."
+     },
      {
       "id": "koo-19",
       "type": "map",
@@ -792,9 +933,9 @@ var THEMEN = [
   "icon": "🔎",
   "color": "#e08a1e",
   "intro": [
-   "In dieser Lerneinheit lernst du, Karten zu lesen. Du erfährst, was die Legende (die Zeichenerklärung) einer Karte ist und welche Arten von Karten es gibt. Außerdem übst du, einen Stadtplan zu lesen, Höhenlinien (Linien gleicher Höhe) zu deuten und eine Faustskizze zu zeichnen. Eine Faustskizze ist eine einfache Handzeichnung.",
-   "So gehst du vor: Lies zuerst den Lerntext zu jedem Abschnitt, bevor du die Aufgaben dazu bearbeitest. Bei einer Aufgabe mit Karte klickst du auf den gesuchten Ort. Bei einer Rechnung gibst du nur die Zahl ohne Einheit ein.",
-   "Wenn du nicht weiterkommst, nutze den Tipp bei der Aufgabe. Nach jeder Antwort siehst du eine kurze Erklärung, warum die Lösung stimmt. Viel Erfolg beim Üben!"
+   "In diesem Thema lernst du, Karten zu lesen. Du erfährst, wie die Legende einer Karte funktioniert, also die Erklärung ihrer Zeichen. Außerdem lernst du die Arten von Karten kennen, wie Höhen auf einer Karte gezeigt werden und wie du mit dem Maßstab Entfernungen berechnest. Du lernst auch, wie du eine Faustskizze zeichnest. Eine Faustskizze ist eine einfache Handzeichnung, die nur das Wichtigste zeigt. Zum Schluss liest du einen Ortsplan. Das ist eine große, genaue Karte eines Ortes, zum Beispiel ein Stadtplan.",
+   "So gehst du vor: Wenn ein Abschnitt eine Merke hat, lies sie zuerst. Sie erklärt den neuen Stoff. Danach beantwortest du die Aufgaben der Reihe nach. Bei Rechnungen gibst du nur die Zahl ohne Einheit ein. Bei einer Kartenaufgabe klickst du auf die Stelle der Karte, die die Aufgabe beschreibt.",
+   "Wenn du nicht weiterkommst, nutze den Tipp. Nach jeder Antwort siehst du eine kurze Erklärung, warum die Lösung stimmt. Viel Erfolg beim Üben!"
   ],
   "sections": [
    {
@@ -803,27 +944,13 @@ var THEMEN = [
      {
       "id": "kar-01",
       "type": "merke",
-      "prompt": "Die Legende: Zeichen richtig deuten",
+      "prompt": "Legende lesen: Zeichen richtig deuten",
       "text": [
-       "Eine Karte zeigt ein Gebiet verkleinert und von oben. Damit du ihre Zeichen verstehst, gibt es die Legende. Sie steht meist am Rand der Karte.",
-       "Flüsse sind blau und durchgezogen gezeichnet. Wälder sind grün gefärbt. Bahnstrecken erkennst du an schwarzen Linien mit kurzen Querstrichen.",
-       "Auf vielen Karten zeichnet man größere Städte mit größeren Zeichen. Die Legende erklärt, welche Zeichengröße welche Stadtgröße bedeutet."
+       "Eine Karte zeigt ein Gebiet verkleinert und von oben. Die Legende ist die Zeichenerklärung der Karte. Sie erklärt, was ein Zeichen, eine Farbe oder eine Linie bedeutet.",
+       "Manche Städte und Flüsse stehen auf der Karte nicht mit Namen, sondern nur mit einer Zahl oder einem Buchstaben. Die Legende ordnet dann jeder Zahl eine Stadt und jedem Buchstaben einen Fluss zu.",
+       "Flüsse erkennst du an blauen Linien. Gebirge sind auf vielen Karten braun gefärbt. Bahnstrecken sind schwarze Linien mit kurzen Querstrichen."
       ],
       "explanation": "Die Legende erklärt die Zeichen einer Karte. Wer sie liest, versteht die Karte richtig."
-     },
-     {
-      "id": "kar-02",
-      "type": "choice",
-      "prompt": "Wozu dient die Legende einer Karte?",
-      "options": [
-       "Sie erklärt, was die Zeichen der Karte bedeuten.",
-       "Sie zeigt die höchste Stelle eines Landes.",
-       "Sie nennt die Einwohnerzahl aller Orte auf der Karte.",
-       "Sie gibt an, wann die Karte gedruckt wurde."
-      ],
-      "answer": 0,
-      "explanation": "Die Legende ist die Zeichenerklärung. Mit ihr findest du heraus, was ein Symbol oder eine Linie auf der Karte bedeutet.",
-      "hint": "Schau am Kartenrand nach."
      },
      {
       "id": "kar-03",
@@ -831,7 +958,7 @@ var THEMEN = [
       "prompt": "Ordne jedes Kartenzeichen seiner Bedeutung zu.",
       "pairs": [
        {
-        "left": "blau durchgezogene Linie",
+        "left": "blaue Linie",
         "right": "Fluss"
        },
        {
@@ -839,21 +966,69 @@ var THEMEN = [
         "right": "Bahnstrecke"
        },
        {
-        "left": "grün gefärbte Fläche",
-        "right": "Wald"
+        "left": "braune Fläche",
+        "right": "Gebirge"
        }
       ],
-      "explanation": "Ein Fluss ist ein natürliches Gewässer, das durch die Landschaft fließt. Bahnstrecken erkennst du an den Querstrichen, und Wälder sind auf Karten grün gefärbt."
+      "explanation": "Ein Fluss ist ein natürliches Gewässer, das durch die Landschaft fließt. Bahnstrecken erkennst du an den Querstrichen, und Gebirge sind auf vielen Karten braun gefärbt.",
+      "hint": "Denk an die Legende im Merke-Kasten zu diesem Abschnitt."
      },
      {
-      "id": "kar-04",
-      "type": "fill",
-      "prompt": "Eine Grenze zwischen zwei Staaten, zum Beispiel zwischen Deutschland und Polen, heißt auf der Karte ____.",
-      "answers": [
-       "Staatsgrenze"
+      "id": "kar-32",
+      "type": "match",
+      "prompt": "Ordne jedes Zeichen aus der Zeichenerklärung seiner Bedeutung zu.",
+      "pairs": [
+       {
+        "left": "Kreis mit einem Flugzeug darin",
+        "right": "Flughafen"
+       },
+       {
+        "left": "Kreis mit einem Anker darin",
+        "right": "Bootshafen"
+       },
+       {
+        "left": "Kreuzsymbol",
+        "right": "Kirche oder Kloster"
+       },
+       {
+        "left": "dicke violette Linie",
+        "right": "Staatsgrenze"
+       },
+       {
+        "left": "dünne violette Linie",
+        "right": "Ländergrenze"
+       }
       ],
-      "explanation": "Eine Staatsgrenze trennt zwei Staaten. Eine Landesgrenze trennt dagegen Bundesländer innerhalb eines Staates.",
-      "hint": "Denk an den Unterschied zu einer Landesgrenze."
+      "explanation": "Ein Flughafen hat einen Kreis mit einem Flugzeug, ein Bootshafen einen Kreis mit einem Anker. Staatsgrenzen sind dicker als Ländergrenzen, und Kirchen oder Klöster erkennst du am Kreuz.",
+      "hint": "Achte auf das, was im Kreis steht, oder auf die Dicke der Linie."
+     },
+     {
+      "id": "kar-23",
+      "type": "choice",
+      "prompt": "Auf einer Karte sind Städte mit Zahlen gekennzeichnet. Die Legende lautet: 9 Köln, 10 Leipzig, 11 Dresden, 12 Frankfurt, 13 Würzburg, 14 Karlsruhe. Welche Zahl hat die Stadt, die in Bayern am Main liegt?",
+      "options": [
+       "9",
+       "12",
+       "13",
+       "14"
+      ],
+      "answer": 2,
+      "explanation": "Würzburg liegt in Bayern am Main und hat in der Legende die Zahl 13. Frankfurt liegt zwar am Main, aber in Hessen.",
+      "hint": "Achte auf das Bundesland und den Fluss. Dann lies die Zahl der passenden Stadt in der Legende."
+     },
+     {
+      "id": "kar-24",
+      "type": "choice",
+      "prompt": "In der Legende einer Karte stehen Buchstaben für Flüsse: A steht für die Elbe, B für die Weser, C für den Rhein, D für den Main und E für die Donau. Welcher Buchstabe gehört zu dem Fluss, der durch Frankfurt am Main fließt und in den Rhein mündet?",
+      "options": [
+       "A",
+       "C",
+       "D",
+       "E"
+      ],
+      "answer": 2,
+      "explanation": "Der Main fließt durch Frankfurt am Main und mündet bei Mainz in den Rhein. In der Legende steht der Buchstabe D für den Main.",
+      "hint": "Der Name der Stadt verrät dir, welcher Fluss gemeint ist."
      }
     ]
    },
@@ -861,15 +1036,15 @@ var THEMEN = [
     "title": "Arten von Karten",
     "items": [
      {
-      "id": "kar-05",
+      "id": "kar-35",
       "type": "merke",
-      "prompt": "Drei Arten von Karten",
+      "prompt": "Arten von Karten: politisch, physisch, thematisch",
       "text": [
-       "Eine physische Karte zeigt die Natur eines Raumes. Dazu gehören Gebirge, Gewässer und Höhen.",
-       "Eine politische Karte zeigt vor allem Grenzen von Staaten und Ländern. Außerdem sind die Namen der Orte und Hauptstädte eingetragen.",
-       "Eine thematische Karte zeigt nur ein Thema, zum Beispiel das Klima oder den Verkehr. Du liest sie, indem du zuerst den Titel anschaust. Danach deutest du die Zeichen mit der Legende."
+       "Eine politische Karte zeigt vor allem Grenzen von Staaten und Ländern. Außerdem sind Orte und Hauptstädte eingetragen.",
+       "Eine physische Karte zeigt die Natur eines Raumes, also Gebirge, Gewässer und Höhen. Eine thematische Karte zeigt ein einzelnes Thema, zum Beispiel das Verkehrsnetz oder das Klima.",
+       "Ein Stadtplan zeigt einen Ort genau, mit Straßen, Plätzen und Gebäuden. Im Titel einer Karte steht, welches Thema sie behandelt."
       ],
-      "explanation": "Die Kartenarten unterscheiden sich darin, welche Informationen sie zeigen."
+      "explanation": "Jede Kartenart zeigt ein eigenes Thema. Wer die Art kennt, weiß schnell, welche Karte er für eine Frage braucht."
      },
      {
       "id": "kar-06",
@@ -882,7 +1057,8 @@ var THEMEN = [
        "Stadtplan"
       ],
       "answer": 1,
-      "explanation": "Eine physische Karte zeigt Gebirge, Gewässer und Höhen. Die anderen Arten zeigen eher Grenzen, Orte oder ein einzelnes Thema."
+      "explanation": "Eine physische Karte zeigt die Natur eines Raumes, also Gebirge, Gewässer und Höhen. Die anderen Arten zeigen eher Grenzen, Orte oder ein einzelnes Thema.",
+      "hint": "Überlege, welche Angaben du brauchst: Gebirge und ihre Höhe."
      },
      {
       "id": "kar-07",
@@ -897,66 +1073,49 @@ var THEMEN = [
       "answer": 1,
       "explanation": "Der Titel nennt das Thema der Karte. Danach hilft dir die Legende, die Zeichen zu deuten.",
       "hint": "Überlege, was auf einer Karte zuerst über das Thema verrät."
+     },
+     {
+      "id": "kar-25",
+      "type": "choice",
+      "prompt": "Auf manchen Karten werden Städte nach ihrer Einwohnerzahl in Gruppen eingeteilt. Eine Stadt hat 350 000 Einwohner. Zu welcher Gruppe gehört sie?",
+      "options": [
+       "über 1 Million Einwohner",
+       "500 000 bis 1 Million Einwohner",
+       "100 000 bis 500 000 Einwohner",
+       "unter 100 000 Einwohner"
+      ],
+      "answer": 2,
+      "explanation": "350 000 liegt zwischen 100 000 und 500 000. Die Stadt gehört deshalb zur Gruppe 100 000 bis 500 000 Einwohner.",
+      "hint": "Vergleiche die Zahl mit den Grenzen der Gruppen."
+     },
+     {
+      "id": "kar-31",
+      "type": "choice",
+      "prompt": "Du willst wissen, wo die Grenzen der Bundesländer verlaufen und wo die Landeshauptstädte liegen. Welche Kartenart zeigt dir das am besten?",
+      "options": [
+       "physische Karte",
+       "politische Karte",
+       "thematische Karte zum Klima",
+       "Stadtplan"
+      ],
+      "answer": 1,
+      "explanation": "Eine politische Karte zeigt vor allem Grenzen von Staaten und Ländern sowie die Hauptstädte. Die anderen Arten zeigen eher Natur oder ein einzelnes Thema.",
+      "hint": "Überlege, welche Karte Grenzen und die Namen der Hauptstädte zeigt."
      }
     ]
    },
    {
-    "title": "Stadtplan lesen",
+    "title": "Maßstab und Entfernung",
     "items": [
      {
-      "id": "kar-08",
-      "type": "merke",
-      "prompt": "Der Stadtplan: Flächen, Verkehr und Orte für Besucher",
-      "text": [
-       "Ein Stadtplan zeigt, wie die Flächen in der Stadt genutzt werden. Dazu gehören Wohnhäuser und Geschäfte, öffentliche Gebäude sowie Gewerbe und Industrie (Firmen und Fabriken). Grünflächen sind zum Beispiel Wälder, Parks, Wiesen, Friedhöfe und Gärten.",
-       "Beim Verkehr siehst du Straßen, Fußgängerzonen und Eisenbahnlinien. Eine Fußgängerzone ist ein Bereich, in dem vor allem Menschen zu Fuß unterwegs sind und Autos meist nicht fahren.",
-       "Auf dem Plan sind auch Zeichen für Orte, die Besucher interessieren. Dazu gehören die Information, der Parkplatz, das Parkhaus, die Tiefgarage, das Rathaus, die Kirche, das Museum und die Jugendherberge."
-      ],
-      "explanation": "Ein Stadtplan zeigt dir die Nutzung der Flächen, den Verkehr und die Orte, die für Besucher wichtig sind."
-     },
-     {
-      "id": "kar-09",
-      "type": "choice",
-      "prompt": "Auf einem Stadtplan siehst du eine große Fläche mit vielen Hallen und Lagerplätzen. Welche Flächennutzung passt am besten?",
-      "options": [
-       "Gewerbe und Industrie",
-       "Wohnhäuser und Geschäfte",
-       "Park",
-       "Friedhof"
-      ],
-      "answer": 0,
-      "explanation": "Hallen und Lagerplätze gehören zu Betrieben, in denen Waren hergestellt oder gelagert werden. Das nennt man Gewerbe und Industrie.",
-      "hint": "Denk daran, wo Firmen arbeiten."
-     },
-     {
-      "id": "kar-10",
-      "type": "match",
-      "prompt": "Ordne jede Beschreibung dem passenden Zeichen im Stadtplan zu.",
-      "pairs": [
-       {
-        "left": "Strecke, auf der Züge fahren",
-        "right": "Eisenbahn"
-       },
-       {
-        "left": "Bereich, in dem vor allem Menschen zu Fuß unterwegs sind und Autos meist nicht fahren",
-        "right": "Fußgängerzone"
-       },
-       {
-        "left": "mehrstöckiges Gebäude, in dem Autos abgestellt werden",
-        "right": "Parkhaus"
-       }
-      ],
-      "explanation": "Eine Eisenbahn führt Züge auf Gleisen. Eine Fußgängerzone ist für Autos meist gesperrt, und ein Parkhaus dient zum Abstellen von Autos."
-     },
-     {
-      "id": "kar-11",
+      "id": "kar-33",
       "type": "calc",
-      "prompt": "Ein Maßstab von 1:10 000 bedeutet: 1 cm auf der Karte entspricht 10 000 cm in der Wirklichkeit. Auf diesem Stadtplan sind zwei Kreuzungen 8 cm voneinander entfernt. Wie weit liegen sie in der Wirklichkeit auseinander? Gib die Entfernung in Metern an.",
-      "unit": "m",
-      "value": 800,
+      "prompt": "Der Maßstab 1 : 2 250 000 bedeutet: 1 cm auf der Karte entspricht 2 250 000 cm in der Wirklichkeit. Zwei Orte liegen auf der Karte 4 cm auseinander. Wie weit sind sie in der Wirklichkeit voneinander entfernt? Gib die Entfernung in Kilometern an.",
+      "unit": "km",
+      "value": 90,
       "tolerance": 0.02,
-      "explanation": "Du rechnest 8 cm × 10 000 = 80 000 cm. Weil 100 cm einen Meter ergeben, sind das 800 m.",
-      "hint": "Rechne zuerst in Zentimeter und teile am Ende durch 100."
+      "explanation": "2 250 000 cm sind 22 500 m, also 22,5 km. Bei 4 cm rechnest du 4 × 22,5 km = 90 km.",
+      "hint": "Rechne zuerst aus, wie viele Kilometer 1 cm auf der Karte entspricht."
      }
     ]
    },
@@ -970,7 +1129,7 @@ var THEMEN = [
       "text": [
        "Eine Höhenlinie verbindet alle Punkte mit der gleichen Höhe über dem Meeresspiegel. Der Meeresspiegel hat die Höhe 0 Meter. Liegen Höhenlinien eng beieinander, ist das Gelände steil.",
        "Zwischen zwei Höhenlinien liegt eine Höhenschicht. Auf vielen Karten wird sie als farbige Fläche dargestellt.",
-       "Die Höhe eines Berges ist seine absolute Höhe. Gemeint ist die Höhe über dem Meeresspiegel."
+       "Die Höhe eines Berges über dem Meeresspiegel heißt seine absolute Höhe."
       ],
       "explanation": "Höhenlinien zeigen dir die Höhe und die Form eines Geländes."
      },
@@ -985,7 +1144,8 @@ var THEMEN = [
        "Die Linie zeigt die Länge eines Flusses in Metern."
       ],
       "answer": 0,
-      "explanation": "Eine Höhenlinie verbindet Punkte mit gleicher Höhe über dem Meeresspiegel. Die Zahl an der Linie gibt diese Höhe an."
+      "explanation": "Eine Höhenlinie verbindet Punkte mit gleicher Höhe über dem Meeresspiegel. Die Zahl an der Linie gibt diese Höhe an.",
+      "hint": "Denk daran, was eine Höhenlinie verbindet."
      },
      {
       "id": "kar-14",
@@ -996,6 +1156,30 @@ var THEMEN = [
       "tolerance": 0.02,
       "explanation": "Von der Linie mit 200 Metern bis zum Gipfel sind es drei Schritte zu je 100 Metern. Also 200 m + 3 × 100 m = 500 m.",
       "hint": "Zähle die Höhenlinien einzeln durch."
+     },
+     {
+      "id": "kar-26",
+      "type": "choice",
+      "prompt": "Auf einer Karte liegen die Höhenlinien sehr eng beieinander. Was bedeutet das?",
+      "options": [
+       "Das Gelände ist flach.",
+       "Das Gelände ist steil.",
+       "Hier liegt ein großer See.",
+       "Hier fließt ein breiter Fluss."
+      ],
+      "answer": 1,
+      "explanation": "Wenn sich die Höhe auf kurzer Strecke stark ändert, liegen die Höhenlinien dicht beieinander. Dann ist das Gelände steil.",
+      "hint": "Überlege, wie schnell sich die Höhe ändert, wenn die Linien dicht liegen."
+     },
+     {
+      "id": "kar-34",
+      "type": "calc",
+      "prompt": "Auf einer Karte liegen zwei Höhenlinien bei 500 m und bei 1 000 m. Der Raum zwischen ihnen ist eine Höhenschicht. Wie viele Meter Höhenunterschied hat diese Schicht? Gib die Zahl in Metern an.",
+      "unit": "m",
+      "value": 500,
+      "tolerance": 0.02,
+      "explanation": "Der Höhenunterschied ist die Differenz der beiden Höhen. 1 000 m minus 500 m ergibt 500 m.",
+      "hint": "Zieh die kleinere Höhe von der größeren ab."
      }
     ]
    },
@@ -1008,8 +1192,8 @@ var THEMEN = [
       "prompt": "Die Faustskizze Schritt für Schritt",
       "text": [
        "Eine Faustskizze ist eine einfache Handzeichnung eines Gebiets. Du zeichnest sie frei, ohne Lineal und ohne genaue Maße. Sie zeigt nur das Wichtigste.",
-       "Du gehst in dieser Reihenfolge vor: Zuerst zeichnest du den Umriss des Gebiets. Danach kommen die Gewässer, dann die Gebirge und zuletzt die Städte. Ein Gradnetz aus Längen- und Breitengraden kann dir als Hilfslinie helfen.",
-       "Städte schreibst du oft abgekürzt. Dafür nimmst du den Anfangsbuchstaben des Ortsnamens."
+       "Du gehst in dieser Reihenfolge vor: Zuerst legst du das Gradnetz als Hilfslinien an. Das Gradnetz besteht aus den gedachten Längen- und Breitengraden. Danach zeichnest du die Gewässer, also Flüsse, Kanäle und Seen. Zuletzt ergänzt du die Gebirge und die Städte.",
+       "Städte schreibst du oft abgekürzt, zum Beispiel nur mit dem Anfangsbuchstaben des Ortsnamens."
       ],
       "explanation": "Eine Faustskizze hilft dir, die wichtigsten Teile einer Karte schnell festzuhalten."
      },
@@ -1019,70 +1203,32 @@ var THEMEN = [
       "prompt": "Du beginnst eine Faustskizze nach einer physischen Karte. Womit fängst du an?",
       "options": [
        "mit den Gebirgen",
-       "mit dem Umriss des Gebiets",
+       "mit dem Gradnetz als Hilfslinien",
        "mit den Städten",
        "mit den Gewässern"
       ],
       "answer": 1,
-      "explanation": "Zuerst zeichnest du den Umriss des Gebiets. Danach folgen die Gewässer, dann die Gebirge und zuletzt die Städte.",
-      "hint": "Was legt die Form deiner Zeichnung zuerst fest?"
+      "explanation": "Zuerst legst du das Gradnetz als Hilfslinien an. Danach folgen die Gewässer, dann die Gebirge und zuletzt die Städte.",
+      "hint": "Lies den Merke-Kasten zur Faustskizze noch einmal. Dort steht, was du zuerst machst."
      },
      {
-      "id": "kar-17",
-      "type": "fill",
-      "prompt": "Die Abkürzung für Hannover in einer Faustskizze lautet ____.",
-      "answers": [
-       "H"
-      ],
-      "explanation": "Städte kürzt du in der Faustskizze mit dem Anfangsbuchstaben ab. Hannover beginnt mit H."
-     }
-    ]
-   },
-   {
-    "title": "Orte auf der Karte finden",
-    "items": [
-     {
-      "id": "kar-18",
-      "type": "merke",
-      "prompt": "Himmelsrichtungen und Windrose",
-      "text": [
-       "Die Windrose ist ein Zeichen mit allen Himmelsrichtungen. Mit ihr bestimmst du, in welche Richtung ein Ort liegt. Die vier Hauptrichtungen sind Norden, Osten, Süden und Westen.",
-       "Dazwischen liegen Nordost, Südost, Südwest und Nordwest. Nordost liegt zum Beispiel zwischen Norden und Osten.",
-       "Die 16-teilige Windrose hat weitere Richtungen, zum Beispiel Nordnordost (NNO) oder Westsüdwest (WSW)."
-      ],
-      "explanation": "Mit den Himmelsrichtungen beschreibst du, wo ein Ort im Verhältnis zu einem anderen liegt."
-     },
-     {
-      "id": "kar-19",
+      "id": "kar-28",
       "type": "choice",
-      "prompt": "Du stehst in Flensburg. In welcher Richtung liegt Kiel?",
+      "prompt": "Spessart, Steigerwald und Odenwald sind Gebirge in Deutschland. Welche Beschreibung passt zu diesen drei Gebirgen?",
       "options": [
-       "Nordwest",
-       "Südost",
-       "Nordost",
-       "Südwest"
+       "Hochgebirge mit Gletschern und Gipfeln über 4 000 Metern",
+       "Mittelgebirge mit runden Bergrücken und Höhen meist unter 1 000 Metern",
+       "flache Tiefebene an der Nordseeküste",
+       "Wüste mit Sanddünen"
       ],
       "answer": 1,
-      "explanation": "Kiel liegt südlich und östlich von Flensburg. Die Richtung dazwischen ist Südost.",
-      "hint": "Auf den meisten Karten liegt Norden oben."
-     },
-     {
-      "id": "kar-20",
-      "type": "map",
-      "prompt": "Klicke auf die Landeshauptstadt von Niedersachsen.",
-      "region": "de",
-      "target": {
-       "name": "Hannover",
-       "lat": 52.37,
-       "lon": 9.73
-      },
-      "tolerance_km": 30,
-      "explanation": "Hannover ist die Landeshauptstadt von Niedersachsen. Dort sitzt die Landesregierung."
+      "explanation": "Mittelgebirge sind niedriger und runder als die Alpen. Alle drei Gebirge liegen deutlich unter 1 000 Metern.",
+      "hint": "Denk an Gebirge, die nicht so hoch sind wie die Alpen."
      },
      {
       "id": "kar-21",
       "type": "map",
-      "prompt": "Klicke auf die Stadt, in der der Main in den Rhein mündet.",
+      "prompt": "Der Main mündet bei einer Stadt in den Rhein. Klicke auf diese Stadt. Sie liegt in Rheinland-Pfalz.",
       "region": "de",
       "target": {
        "name": "Mainz",
@@ -1090,20 +1236,86 @@ var THEMEN = [
        "lon": 8.27
       },
       "tolerance_km": 25,
-      "explanation": "Der Main fließt bei Mainz in den Rhein. Mainz ist die Landeshauptstadt von Rheinland-Pfalz."
+      "explanation": "Der Main fließt bei Mainz in den Rhein. Mainz ist die Landeshauptstadt von Rheinland-Pfalz.",
+      "hint": "Die Stadt liegt westlich vom Rhein."
      },
      {
-      "id": "kar-22",
+      "id": "kar-29",
       "type": "map",
-      "prompt": "Klicke auf die Landeshauptstadt von Bayern.",
+      "prompt": "Klicke auf die größte Stadt in Unterfranken. Unterfranken ist ein Gebiet im Norden Bayerns. Die Stadt liegt am Main.",
       "region": "de",
       "target": {
-       "name": "München",
-       "lat": 48.14,
-       "lon": 11.58
+       "name": "Würzburg",
+       "lat": 49.79,
+       "lon": 9.95
       },
-      "tolerance_km": 30,
-      "explanation": "München ist die Landeshauptstadt von Bayern. Die Stadt liegt im Süden des Landes."
+      "tolerance_km": 25,
+      "explanation": "Würzburg ist die größte Stadt in Unterfranken und liegt am Main.",
+      "hint": "Die Stadt liegt etwa in der Mitte zwischen Frankfurt und Nürnberg."
+     },
+     {
+      "id": "kar-30",
+      "type": "map",
+      "prompt": "Klicke auf die Stadt, bei der der Neckar in den Rhein mündet. Die Stadt liegt in Baden-Württemberg.",
+      "region": "de",
+      "target": {
+       "name": "Mannheim",
+       "lat": 49.49,
+       "lon": 8.47
+      },
+      "tolerance_km": 25,
+      "explanation": "Der Neckar mündet bei Mannheim in den Rhein. Mannheim liegt in Baden-Württemberg, am Rhein.",
+      "hint": "Gegenüber am anderen Rheinufer liegt Ludwigshafen."
+     }
+    ]
+   },
+   {
+    "title": "Ortspläne",
+    "items": [
+     {
+      "id": "kar-09",
+      "type": "choice",
+      "prompt": "Auf einem Stadtplan siehst du eine große Fläche mit vielen Hallen und Lagerplätzen. Welche Nutzung passt am besten?",
+      "options": [
+       "Gewerbe und Industrie",
+       "Wohnhäuser und Geschäfte",
+       "Park",
+       "Friedhof"
+      ],
+      "answer": 0,
+      "explanation": "Hallen und Lagerplätze gehören zu Betrieben, in denen Waren hergestellt oder gelagert werden. Das nennt man Gewerbe und Industrie.",
+      "hint": "Denk daran, wo Firmen arbeiten."
+     },
+     {
+      "id": "kar-10",
+      "type": "match",
+      "prompt": "Ordne jede Beschreibung dem passenden Zeichen eines Stadtplans zu.",
+      "pairs": [
+       {
+        "left": "Strecke, auf der Züge fahren",
+        "right": "Eisenbahn"
+       },
+       {
+        "left": "Bereich, in dem vor allem Menschen zu Fuß unterwegs sind und Autos meist nicht fahren",
+        "right": "Fußgängerzone"
+       },
+       {
+        "left": "mehrstöckiges Gebäude, in dem Autos abgestellt werden",
+        "right": "Parkhaus"
+       }
+      ],
+      "explanation": "Eine Eisenbahn führt Züge auf Gleisen. Eine Fußgängerzone ist für Autos meist gesperrt, und ein Parkhaus dient zum Abstellen von Autos.",
+      "hint": "Lies jede Beschreibung und überlege, was sie genau beschreibt."
+     },
+     {
+      "id": "kar-11",
+      "type": "calc",
+      "prompt": "Ein Stadtplan hat den Maßstab 1 : 10 000. Das heißt: 1 cm auf dem Plan entspricht 10 000 cm in der Wirklichkeit. Zwei Kreuzungen sind auf dem Plan 8 cm voneinander entfernt. Wie weit liegen sie in der Wirklichkeit auseinander? Gib die Entfernung in Metern an.",
+      "unit": "m",
+      "value": 800,
+      "tolerance": 0.02,
+      "explanation": "8 cm mal 10 000 ergibt 80 000 cm. Weil 100 cm einen Meter ergeben, sind das 800 m.",
+      "hint": "Rechne zuerst in Zentimeter und teile am Ende durch 100."
      }
     ]
    }
@@ -1135,20 +1347,6 @@ var THEMEN = [
       "explanation": "Der Maßstab verbindet Karte und Wirklichkeit. Die Maßstabszahl sagt, wie viele Zentimeter der Wirklichkeit auf einen Zentimeter der Karte kommen."
      },
      {
-      "id": "mas-02",
-      "type": "choice",
-      "prompt": "Auf einer Karte steht der Maßstab 1 : 50 000. Was bedeutet das?",
-      "options": [
-       "1 cm auf der Karte entspricht 50 000 cm in der Wirklichkeit.",
-       "1 cm auf der Karte entspricht 50 000 m in der Wirklichkeit.",
-       "1 cm auf der Karte entspricht 50 cm in der Wirklichkeit.",
-       "1 cm auf der Karte entspricht 5 000 cm in der Wirklichkeit."
-      ],
-      "answer": 0,
-      "explanation": "Die Maßstabszahl 50 000 bedeutet: 1 cm auf der Karte sind 50 000 cm in der Wirklichkeit. Das sind 500 m.",
-      "hint": "Rechne aus, wie viele Meter 50 000 cm sind."
-     },
-     {
       "id": "mas-03",
       "type": "choice",
       "prompt": "Welche Maßstabszahl gehört zu einer Karte in Originalgröße?",
@@ -1171,6 +1369,47 @@ var THEMEN = [
       ],
       "explanation": "Die Maßstabszahl zeigt, wie oft die Karte verkleinert ist. Bei 1 : 25 000 sind die Strecken 25 000-mal kleiner als in der Wirklichkeit.",
       "hint": "Denk an die Maßstabszahl: Wie wird die Karte im Vergleich zur Wirklichkeit dargestellt?"
+     },
+     {
+      "id": "mas-27",
+      "type": "fill",
+      "prompt": "Je größer die Maßstabszahl ist, desto ____ ist die Verkleinerung.",
+      "answers": [
+       "stärker"
+      ],
+      "explanation": "Bei 1 : 1 000 sind alle Strecken tausendmal kleiner als in der Wirklichkeit, bei 1 : 10 nur zehnmal. Je größer die Zahl, desto stärker ist die Verkleinerung.",
+      "hint": "Vergleiche die Zahlen 1 : 10 und 1 : 1 000. Bei welcher Karte ist die Abbildung im Verhältnis zur Wirklichkeit kleiner?"
+     },
+     {
+      "id": "mas-28",
+      "type": "fill",
+      "prompt": "Im Maßstab 1 : 1 000 entspricht 1 cm auf der Karte ____ m in der Wirklichkeit.",
+      "answers": [
+       "10",
+       "zehn"
+      ],
+      "explanation": "Bei 1 : 1 000 sind 1 cm auf der Karte 1 000 cm in der Wirklichkeit. 1 000 cm sind 10 m, denn 1 m hat 100 cm.",
+      "hint": "Rechne zuerst aus, wie viele Zentimeter 1 cm auf der Karte in der Wirklichkeit sind. Danach teilst du durch 100."
+     },
+     {
+      "id": "mas-29",
+      "type": "calc",
+      "prompt": "Ein Buntstift ist in Wirklichkeit 16 cm lang. Eine Zeichnung zeigt ihn im Maßstab 1 : 2. Wie lang ist er auf der Zeichnung? Gib die Länge in cm an.",
+      "unit": "cm",
+      "value": 8,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 2 ist die Zeichnung zweimal kleiner. Rechnung: 16 cm geteilt durch 2 ergibt 8 cm.",
+      "hint": "Teile die Länge in der Wirklichkeit durch die Maßstabszahl."
+     },
+     {
+      "id": "mas-30",
+      "type": "calc",
+      "prompt": "Auf einer Zeichnung im Maßstab 1 : 4 ist ein Buntstift 4 cm lang. Wie lang ist er in Wirklichkeit? Gib die Länge in cm an.",
+      "unit": "cm",
+      "value": 16,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 4 entspricht 1 cm auf der Zeichnung 4 cm in der Wirklichkeit. Rechnung: 4 cm mal 4 ergibt 16 cm.",
+      "hint": "Multipliziere die Länge auf der Zeichnung mit der Maßstabszahl."
      }
     ]
    },
@@ -1203,19 +1442,6 @@ var THEMEN = [
       "hint": "Achte auf die kleinste Zahl hinter dem Doppelpunkt."
      },
      {
-      "id": "mas-07",
-      "type": "choice",
-      "prompt": "Welcher Maßstab zeigt das größte Gebiet mit den wenigsten Details?",
-      "options": [
-       "1 : 5 000",
-       "1 : 250 000",
-       "1 : 2 500",
-       "1 : 25 000 000"
-      ],
-      "answer": 3,
-      "explanation": "Die größte Maßstabszahl gehört zum kleinsten Maßstab. Diese Karte zeigt viel Fläche, aber nur grobe Einzelheiten."
-     },
-     {
       "id": "mas-08",
       "type": "map",
       "prompt": "Auf dieser Weltkarte ist der Maßstab klein. Klicke auf den Kontinent Afrika.",
@@ -1228,6 +1454,26 @@ var THEMEN = [
       "tolerance_km": 800,
       "explanation": "Afrika liegt südlich von Europa und zwischen dem Atlantischen und dem Indischen Ozean. Auf der Weltkarte ist der Kontinent gut zu erkennen, auch wenn der Maßstab klein ist.",
       "hint": "Suche den Kontinent südlich von Europa, den der Äquator durchquert."
+     },
+     {
+      "id": "mas-31",
+      "type": "calc",
+      "prompt": "Auf einer Europakarte im Maßstab 1 : 50 000 000 ist eine Strecke 4 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
+      "unit": "km",
+      "value": 2000,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 50 000 000 entspricht 1 cm 500 km. Rechnung: 4 cm mal 500 km ergibt 2 000 km.",
+      "hint": "Rechne zuerst aus, wie viele Kilometer 1 cm auf dieser Karte entspricht."
+     },
+     {
+      "id": "mas-32",
+      "type": "calc",
+      "prompt": "Auf einem Luftbild (einem Foto aus der Luft) im Maßstab 1 : 10 000 ist ein Stadtpark 4,5 cm lang. Wie lang ist er in der Wirklichkeit? Gib die Länge in m an.",
+      "unit": "m",
+      "value": 450,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 10 000 entspricht 1 cm 100 m. Rechnung: 4,5 cm mal 100 m ergibt 450 m.",
+      "hint": "Rechne zuerst in Zentimeter der Wirklichkeit und wandle danach in Meter um."
      }
     ]
    },
@@ -1261,32 +1507,74 @@ var THEMEN = [
       "hint": "Rechne zuerst in cm, dann in m und danach in km."
      },
      {
-      "id": "mas-11",
+      "id": "mas-33",
       "type": "calc",
-      "prompt": "Auf einer Karte im Maßstab 1 : 500 000 sind zwei Orte 8 cm voneinander entfernt. Wie weit sind sie in der Wirklichkeit auseinander? Gib die Entfernung in km an.",
+      "prompt": "Auf einer Stadtkarte im Maßstab 1 : 15 000 sind zwei Punkte 4 cm voneinander entfernt. Wie weit sind sie in der Wirklichkeit auseinander? Gib die Entfernung in m an.",
+      "unit": "m",
+      "value": 600,
+      "tolerance": 0.02,
+      "explanation": "4 cm mal 15 000 ergibt 60 000 cm. Das sind 600 m.",
+      "hint": "Rechne zuerst mit der Maßstabszahl und wandle das Ergebnis danach von cm in m um. Denk daran: 100 cm sind 1 m."
+     },
+     {
+      "id": "mas-34",
+      "type": "calc",
+      "prompt": "Auf einer Übersichtskarte im Maßstab 1 : 200 000 ist eine Strecke 6,5 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
+      "value": 13,
+      "tolerance": 0.02,
+      "explanation": "6,5 cm mal 200 000 ergibt 1 300 000 cm. Das sind 13 000 m, also 13 km.",
+      "hint": "Bring das Ergebnis erst in Meter und dann in Kilometer. Denk an: 1 km hat 1 000 m."
+     },
+     {
+      "id": "mas-35",
+      "type": "calc",
+      "prompt": "Auf einer Karte im Maßstab 1 : 750 000 ist eine Strecke 4 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
+      "unit": "km",
+      "value": 30,
+      "tolerance": 0.02,
+      "explanation": "4 cm mal 750 000 ergibt 3 000 000 cm. Das sind 30 000 m, also 30 km.",
+      "hint": "Multipliziere zuerst und rechne danach in Meter und Kilometer um."
+     },
+     {
+      "id": "mas-36",
+      "type": "calc",
+      "prompt": "Auf einer Karte von Deutschland im Maßstab 1 : 7 000 000 ist die Luftlinie von Flensburg bis Konstanz 11,3 cm lang. Die Luftlinie ist die gerade Verbindung zwischen zwei Orten. Wie viele km sind das in der Wirklichkeit? Gib die Länge in km an.",
+      "unit": "km",
+      "value": 792,
+      "tolerance": 0.1,
+      "explanation": "Bei 1 : 7 000 000 entspricht 1 cm 70 km, also ergibt 11,3 cm mal 70 km rund 791 km. Die Koordinaten beider Orte ergeben etwa 792 km Luftlinie.",
+      "hint": "Rechne zuerst aus, wie viele km 1 cm auf dieser Karte entspricht."
+     },
+     {
+      "id": "mas-37",
+      "type": "calc",
+      "prompt": "Auf dem Klassenplan im Maßstab 1 : 100 ist ein Teppich 3 cm lang. Wie lang ist der Teppich in der Wirklichkeit? Gib die Länge in cm an.",
+      "unit": "cm",
+      "value": 300,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 100 entspricht 1 cm 100 cm. Rechnung: 3 cm mal 100 ergibt 300 cm, das sind 3 m.",
+      "hint": "Multipliziere die Länge auf dem Plan mit der Maßstabszahl."
+     },
+     {
+      "id": "mas-38",
+      "type": "calc",
+      "prompt": "Auf dem Klassenplan im Maßstab 1 : 100 ist ein Schrank 1,5 cm lang. Wie lang ist der Schrank in der Wirklichkeit? Gib die Länge in cm an.",
+      "unit": "cm",
+      "value": 150,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 100 entspricht 1 cm 100 cm. Rechnung: 1,5 cm mal 100 ergibt 150 cm, das sind 1,5 m.",
+      "hint": "Gehe genauso vor wie beim Teppich. Multipliziere die Länge auf dem Plan mit der Maßstabszahl."
+     },
+     {
+      "id": "mas-39",
+      "type": "calc",
+      "prompt": "Auf dem Plan des Schulgeländes im Maßstab 1 : 1 000 ist ein Bolzplatz 4 cm lang. Wie lang ist der Bolzplatz in der Wirklichkeit? Gib die Länge in m an.",
+      "unit": "m",
       "value": 40,
       "tolerance": 0.02,
-      "explanation": "8 cm mal 500 000 ergibt 4 000 000 cm. Das sind 40 000 m, also 40 km."
-     },
-     {
-      "id": "mas-12",
-      "type": "calc",
-      "prompt": "Zwei Dörfer sind in der Wirklichkeit 45 km voneinander entfernt. Wie weit liegen sie auf einer Karte im Maßstab 1 : 500 000 auseinander? Gib die Länge in cm an.",
-      "unit": "cm",
-      "value": 9,
-      "tolerance": 0.02,
-      "explanation": "45 km sind 4 500 000 cm. Geteilt durch 500 000 ergibt das 9 cm.",
-      "hint": "Rechne die Kilometer zuerst in Zentimeter um. Dann teilst du durch die Maßstabszahl."
-     },
-     {
-      "id": "mas-13",
-      "type": "calc",
-      "prompt": "Auf einer Wanderkarte im Maßstab 1 : 25 000 ist ein Weg 14 cm lang. Wie lang ist der Weg in der Wirklichkeit? Gib die Länge in m an.",
-      "unit": "m",
-      "value": 3500,
-      "tolerance": 0.02,
-      "explanation": "14 cm mal 25 000 ergibt 350 000 cm. Geteilt durch 100 ergibt das 3 500 m."
+      "explanation": "Bei 1 : 1 000 entspricht 1 cm 10 m. Rechnung: 4 cm mal 10 m ergibt 40 m.",
+      "hint": "Rechne zuerst aus, wie viele Zentimeter 4 cm in der Wirklichkeit sind, und wandle danach in Meter um."
      }
     ]
    },
@@ -1299,7 +1587,7 @@ var THEMEN = [
       "prompt": "Einheiten umrechnen",
       "text": [
        "Die wichtigsten Längeneinheiten sind Zentimeter (cm), Dezimeter (dm), Meter (m) und Kilometer (km). Ein Dezimeter ist ein Zehntel Meter.",
-       "Es gilt: 1 m = 10 dm und 1 dm = 10 cm, also 1 m = 100 cm. Außerdem gilt 1 km = 1 000 m.",
+       "Es gilt: 1 m = 10 dm und 1 dm = 10 cm, also 1 m = 100 cm. Außerdem gilt 1 km = 1 000 m. In einer Stellenwerttafel, also einer Tabelle mit einer Spalte für jede Einheit, stehen die Längen in dieser Reihenfolge: km, 100 m, 10 m, m, dm, cm.",
        "Also ist 1 km = 100 000 cm. Beim Umrechnen in eine kleinere Einheit multiplizierst du, beim Umrechnen in eine größere Einheit teilst du."
       ],
       "explanation": "Jede Stufe hat den Faktor 10 oder 1 000. Welche Rechenart du brauchst, hängt davon ab, ob die neue Einheit kleiner oder größer ist."
@@ -1315,16 +1603,6 @@ var THEMEN = [
       "explanation": "Ein Kilometer hat 1 000 Meter. Er ist also tausendmal so lang wie ein Meter."
      },
      {
-      "id": "mas-16",
-      "type": "calc",
-      "prompt": "Wie viele Zentimeter sind 2,5 km? Gib die Zahl in cm an.",
-      "unit": "cm",
-      "value": 250000,
-      "tolerance": 0.001,
-      "explanation": "1 km sind 100 000 cm. Also sind 2,5 km gleich 2,5 mal 100 000 cm, das sind 250 000 cm.",
-      "hint": "Wie viele Zentimeter hat ein Kilometer?"
-     },
-     {
       "id": "mas-17",
       "type": "calc",
       "prompt": "Eine Strecke ist 350 000 cm lang. Wie viele Kilometer sind das? Gib die Zahl in km an.",
@@ -1335,17 +1613,26 @@ var THEMEN = [
       "hint": "Wie viele Zentimeter hat ein Kilometer? Damit kannst du rechnen."
      },
      {
-      "id": "mas-18",
-      "type": "choice",
-      "prompt": "Wie viele Zentimeter sind 1 km?",
-      "options": [
-       "10 000 cm",
-       "1 000 000 cm",
-       "100 000 cm",
-       "1 000 cm"
+      "id": "mas-40",
+      "type": "fill",
+      "prompt": "1 m = ____ dm.",
+      "answers": [
+       "10",
+       "zehn"
       ],
-      "answer": 2,
-      "explanation": "1 km sind 1 000 m, und 1 m hat 100 cm. Also hat 1 km 100 000 cm."
+      "explanation": "Ein Meter hat 10 Dezimeter, weil 1 dm ein Zehntel Meter ist. In der Stellenwerttafel steht dm eine Spalte rechts von m.",
+      "hint": "Wie viele Zehntel-Meter passen in einen ganzen Meter?"
+     },
+     {
+      "id": "mas-41",
+      "type": "fill",
+      "prompt": "1 km = ____ dm.",
+      "answers": [
+       "10000",
+       "10 000"
+      ],
+      "explanation": "1 km sind 1 000 m, und 1 m hat 10 dm. Rechnung: 1 000 mal 10 ergibt 10 000 dm.",
+      "hint": "Rechne zuerst Kilometer in Meter um. Danach rechnest du Meter in Dezimeter um."
      }
     ]
    },
@@ -1364,52 +1651,70 @@ var THEMEN = [
       "explanation": "Die Maßstabszahl ergibt sich aus der Wirklichkeit geteilt durch die Kartenstrecke, beides in cm."
      },
      {
-      "id": "mas-20",
-      "type": "match",
-      "prompt": "Ordne jede Karte oder jeden Plan dem passenden Maßstab zu.",
-      "pairs": [
-       {
-        "left": "Plan eines Klassenzimmers, auf dem jeder Tisch eingezeichnet ist",
-        "right": "1 : 100"
-       },
-       {
-        "left": "Stadtplan, auf dem einzelne Straßen mit Namen stehen",
-        "right": "1 : 10 000"
-       },
-       {
-        "left": "Karte von Niedersachsen, auf der nur die großen Städte stehen",
-        "right": "1 : 1 000 000"
-       },
-       {
-        "left": "Weltkarte, auf der alle Kontinente zu sehen sind",
-        "right": "1 : 50 000 000"
-       }
+      "id": "mas-42",
+      "type": "choice",
+      "prompt": "Ein Plan zeigt jeden Tisch und jeden Stuhl in einem Klassenzimmer. Welcher Maßstab passt am besten?",
+      "options": [
+       "1 : 100",
+       "1 : 2 000",
+       "1 : 25 000",
+       "1 : 250 000"
       ],
-      "explanation": "Je kleiner das Gebiet und je mehr Details zu sehen sind, desto kleiner ist die Maßstabszahl. Die Weltkarte mit allen Kontinenten hat die größte Zahl."
+      "answer": 0,
+      "explanation": "Bei 1 : 100 entspricht 1 cm einem Meter. In diesem Maßstab lassen sich Tische und Stühle gut einzeichnen.",
+      "hint": "Denk an die Größe eines Stuhls im Vergleich zu einem ganzen Klassenraum."
      },
      {
-      "id": "mas-21",
+      "id": "mas-43",
       "type": "choice",
-      "prompt": "1 cm auf der Karte entspricht 7 km in der Wirklichkeit. Welche Maßstabszahl hat die Karte?",
+      "prompt": "Ein Stadtplan zeigt einzelne Häuser, Straßen und Plätze mit Namen. Welcher Maßstab passt am besten?",
       "options": [
-       "1 : 70 000",
-       "1 : 7 000",
-       "1 : 700 000",
-       "1 : 7 000 000"
+       "1 : 250 000",
+       "1 : 25 000",
+       "1 : 2 000",
+       "1 : 100"
       ],
       "answer": 2,
-      "explanation": "7 km sind 700 000 cm. Also gilt 1 : 700 000.",
-      "hint": "Rechne die 7 km zuerst in cm um."
+      "explanation": "Bei 1 : 2 000 entspricht 1 cm 20 m. In diesem Maßstab sind einzelne Häuser und Straßen mit Namen gut zu erkennen.",
+      "hint": "Ein Stadtplan zeigt nur einen kleinen Teil einer Stadt, dafür sehr genau."
+     },
+     {
+      "id": "mas-44",
+      "type": "choice",
+      "prompt": "Eine Ortskarte zeigt einen ganzen Ort mit allen Ortsteilen, Hauptstraßen und Wäldern. Welcher Maßstab passt am besten?",
+      "options": [
+       "1 : 2 000",
+       "1 : 25 000",
+       "1 : 250 000",
+       "1 : 100"
+      ],
+      "answer": 1,
+      "explanation": "Bei 1 : 25 000 entspricht 1 cm 250 m. So passt ein ganzer Ort auf eine handliche Karte, und die Straßen bleiben lesbar.",
+      "hint": "Die Karte zeigt mehr Fläche als ein Stadtplan, aber noch nicht eine ganze Region."
+     },
+     {
+      "id": "mas-45",
+      "type": "choice",
+      "prompt": "Eine Landkarte zeigt eine Region mit mehreren Städten, großen Flüssen und Autobahnen. Welcher Maßstab passt am besten?",
+      "options": [
+       "1 : 25 000",
+       "1 : 250 000",
+       "1 : 2 000",
+       "1 : 100"
+      ],
+      "answer": 1,
+      "explanation": "Bei 1 : 250 000 entspricht 1 cm 2,5 km. So passen mehrere Städte mit ihren großen Straßen auf eine Karte.",
+      "hint": "Je größer das Gebiet auf der Karte ist, desto größer ist die Maßstabszahl."
      },
      {
       "id": "mas-22",
       "type": "calc",
       "prompt": "Auf einer Karte ist eine Strecke 5 cm lang. In der Wirklichkeit ist dieselbe Strecke 15 km lang. Wie lautet die Maßstabszahl? Gib nur die Zahl hinter dem Doppelpunkt an, ohne Einheit.",
+      "unit": "",
       "value": 300000,
-      "tolerance": 0.001,
+      "tolerance": 0.0001,
       "explanation": "15 km sind 1 500 000 cm, geteilt durch 5 cm ergibt das 300 000. Der Maßstab ist also 1 : 300 000.",
-      "hint": "Rechne die 15 km zuerst in cm um, bevor du teilst.",
-      "unit": ""
+      "hint": "Rechne die 15 km zuerst in cm um, bevor du teilst."
      }
     ]
    },
@@ -1421,8 +1726,8 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Größen vergleichen",
       "text": [
-       "Eine Fläche ist der Platz, den eine Form oder ein See einnimmt. Man misst sie in Quadratkilometern (km²). Der Bodensee hat 536 km² und ist der größte See Deutschlands. Der Victoriasee hat rund 69 000 km² und ist der größte See Afrikas.",
-       "Auf Karten sind Strecken und Flächen immer verkleinert. Bei verschiedenen Maßstäben ist diese Verkleinerung aber unterschiedlich stark.",
+       "Eine Fläche ist der Platz, den eine Form oder ein See einnimmt. Man misst sie in Quadratkilometern (km²). Der Bodensee hat 536 km² und ist der größte See Deutschlands. Der Victoriasee hat 68 870 km² und ist der größte See Afrikas.",
+       "Auf Karten sind Strecken und Flächen verkleinert dargestellt. Bei verschiedenen Maßstäben ist diese Verkleinerung aber unterschiedlich stark.",
        "Ein See wirkt deshalb auf einer Karte mit großem Maßstab größer als auf einer Karte mit kleinem Maßstab."
       ],
       "explanation": "Die Größe eines Sees auf einer Karte hängt vom Maßstab ab. Deshalb muss man den Maßstab beim Vergleichen beachten."
@@ -1440,27 +1745,45 @@ var THEMEN = [
       "explanation": "Nur bei gleichem Maßstab sind beide Karten gleich stark verkleinert. Erst dann entsprechen gleich lange Strecken auf beiden Karten gleich langen Strecken in der Wirklichkeit."
      },
      {
-      "id": "mas-25",
-      "type": "choice",
-      "prompt": "Der Bodensee soll auf vier Karten gezeigt werden. Auf welcher Karte wirkt er am größten?",
-      "options": [
-       "Karte im Maßstab 1 : 1 500 000",
-       "Karte im Maßstab 1 : 36 000 000",
-       "Karte im Maßstab 1 : 16 000 000",
-       "Karte im Maßstab 1 : 100 000 000"
+      "id": "mas-48",
+      "type": "fill",
+      "prompt": "Der Bodensee hat 536 km², der Victoriasee 68 870 km². Auf zwei Karten sehen beide Seen gleich groß aus. Der Grund: Die Karten haben einen ____ Maßstab.",
+      "answers": [
+       "unterschiedlichen",
+       "verschiedenen"
       ],
-      "answer": 0,
-      "explanation": "Die kleinste Maßstabszahl ist 1 : 1 500 000. Bei diesem großen Maßstab ist der See auf der Karte am größten abgebildet."
+      "explanation": "Weil die Karten unterschiedlich stark verkleinert sind, lassen sich die Seen auf ihnen nicht vergleichen. Erst bei gleichem Maßstab stimmt der Vergleich.",
+      "hint": "Überlege, wie stark die beiden Karten verkleinert sind. Sind sie gleich?"
+     },
+     {
+      "id": "mas-46",
+      "type": "calc",
+      "prompt": "Auf einer Karte im Maßstab 1 : 1 500 000 ist der Bodensee 2,4 cm² groß. Ein Quadrat mit 1 cm Seitenlänge hat eine Fläche von 1 cm². Wie groß ist der See in der Wirklichkeit? Gib die Fläche in km² an.",
+      "unit": "km²",
+      "value": 540,
+      "tolerance": 0.02,
+      "explanation": "Bei 1 : 1 500 000 entspricht 1 cm 15 km, also 1 cm² einer Fläche von 225 km². Rechnung: 2,4 mal 225 ergibt 540 km²; der echte See hat 536 km².",
+      "hint": "Rechne zuerst aus, wie viele km 1 cm in der Wirklichkeit sind. Dann überlege, wie groß ein Quadrat mit diesen Seitenlängen ist."
+     },
+     {
+      "id": "mas-47",
+      "type": "calc",
+      "prompt": "Auf einer Karte im Maßstab 1 : 36 000 000 misst du 16,3 cm vom Mittelpunkt des Bodensees bis zum Mittelpunkt des Victoriasees. Diese Strecke ist die Luftlinie, also die gerade Verbindung. Wie viele km sind das in der Wirklichkeit? Gib die Länge in km an.",
+      "unit": "km",
+      "value": 5870,
+      "tolerance": 0.1,
+      "explanation": "Bei 1 : 36 000 000 entspricht 1 cm 360 km, also ergibt 16,3 cm mal 360 km rund 5 868 km. Die Koordinaten der beiden Seen ergeben etwa 5 870 km Luftlinie.",
+      "hint": "Rechne zuerst aus, wie viele km 1 cm auf dieser Karte entspricht."
      },
      {
       "id": "mas-26",
       "type": "calc",
-      "prompt": "Der Victoriasee hat eine Fläche von rund 69 000 km². Der Bodensee hat 536 km². Wie oft passt die Fläche des Bodensees in die Fläche des Victoriasees? Runde auf eine Stelle nach dem Komma und gib nur die Zahl ohne Einheit an.",
-      "value": 128.7,
-      "tolerance": 0.001,
-      "explanation": "Du teilst 69 000 durch 536. Das ergibt etwa 128,73, gerundet sind das 128,7.",
-      "hint": "Teile die größere Fläche durch die kleinere.",
-      "unit": ""
+      "prompt": "Der Victoriasee hat eine Fläche von 68 870 km². Der Bodensee hat 536 km². Wie oft passt die Fläche des Bodensees in die Fläche des Victoriasees? Runde auf eine Stelle nach dem Komma und gib nur die Zahl ohne Einheit an.",
+      "unit": "",
+      "value": 128.5,
+      "tolerance": 0.0005,
+      "explanation": "Du teilst 68 870 durch 536. Das ergibt etwa 128,49, gerundet sind das 128,5.",
+      "hint": "Teile die größere Fläche durch die kleinere."
      }
     ]
    }
@@ -1472,9 +1795,9 @@ var THEMEN = [
   "icon": "📖",
   "color": "#8b63d6",
   "intro": [
-   "Ein Atlas ist ein Buch voller Landkarten. In diesem Thema übst du, dich darin zurechtzufinden. Du liest das Register (das Ortsverzeichnis hinten im Atlas), findest Orte über Planquadrate und erkennst Kontinente und Ozeane auf der Weltkarte. Danach rechnest du mit dem Maßstab, der sagt, wie stark eine Karte verkleinert ist. Zum Schluss löst du drei Detektiv-Fälle auf der Karte.",
-   "Planquadrate sind die Felder des Gitters, das auf vielen Karten liegt, zum Beispiel C4. So gehst du vor: Lies jede Aufgabe ganz durch. Bei Kartenaufgaben tippst du die gesuchte Stelle einmal an. Du musst den Punkt nicht genau treffen, aber nah genug dran sein.",
-   "Bei Lückenaufgaben schreibst du nur das Gesuchte in die Lücke. Groß- und Kleinschreibung zählen nicht. Wenn du nicht weiterkommst, hilft dir der Tipp. Er verrät dir die Lösung aber nicht."
+   "Ein Atlas ist ein Buch voller Landkarten. In diesem Thema lernst du, dich darin zurechtzufinden. Du liest das Register, also das Ortsverzeichnis hinten im Atlas, und findest Orte über Planquadrate. Außerdem lernst du, eine thematische Karte zu lesen, und erkennst die Kontinente auf der Weltkarte.",
+   "Planquadrate sind die Felder eines Gitters, das auf vielen Karten liegt. Ein Beispiel ist C4. Lies zuerst den Merke-Text, wenn ein Abschnitt einen hat, denn er erklärt den neuen Stoff. Bei Kartenaufgaben tippst du die gesuchte Stelle an. Du musst den Punkt nicht genau treffen, aber nah genug dran sein.",
+   "Bei Lückenaufgaben schreibst du nur das Gesuchte in die Lücke. Groß- und Kleinschreibung zählen nicht. Wenn du nicht weiterkommst, hilft dir der Tipp, er verrät dir die Lösung aber nicht. Danach löst du zwei Detektiv-Fälle. Zum Schluss findest du die Kontinente auf der Weltkarte."
   ],
   "sections": [
    {
@@ -1485,10 +1808,11 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Das Register: der Wegweiser im Atlas",
       "text": [
-       "Das Register steht hinten im Atlas. Dort sind alle Orte in alphabetischer Reihenfolge aufgelistet.",
-       "Hinter jedem Ortsnamen stehen zwei Angaben: die Seitenzahl und das Planquadrat. Die Seitenzahl zeigt die Seite mit der Karte. Das Planquadrat zeigt, wo der Ort auf dieser Seite liegt."
+       "Das Register steht hinten im Atlas. Dort stehen Orte, Seen, Berge und andere Namen in alphabetischer Reihenfolge.",
+       "Hinter jedem Namen stehen zwei Angaben: die Seitenzahl und das Planquadrat. Die Seitenzahl zeigt die Seite mit der Karte. Das Planquadrat zeigt, wo der Ort auf dieser Seite liegt.",
+       "So findest du einen Ort: Suche den Namen im Register. Merke dir Seitenzahl und Planquadrat. Schlage die Seite auf und suche den Ort im angegebenen Planquadrat."
       ],
-      "explanation": "Der Lerntext zeigt den Aufbau eines Registereintrags, den du in den nächsten Aufgaben brauchst."
+      "explanation": "Lerntext zum Aufbau eines Registereintrags und zum Weg zum Ort."
      },
      {
       "id": "atl-01",
@@ -1517,6 +1841,20 @@ var THEMEN = [
       "answer": 1,
       "explanation": "Ein Eintrag beginnt mit dem Ortsnamen. Danach folgt die Seitenzahl und zum Schluss das Planquadrat.",
       "hint": "Lies einen Eintrag wie einen Satz von links nach rechts."
+     },
+     {
+      "id": "atl-17",
+      "type": "choice",
+      "prompt": "Im Register steht: Friedrichshafen, Seite 24, Planquadrat E4. Was bedeutet E4?",
+      "options": [
+       "Seite 4 im Atlas, Abschnitt E",
+       "Die Stelle auf der Seite: Spalte E, Zeile 4",
+       "Die Höhe von Friedrichshafen in Metern",
+       "Die Entfernung zum Bodensee in Kilometern"
+      ],
+      "answer": 1,
+      "explanation": "E4 ist das Planquadrat. Der Buchstabe E steht für die Spalte, die 4 für die Zeile auf der Seite 24.",
+      "hint": "Denk daran, wie ein Planquadrat aufgebaut ist: erst der Buchstabe, dann die Zahl."
      }
     ]
    },
@@ -1528,8 +1866,8 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Planquadrate: erst der Buchstabe, dann die Zahl",
       "text": [
-       "Auf vielen Karten liegt ein Gitter aus Spalten und Zeilen. In diesem Thema sind die Spalten mit den Buchstaben A bis G benannt, die Zeilen mit den Zahlen 1 bis 9.",
-       "Ein Planquadrat schreibst du immer so: zuerst der Buchstabe für die Spalte, dann die Zahl für die Zeile. Das Planquadrat C4 liegt also in Spalte C, Zeile 4."
+       "Auf vielen Karten liegt ein Gitter aus Spalten und Zeilen. Die Felder dieses Gitters heißen Planquadrate. In diesem Thema sind die Spalten mit den Buchstaben A bis G benannt, die Zeilen mit den Zahlen 1 bis 9. Andere Karten können anders aufgebaut sein.",
+       "Ein Planquadrat schreibst du so: zuerst der Buchstabe für die Spalte, dann die Zahl für die Zeile. Das Planquadrat C4 liegt also in Spalte C, Zeile 4."
       ],
       "explanation": "Die Regel Buchstabe vor Zahl brauchst du bei jeder Planquadrat-Frage."
      },
@@ -1544,35 +1882,164 @@ var THEMEN = [
        "G9"
       ],
       "answer": 3,
-      "explanation": "Gültig sind die Buchstaben A bis G, die Zahlen 1 bis 9 und der Buchstabe vorn. Nur G9 passt, denn H gibt es nicht, 9G steht falsch herum und eine 0 gibt es nicht.",
+      "explanation": "Ein Planquadrat beginnt mit dem Buchstaben für die Spalte und endet mit der Zahl für die Zeile. Nur G9 passt: H gibt es in diesem Raster nicht, 9G steht falsch herum und eine 0 gibt es nicht.",
       "hint": "Achte auf den erlaubten Buchstabenbereich, den Zahlenbereich und die Reihenfolge."
+     },
+     {
+      "id": "atl-18",
+      "type": "fill",
+      "prompt": "Die Spalte E und die Zeile 7 ergeben zusammen das Planquadrat ____.",
+      "answers": [
+       "E7"
+      ],
+      "explanation": "Der Buchstabe steht für die Spalte, die Zahl für die Zeile. Spalte E und Zeile 7 ergeben also E7.",
+      "hint": "Schreibe zuerst den Buchstaben, dann die Zahl."
      }
     ]
    },
    {
-    "title": "Kontinente und Ozeane",
+    "title": "Thematische Karten",
     "items": [
      {
-      "id": "atl-m3",
+      "id": "atl-m4",
       "type": "merke",
-      "prompt": "Sieben Kontinente, vier große Ozeane",
+      "prompt": "Eine thematische Karte von Anfang bis Ende lesen",
       "text": [
-       "Die Erde hat sieben Kontinente: Afrika, Antarktika, Asien, Australien, Europa, Nordamerika und Südamerika.",
-       "In diesem Thema zählst du vier große Ozeane: den Pazifischen, den Atlantischen, den Indischen und den Arktischen Ozean. Der Pazifische Ozean ist der größte, der Arktische Ozean der kleinste. Manche Karten zeigen zusätzlich das Südpolarmeer rund um die Antarktis."
+       "Eine thematische Karte zeigt ein Thema, zum Beispiel Bodenschätze, Klima oder Verkehr. Lies sie in dieser Reihenfolge: Zuerst den Titel, denn er nennt das Thema. Dann die Legende, die die Kartenzeichen erklärt. Zuletzt die Maßstabsleiste, eine Linie mit Kilometerangaben. Sie zeigt, wie viele Kilometer einem Stück auf der Karte entsprechen. Der Maßstab zeigt also, wie stark die Karte verkleinert ist.",
+       "Die Legende erklärt Kartenzeichen wie Rauten, Quadrate und Linien. Eine Raute ist ein Viereck mit vier gleich langen Seiten. Sie sieht aus wie ein Quadrat, das auf einer Spitze steht. Ein Quadrat hat vier gleich lange Seiten und vier rechte Winkel. Eine Linie ist ein Strich, zum Beispiel für eine Bahnstrecke.",
+       "Beispiel: Eine Karte zeigt Eisenerz in Westaustralien. Blaue Rauten stehen für große Eisenerzvorkommen. Erzbahnen sind Bahnlinien, die das Erz von den Bergbaustädten zu den Verladehäfen an der Küste bringen. Dort wird das Erz auf Schiffe verladen. Die Legende dieser Karte erklärt die Zeichen."
       ],
-      "explanation": "Die Namen und die Größenfolge helfen dir bei den Rätseln und Klicks in diesem Abschnitt."
+      "explanation": "Lerntext zum Lesen einer thematischen Karte von Anfang bis Ende."
      },
      {
-      "id": "atl-04",
-      "type": "fill",
-      "prompt": "Der größte Ozean der Erde heißt ____.",
-      "answers": [
-       "Pazifischer Ozean",
-       "Pazifik"
-      ],
-      "explanation": "Der Pazifische Ozean ist mit rund 165 Millionen Quadratkilometern der größte Ozean der Erde.",
-      "hint": "Er bedeckt fast ein Drittel der Erdoberfläche."
+      "id": "atl-13",
+      "type": "calc",
+      "prompt": "Auf der Karte gilt laut Maßstabsleiste: 2 cm entsprechen 50 km. Das Eisenerzrevier ist auf der Karte 7 cm breit. Wie breit ist es in Wirklichkeit? Gib die Länge in Kilometern an.",
+      "value": 175,
+      "unit": "km",
+      "tolerance": 0.01,
+      "explanation": "2 cm entsprechen 50 km, also entspricht 1 cm 25 km. Dann gilt 7 mal 25 km, das sind 175 km.",
+      "hint": "Rechne zuerst aus, wie viele Kilometer 1 cm auf der Karte bedeutet."
      },
+     {
+      "id": "atl-19",
+      "type": "choice",
+      "prompt": "Auf einer Karte sind blaue Rauten, Erzbahnen und Verladehäfen an der Küste eingezeichnet. Welches Thema hat diese Karte?",
+      "options": [
+       "Klimazonen der Erde",
+       "Eisenerz: Abbau und Transport",
+       "Bevölkerung in Europa",
+       "Gebirge in Afrika"
+      ],
+      "answer": 1,
+      "explanation": "Die Zeichen zeigen, wo Eisenerz abgebaut wird und wie es per Bahn zu den Häfen kommt.",
+      "hint": "Schau dir die Zeichen an: Was wird abgebaut, und wohin wird es gebracht?"
+     }
+    ]
+   },
+   {
+    "title": "Detektiv-Aufgaben",
+    "items": [
+     {
+      "id": "atl-20",
+      "type": "map",
+      "prompt": "Fall 1, Teil 1: Dr. Watson schreibt aus Friedrichshafen am Ufer des Bodensees. Klicke auf Friedrichshafen.",
+      "region": "de",
+      "target": {
+       "name": "Friedrichshafen",
+       "lat": 47.65,
+       "lon": 9.48
+      },
+      "tolerance_km": 25,
+      "explanation": "Friedrichshafen liegt am Nordufer des Bodensees in Baden-Württemberg.",
+      "hint": "Suche den großen See im Süden Deutschlands. Die Stadt liegt an seinem Nordufer."
+     },
+     {
+      "id": "atl-15",
+      "type": "map",
+      "prompt": "Fall 1, Teil 2: Friedrichshafen liegt in Baden-Württemberg. Klicke auf die Landeshauptstadt dieses Landes.",
+      "region": "de",
+      "target": {
+       "name": "Stuttgart",
+       "lat": 48.78,
+       "lon": 9.18
+      },
+      "tolerance_km": 25,
+      "explanation": "Stuttgart ist die Landeshauptstadt von Baden-Württemberg.",
+      "hint": "Die Stadt liegt am Fluss Neckar."
+     },
+     {
+      "id": "atl-21",
+      "type": "choice",
+      "prompt": "Fall 1, Teil 3: Watson sieht in der Schweiz einen Berg, der nahe am Bodensee liegt. Der Berg ist 2 502 m hoch. Wie heißt er?",
+      "options": [
+       "Zugspitze",
+       "Großglockner",
+       "Säntis",
+       "Mount Elgon"
+      ],
+      "answer": 2,
+      "explanation": "Der Säntis liegt in den Appenzeller Alpen in der Schweiz. Er ist 2 502 m hoch.",
+      "hint": "Prüfe bei jeder Option, in welchem Land der Berg liegt."
+     },
+     {
+      "id": "atl-24",
+      "type": "choice",
+      "prompt": "Fall 1, Teil 4: Vom Bodensee fließt ein großer Fluss ab. Er mündet später bei Rotterdam in die Nordsee. Wie heißt er?",
+      "options": [
+       "Donau",
+       "Rhein",
+       "Elbe",
+       "Weser"
+      ],
+      "answer": 1,
+      "explanation": "Der Rhein verlässt den Bodensee bei Konstanz und mündet bei Rotterdam in die Nordsee. Die Donau mündet ins Schwarze Meer, Elbe und Weser münden in Norddeutschland in die Nordsee.",
+      "hint": "Achte auf das Land der Mündung: Rotterdam liegt in den Niederlanden."
+     },
+     {
+      "id": "atl-23",
+      "type": "map",
+      "prompt": "Fall 2, Teil 1: Watson war in Kisumu, einer Stadt in Ostafrika. Klicke auf Kisumu.",
+      "region": "world",
+      "target": {
+       "name": "Kisumu",
+       "lat": -0.1,
+       "lon": 34.76
+      },
+      "tolerance_km": 30,
+      "explanation": "Kisumu liegt in Kenia am Ufer des Victoriasees.",
+      "hint": "Die Stadt liegt in Kenia, am Ufer eines großen Sees."
+     },
+     {
+      "id": "atl-16",
+      "type": "map",
+      "prompt": "Fall 2, Teil 2: Kisumu liegt am Ufer des größten Sees Afrikas. Klicke auf die Mitte dieses Sees.",
+      "region": "world",
+      "target": {
+       "name": "Victoriasee",
+       "lat": -1,
+       "lon": 33
+      },
+      "tolerance_km": 150,
+      "explanation": "Der Victoriasee ist der größte See Afrikas. Er liegt zwischen Uganda, Kenia und Tansania.",
+      "hint": "Der See liegt im Osten Afrikas, nahe dem Äquator."
+     },
+     {
+      "id": "atl-22",
+      "type": "fill",
+      "prompt": "Fall 2, Teil 3: Der Victoriasee grenzt an Uganda, an Kenia und an das Land ____. Es liegt im Süden des Sees.",
+      "answers": [
+       "Tansania",
+       "Tanzania"
+      ],
+      "explanation": "Am Victoriasee liegen die drei Länder Uganda, Kenia und Tansania.",
+      "hint": "Der Name des Landes beginnt mit T."
+     }
+    ]
+   },
+   {
+    "title": "Weltkarte",
+    "items": [
      {
       "id": "atl-05",
       "type": "map",
@@ -1626,7 +2093,7 @@ var THEMEN = [
        "lon": 20
       },
       "tolerance_km": 800,
-      "explanation": "Afrika liegt südlich von Europa. Der Äquator, also der gedachte Kreis um die Erde genau zwischen Nord- und Südpol, verläuft durch diesen Kontinent.",
+      "explanation": "Afrika liegt südlich von Europa. Der Äquator ist ein gedachter Kreis um die Erde, genau in der Mitte zwischen Nordpol und Südpol. Er verläuft durch diesen Kontinent.",
       "hint": "Der Kontinent liegt zwischen dem Atlantik im Westen und dem Indischen Ozean im Osten."
      },
      {
@@ -1656,106 +2123,6 @@ var THEMEN = [
       "tolerance_km": 800,
       "explanation": "Australien liegt zwischen dem Indischen und dem Pazifischen Ozean. Es ist der kleinste Kontinent.",
       "hint": "Der Kontinent liegt südöstlich von Asien."
-     },
-     {
-      "id": "atl-11",
-      "type": "map",
-      "prompt": "Klicke auf Antarktika.",
-      "region": "world",
-      "target": {
-       "name": "Antarktika",
-       "lat": -80,
-       "lon": 0
-      },
-      "tolerance_km": 800,
-      "explanation": "Antarktika liegt rund um den Südpol.",
-      "hint": "Der Kontinent liegt ganz unten auf der Karte."
-     },
-     {
-      "id": "atl-12",
-      "type": "map",
-      "prompt": "Klicke auf den Arktischen Ozean.",
-      "region": "world",
-      "target": {
-       "name": "Arktischer Ozean",
-       "lat": 85,
-       "lon": 0
-      },
-      "tolerance_km": 1200,
-      "explanation": "Der Arktische Ozean liegt rund um den Nordpol und ist der kleinste Ozean.",
-      "hint": "Suche das Meer ganz oben auf der Karte."
-     }
-    ]
-   },
-   {
-    "title": "Thematische Karten",
-    "items": [
-     {
-      "id": "atl-m4",
-      "type": "merke",
-      "prompt": "Thematische Karten und der Maßstab",
-      "text": [
-       "Eine thematische Karte zeigt ein bestimmtes Thema, zum Beispiel die Bevölkerung, das Klima oder die Wirtschaft. Die Legende erklärt, was die Farben und Zeichen bedeuten.",
-       "Der Maßstab sagt, wie stark eine Karte verkleinert ist. Die Maßstabsleiste zeigt dir das als Strecke mit Kilometerangaben. Misst du eine Strecke auf der Karte in Zentimetern und rechnest mit dem Maßstab, erhältst du die echte Länge."
-      ],
-      "explanation": "Mit Legende und Maßstabsleiste liest du thematische Karten richtig aus. Das brauchst du für die Rechenaufgabe."
-     },
-     {
-      "id": "atl-13",
-      "type": "calc",
-      "prompt": "Auf einer Karte gilt: 2 cm entsprechen 50 km in der Wirklichkeit. Ein Gebiet ist auf der Karte 7 cm lang. Wie lang ist es in Wirklichkeit? Gib die Länge in Kilometern an.",
-      "value": 175,
-      "unit": "km",
-      "tolerance": 0.01,
-      "explanation": "2 cm entsprechen 50 km, also entspricht 1 cm 25 km. Dann gilt 7 mal 25 km, das sind 175 km.",
-      "hint": "Rechne zuerst aus, wie viele Kilometer 1 cm auf der Karte bedeutet."
-     }
-    ]
-   },
-   {
-    "title": "Detektiv-Aufgaben",
-    "items": [
-     {
-      "id": "atl-14",
-      "type": "map",
-      "prompt": "Fall 1: Im Register steht ein großer See im Süden Deutschlands, der an drei Länder grenzt. Klicke auf die Mitte dieses Sees.",
-      "region": "de",
-      "target": {
-       "name": "Bodensee",
-       "lat": 47.58,
-       "lon": 9.48
-      },
-      "tolerance_km": 25,
-      "explanation": "Der Bodensee liegt am Südrand Deutschlands. Er grenzt auch an Österreich und die Schweiz.",
-      "hint": "Der See liegt in der Nähe der Grenze zur Schweiz."
-     },
-     {
-      "id": "atl-15",
-      "type": "map",
-      "prompt": "Fall 2: Im Register steht die Landeshauptstadt von Baden-Württemberg. Dieses Land hat Anteil am See aus Fall 1. Klicke auf diese Stadt.",
-      "region": "de",
-      "target": {
-       "name": "Stuttgart",
-       "lat": 48.78,
-       "lon": 9.18
-      },
-      "tolerance_km": 25,
-      "explanation": "Stuttgart ist die Landeshauptstadt von Baden-Württemberg. Dieses Land liegt im Südwesten Deutschlands und hat Anteil am Bodensee.",
-      "hint": "Die Stadt liegt am Fluss Neckar."
-     },
-     {
-      "id": "atl-16",
-      "type": "map",
-      "prompt": "Fall 3: Im Register steht der größte See Afrikas. Klicke auf die Mitte dieses Sees.",
-      "region": "world",
-      "target": {
-       "name": "Victoriasee",
-       "lat": -1,
-       "lon": 33
-      },
-      "tolerance_km": 150,
-      "explanation": "Der Victoriasee ist der größte See Afrikas. Er liegt zwischen Uganda, Kenia und Tansania.",
-      "hint": "Der See liegt im Osten Afrikas, nahe dem Äquator."
      }
     ]
    }
