@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Erdkunde-Arbeit</title>
+<link rel="stylesheet" href="../../shared/fonts.css">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --paper:#f5f9ff;--panel:#ffffff;--paper2:#e7f0fb;--ink:#1c2b4d;--ink2:#4d5d7f;--line:#d3dff0;
+  --ok:#11743f;--okbg:#d8f4e2;--bad:#a8233b;--target:#1f9d55;--user:#e4572e;
+  --display:"Baloo 2","Patrick Hand","Segoe UI",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#0e1729;--panel:#17223d;--paper2:#1d2b4c;--ink:#e8eefc;--ink2:#a9b6d6;--line:#2c3c62;
+    --ok:#7be3a6;--okbg:#0f3b27;--bad:#ff9aae;--target:#5fe08f;--user:#ff8a65}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 var(--body);min-height:100vh;overflow-wrap:break-word;
+  padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,6vw,42px);margin:6px 0 4px}
+h2{font-size:26px;margin:30px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:22px;margin:4px 0 8px}
+p{margin:0 0 12px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #2f7cf6;outline-offset:2px}
+.wrap{max-width:700px;margin:0 auto;padding:18px 18px 90px}
+.lead{color:var(--ink2);margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:16px}
+.tile{display:flex;flex-direction:column;gap:8px;text-align:left;background:var(--panel);color:var(--ink);text-decoration:none;
+  border:3px solid var(--c);border-radius:20px;padding:16px;min-height:170px;box-shadow:0 5px 0 var(--c)}
+.tile:active{transform:translateY(3px);box-shadow:0 2px 0 var(--c)}
+.tile .ic{font-size:40px;line-height:1}
+.tile b{font-family:var(--display);font-size:22px;line-height:1.15}
+.tile small{color:var(--ink2);font-size:15px}
+.bar{display:block;height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:auto}
+.bar i{display:block;height:100%;background:var(--c);border-radius:6px}
+.reset{margin-top:24px;background:none;border:0;color:var(--ink2);text-decoration:underline;padding:10px 0;font-size:15px}
+.foot{margin-top:24px;color:var(--ink2);font-size:15px}
+.back{display:inline-block;margin:4px 0 8px;color:var(--ink2);font-size:16px;padding:8px 0;text-decoration:none}
+.topichead{display:flex;align-items:center;gap:12px}
+.topichead .ic{font-size:40px;line-height:1}
+.progress{color:var(--ink2);font-size:16px;margin:6px 0 14px}
+.intro{background:var(--paper2);border-left:8px solid var(--c);border-radius:14px;padding:14px 16px;margin:14px 0 6px}
+.card{background:var(--panel);border:2px solid var(--line);border-left:8px solid var(--c);border-radius:16px;padding:14px 16px;margin:14px 0}
+.card.done{background:var(--okbg);border-color:var(--ok);border-left-color:var(--ok)}
+.num{font-size:14px;color:var(--ink2);margin:0 0 2px;font-weight:700}
+.prompt{font-size:19px;font-weight:700;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px;cursor:pointer;background:var(--panel)}
+.opt input{margin-top:4px;width:20px;height:20px;flex:none;accent-color:var(--c)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.txt{width:100%;max-width:340px;min-height:48px;border:2px solid var(--ink2);border-radius:12px;padding:8px 12px;background:var(--panel);color:var(--ink)}
+.calcrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.unit{font-weight:700;color:var(--ink2)}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;margin-bottom:8px}
+.sel{min-height:46px;border:2px solid var(--ink2);border-radius:12px;padding:6px 8px;background:var(--panel);color:var(--ink);width:100%}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{min-height:46px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);border-radius:12px;padding:10px 16px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.primary{background:var(--c);color:#0b1630;border-color:#0b1630;box-shadow:0 3px 0 #0b1630}
+.btn:disabled{opacity:.55;cursor:default;transform:none}
+.fb{font-weight:700;min-height:1.5em;margin:10px 0 0}
+.fb.ok{color:var(--ok)}
+.fb.bad{color:var(--bad)}
+.hint,.reveal{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--paper2)}
+.hint p:last-child,.reveal p:last-child{margin-bottom:0}
+.map{height:340px;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:var(--paper2);margin-top:6px}
+.mapmsg{padding:14px;color:var(--ink2);background:var(--paper2);border-radius:12px}
+.dot{width:20px;height:20px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.dot.user{background:var(--user)}
+.dot.target{background:var(--target)}
+.merke,.rechner{background:var(--paper2);border-radius:16px;padding:14px 16px;margin:16px 0;border-left:8px solid var(--c)}
+.rechner{background:var(--panel);border:2px dashed var(--c);border-left-width:8px}
+.tag{display:inline-block;font-weight:700;font-size:14px;background:var(--c);color:#0b1630;border-radius:8px;padding:2px 8px;margin-bottom:6px}
+.rechner .out{font-weight:700;font-size:19px;margin-top:10px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"></main>
+<script>
+var THEMEN = [{"id":"orientierung","title":"Orientierung","icon":"🧭","color":"#3c8fe0","intro":["Test-Einstieg."],"sections":[{"title":"Abschnitt A","items":[{"id":"t-1","type":"choice","prompt":"Welche Richtung ist Norden?","options":["Oben auf der Karte","Unten auf der Karte"],"answer":0,"explanation":"Erklärung 1"},{"id":"t-2","type":"fill","prompt":"Der größte Ozean heißt ____.","answers":["Pazifischer Ozean","Pazifik"],"explanation":"Erklärung 2","hint":"Hinweis 2"},{"id":"t-3","type":"calc","prompt":"4 cm bei 1 : 25 000 sind wie viele km?","value":1,"unit":"km","tolerance":0.01,"explanation":"Erklärung 3"},{"id":"t-4","type":"match","prompt":"Ordne zu.","pairs":[{"left":"Elbe","right":"Nordsee"},{"left":"Donau","right":"Schwarzes Meer"}],"explanation":"Erklärung 4"},{"id":"t-5","type":"map","prompt":"Klicke auf Hannover.","region":"de","target":{"name":"Hannover","lat":52.37,"lon":9.73},"tolerance_km":25,"explanation":"Erklärung 5"},{"id":"t-6","type":"map","prompt":"Klicke auf Afrika.","region":"world","target":{"name":"Afrika","lat":2,"lon":20},"tolerance_km":800,"explanation":"Erklärung 6"},{"id":"t-m","type":"merke","prompt":"Merke","text":["Ein Absatz."],"explanation":"x"}]}]}];
+</script>
+<script>
+(function () {
+  'use strict';
+
+  var KEY = 'erdkunde.v1';
+  var app = document.getElementById('app');
+  var STYLES = {
+    de: 'https://sgx.geodatenzentrum.de/gdz_basemapde_vektor/styles/bm_web_col.json',
+    world: 'https://tiles.versatiles.org/assets/styles/colorful/style.json'
+  };
+  var state = loadState();
+  var maps = [];
+  var mapLib = null;
+  var mapLibPromise = null;
+
+  function loadState() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY));
+      if (s && s.solved) return s;
+    } catch (e) { /* Speicher gesperrt: nur für diese Sitzung */ }
+    return { solved: {} };
+  }
+  function saveState() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* ignorieren */ }
+  }
+
+  function el(tag, attrs) {
+    var n = document.createElement(tag);
+    if (attrs) {
+      for (var k in attrs) {
+        var v = attrs[k];
+        if (v === false || v == null) continue;
+        if (v === true) n.setAttribute(k, '');
+        else n.setAttribute(k, String(v));
+      }
+    }
+    for (var i = 2; i < arguments.length; i++) {
+      var c = arguments[i];
+      if (c == null || c === false) continue;
+      if (Array.isArray(c)) {
+        c.forEach(function (x) { if (x) n.appendChild(x); });
+      } else {
+        n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+      }
+    }
+    return n;
+  }
+
+  function norm(s) {
+    return String(s).trim().toLowerCase()
+      .replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')
+      .replace(/[.,;:!?„“"'’()]/g, '').replace(/[-–]/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function num(s) {
+    var t = String(s).replace(/\s/g, '').replace(',', '.');
+    return t === '' ? NaN : Number(t);
+  }
+  function hash(s) {
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  // Luftlinie in km (Haversine)
+  function km(lat1, lon1, lat2, lon2) {
+    var R = 6371, r = Math.PI / 180;
+    var dA = (lat2 - lat1) * r, dO = (lon2 - lon1) * r;
+    var x = Math.sin(dA / 2), y = Math.sin(dO / 2);
+    var h = x * x + Math.cos(lat1 * r) * Math.cos(lat2 * r) * y * y;
+    return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+  }
+  function fmt(n) {
+    return Number(n).toLocaleString('de-DE', { maximumFractionDigits: 2 });
+  }
+
+  function exerciseItems(t) {
+    var out = [];
+    t.sections.forEach(function (s) {
+      s.items.forEach(function (it) {
+        if (it.type !== 'merke' && it.type !== 'rechner') out.push(it);
+      });
+    });
+    return out;
+  }
+  function progressOf(t) {
+    var items = exerciseItems(t);
+    var done = items.filter(function (it) { return !!state.solved[it.id]; }).length;
+    return { done: done, total: items.length };
+  }
+  function updateProgress(t) {
+    var p = progressOf(t);
+    var node = document.getElementById('progress');
+    if (node) node.textContent = p.done + ' von ' + p.total + ' Aufgaben gelöst';
+  }
+
+  function topicById(id) {
+    for (var i = 0; i < THEMEN.length; i++) if (THEMEN[i].id === id) return THEMEN[i];
+    return null;
+  }
+
+  function cleanupMaps() {
+    maps.forEach(function (m) { try { m.remove(); } catch (e) { /* schon weg */ } });
+    maps = [];
+  }
+
+  function route() {
+    cleanupMaps();
+    var m = /^#\/t\/([a-z-]+)/.exec(location.hash || '');
+    var t = m ? topicById(m[1]) : null;
+    app.textContent = '';
+    if (t) renderTopic(t); else renderHome();
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+
+  function renderHome() {
+    var grid = el('div', { class: 'tiles' });
+    THEMEN.forEach(function (t) {
+      var p = progressOf(t);
+      var pct = p.total ? Math.round(100 * p.done / p.total) : 0;
+      grid.appendChild(el('a', { class: 'tile', href: '#/t/' + t.id, style: '--c:' + t.color },
+        el('span', { class: 'ic', 'aria-hidden': 'true' }, t.icon),
+        el('b', {}, t.title),
+        el('small', {}, p.done + ' von ' + p.total + ' Aufgaben gelöst'),
+        el('span', { class: 'bar', 'aria-hidden': 'true' }, el('i', { style: 'width:' + pct + '%' }))
+      ));
+    });
+    var reset = el('button', { class: 'reset', type: 'button' }, 'Fortschritt auf diesem Gerät zurücksetzen');
+    reset.addEventListener('click', function () {
+      if (confirm('Alle gespeicherten Lösungen auf diesem Gerät löschen?')) {
+        state = { solved: {} };
+        saveState();
+        route();
+      }
+    });
+    app.appendChild(el('div', {},
+      el('h1', {}, 'Erdkunde-Arbeit'),
+      el('p', { class: 'lead' }, 'Fünf Themen mit Aufgaben, Karten und Merkkästen. Deine Antworten werden sofort geprüft.'),
+      grid,
+      reset,
+      el('p', { class: 'foot' }, 'Die Aufgaben funktionieren auch offline. Die Karten brauchen eine Internetverbindung (Kartendaten: versatiles.org und basemap.de).')
+    ));
+  }
+
+  function renderTopic(t) {
+    var root = el('div', { style: '--c:' + t.color });
+    var p = progressOf(t);
+    root.appendChild(el('a', { class: 'back', href: '#/' }, '← Alle Themen'));
+    root.appendChild(el('div', { class: 'topichead' },
+      el('span', { class: 'ic', 'aria-hidden': 'true' }, t.icon),
+      el('h1', {}, t.title)
+    ));
+    root.appendChild(el('p', { class: 'progress', id: 'progress' }, p.done + ' von ' + p.total + ' Aufgaben gelöst'));
+    root.appendChild(el('div', { class: 'intro' }, t.intro.map(function (x) { return el('p', {}, x); })));
+    var counter = 0;
+    t.sections.forEach(function (s) {
+      root.appendChild(el('h2', {}, s.title));
+      s.items.forEach(function (it) {
+        if (it.type === 'merke') root.appendChild(renderMerke(it));
+        else if (it.type === 'rechner') root.appendChild(renderRechner(it));
+        else {
+          counter++;
+          root.appendChild(renderExercise(it, t, counter));
+        }
+      });
+    });
+    app.appendChild(root);
+  }
+
+  function renderMerke(it) {
+    return el('section', { class: 'merke' },
+      el('span', { class: 'tag' }, 'Merke'),
+      el('h3', {}, it.prompt),
+      (it.text || []).map(function (x) { return el('p', {}, x); })
+    );
+  }
+
+  function renderRechner(it) {
+    var cm = el('input', { class: 'txt', type: 'text', inputmode: 'decimal', 'aria-label': 'Länge auf der Karte in cm', placeholder: 'z. B. 4', style: 'max-width:150px' });
+    var ms = el('input', { class: 'txt', type: 'text', inputmode: 'numeric', 'aria-label': 'Maßstabszahl', placeholder: 'z. B. 25000', style: 'max-width:180px' });
+    var out = el('p', { class: 'out', 'aria-live': 'polite' }, 'Gib eine Länge und eine Maßstabszahl ein.');
+    function calc() {
+      var a = num(cm.value), b = num(ms.value);
+      if (!(a > 0 && b > 0)) { out.textContent = 'Gib eine Länge und eine Maßstabszahl ein.'; return; }
+      var m = a * b / 100;
+      out.textContent = '= ' + fmt(m) + ' m in der Wirklichkeit, also ' + fmt(m / 1000) + ' km';
+    }
+    cm.addEventListener('input', calc);
+    ms.addEventListener('input', calc);
+    return el('section', { class: 'rechner' },
+      el('span', { class: 'tag' }, 'Werkzeug'),
+      el('h3', {}, it.prompt),
+      el('div', { class: 'calcrow' }, cm, el('span', { class: 'unit' }, 'cm auf der Karte  ×  1 :'), ms),
+      out
+    );
+  }
+
+  // ---- Eingabe-Aufgaben: choice, fill, calc, match ----
+  function buildInput(it) {
+    if (it.type === 'choice') {
+      var name = 'q-' + it.id;
+      var inputs = [];
+      var labels = [];
+      var wrap = el('div', { class: 'opts' });
+      it.options.forEach(function (o) {
+        var inp = el('input', { type: 'radio', name: name });
+        var lab = el('label', { class: 'opt' }, inp, el('span', {}, o));
+        inputs.push(inp);
+        labels.push(lab);
+        wrap.appendChild(lab);
+      });
+      return {
+        node: wrap,
+        check: function () {
+          var sel = inputs.filter(function (x) { return x.checked; })[0];
+          if (!sel) return { skip: true, msg: 'Wähle zuerst eine Antwort.' };
+          return { ok: inputs.indexOf(sel) === it.answer };
+        },
+        lock: function () { inputs.forEach(function (x) { x.disabled = true; }); },
+        reveal: function () { labels[it.answer].classList.add('right'); },
+        answerText: it.options[it.answer]
+      };
+    }
+    if (it.type === 'fill') {
+      var inp2 = el('input', { class: 'txt', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-labelledby': it.id + '-q', placeholder: 'Antwort' });
+      return {
+        node: el('div', {}, inp2),
+        check: function () {
+          var v = norm(inp2.value);
+          if (!v) return { skip: true, msg: 'Schreib zuerst deine Antwort.' };
+          return { ok: (it.answers || []).some(function (a) { return norm(a) === v; }) };
+        },
+        lock: function () { inp2.disabled = true; },
+        answerText: (it.answers || [])[0]
+      };
+    }
+    if (it.type === 'calc') {
+      var inp3 = el('input', { class: 'txt', type: 'text', inputmode: 'decimal', autocomplete: 'off', 'aria-labelledby': it.id + '-q', placeholder: 'Zahl', style: 'max-width:200px' });
+      var tol = it.tolerance || 0.01;
+      return {
+        node: el('div', { class: 'calcrow' }, inp3, el('span', { class: 'unit' }, it.unit || '')),
+        check: function () {
+          var x = num(inp3.value);
+          if (isNaN(x)) return { skip: true, msg: 'Gib eine Zahl ein.' };
+          return { ok: Math.abs(x - it.value) <= tol * Math.abs(it.value) + 1e-9 };
+        },
+        lock: function () { inp3.disabled = true; },
+        answerText: fmt(it.value) + ' ' + (it.unit || '')
+      };
+    }
+    if (it.type === 'match') {
+      var rights = it.pairs.map(function (p) { return p.right; });
+      rights.sort(function (a, b) { return hash(a + it.id) - hash(b + it.id); });
+      var rows = it.pairs.map(function (p) {
+        var sel = el('select', { class: 'sel', 'aria-label': p.left }, el('option', { value: '' }, '– wählen –'));
+        rights.forEach(function (r) { sel.appendChild(el('option', { value: r }, r)); });
+        return { sel: sel, pair: p };
+      });
+      return {
+        node: el('div', {}, rows.map(function (r) { return el('div', { class: 'mrow' }, el('span', {}, r.pair.left), r.sel); })),
+        check: function () {
+          if (rows.some(function (r) { return r.sel.value === ''; })) return { skip: true, msg: 'Ordne zuerst alle Begriffe zu.' };
+          return { ok: rows.every(function (r) { return r.sel.value === r.pair.right; }) };
+        },
+        lock: function () { rows.forEach(function (r) { r.sel.disabled = true; }); },
+        answerText: it.pairs.map(function (p) { return p.left + ' → ' + p.right; }).join('; ')
+      };
+    }
+    return null;
+  }
+
+  // ---- Karten (MapLibre, lazy geladen) ----
+  function loadMapLib() {
+    if (mapLib) return Promise.resolve(mapLib);
+    if (mapLibPromise) return mapLibPromise;
+    mapLibPromise = new Promise(function (resolve, reject) {
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = '../../shared/maplibre/maplibre-gl.css';
+      document.head.appendChild(link);
+      var s = document.createElement('script');
+      s.src = '../../shared/maplibre/maplibre-gl.js';
+      s.onload = function () {
+        if (window.maplibregl) { mapLib = window.maplibregl; resolve(mapLib); }
+        else reject(new Error('MapLibre fehlt'));
+      };
+      s.onerror = function () { reject(new Error('MapLibre nicht ladbar')); };
+      document.head.appendChild(s);
+    });
+    return mapLibPromise;
+  }
+
+  function buildMap(it, onClick) {
+    var box = el('div', { class: 'map', role: 'group', 'aria-label': 'Karte zur Aufgabe' });
+    var msg = el('p', { class: 'mapmsg', hidden: true }, 'Die Karte braucht eine Internetverbindung. Du kannst die Aufgabe später lösen oder die Lösung ansehen.');
+    var api = {
+      node: el('div', {}, box, msg),
+      map: null, ml: null, ready: false, locked: false,
+      user: null, target: null, pendingUser: null, pendingTarget: null
+    };
+    function fallback() { box.hidden = true; msg.hidden = false; }
+    function place(kind, ll) {
+      var d = document.createElement('div');
+      d.className = 'dot ' + kind;
+      return new api.ml.Marker({ element: d }).setLngLat([ll[1], ll[0]]).addTo(api.map);
+    }
+    function paint() {
+      if (!api.ready) return;
+      if (api.pendingUser) {
+        if (api.user) api.user.remove();
+        api.user = place('user', api.pendingUser);
+        api.pendingUser = null;
+      }
+      if (api.pendingTarget) {
+        if (api.target) api.target.remove();
+        api.target = place('target', api.pendingTarget);
+        api.pendingTarget = null;
+      }
+    }
+    api.setUser = function (lat, lon) { api.pendingUser = [lat, lon]; paint(); };
+    api.setTarget = function (lat, lon) { api.pendingTarget = [lat, lon]; paint(); };
+    api.lock = function () { api.locked = true; };
+
+    if (navigator.onLine === false) { fallback(); return api; }
+    loadMapLib().then(function (ml) {
+      api.ml = ml;
+      var opts = it.region === 'de'
+        ? { bounds: [[5.5, 47.0], [15.3, 55.3]], fitBoundsOptions: { padding: 10 } }
+        : { center: [10, 25], zoom: 1.4 };
+      var map = new ml.Map(Object.assign({
+        container: box,
+        style: STYLES[it.region] || STYLES.world,
+        attributionControl: { compact: true }
+      }, opts));
+      api.map = map;
+      maps.push(map);
+      var loaded = false;
+      var timer = setTimeout(function () { if (!loaded) fallback(); }, 15000);
+      map.once('load', function () { loaded = true; clearTimeout(timer); api.ready = true; paint(); });
+      map.addControl(new ml.NavigationControl({ showCompass: false }), 'top-right');
+      map.on('click', function (e) { if (!api.locked) onClick(e.lngLat.lat, e.lngLat.lng); });
+    }).catch(fallback);
+    return api;
+  }
+
+  function renderExercise(it, t, n) {
+    var card = el('section', { class: 'card', id: it.id, 'aria-labelledby': it.id + '-q' });
+    var q = el('p', { class: 'prompt', id: it.id + '-q' }, it.prompt);
+    var fb = el('p', { class: 'fb', 'aria-live': 'polite' });
+    var hintBox = el('div', { class: 'hint', hidden: true }, el('p', {}, it.hint || ''));
+    var revealBox = el('div', { class: 'reveal', hidden: true });
+    var isMap = it.type === 'map';
+    var ctl, mapCtl = null;
+
+    function setFb(text, cls) { fb.textContent = text; fb.className = 'fb' + (cls ? ' ' + cls : ''); }
+    function explain(prefix) {
+      revealBox.textContent = '';
+      if (prefix) revealBox.appendChild(el('p', {}, el('strong', {}, prefix)));
+      revealBox.appendChild(el('p', {}, it.explanation));
+      revealBox.hidden = false;
+    }
+    function markSolved() {
+      state.solved[it.id] = true;
+      saveState();
+      card.classList.add('done');
+      if (btnCheck) btnCheck.disabled = true;
+      ctl.lock();
+      updateProgress(t);
+    }
+    function onPick(lat, lon) {
+      if (state.solved[it.id]) return;
+      mapCtl.setUser(lat, lon);
+      var d = km(lat, lon, it.target.lat, it.target.lon);
+      if (d <= (it.tolerance_km || 30)) {
+        setFb('Richtig!', 'ok');
+        markSolved();
+        explain('Erklärung:');
+        mapCtl.setTarget(it.target.lat, it.target.lon);
+      } else {
+        setFb('Noch ' + fmt(Math.round(d)) + ' km vom Ziel entfernt. Versuch es noch einmal.', 'bad');
+      }
+    }
+
+    if (isMap) {
+      mapCtl = buildMap(it, onPick);
+      ctl = {
+        answerText: it.target.name,
+        lock: function () { mapCtl.lock(); },
+        reveal: function () { mapCtl.setTarget(it.target.lat, it.target.lon); }
+      };
+    } else {
+      ctl = buildInput(it);
+      if (!ctl) return card;
+    }
+
+    var btnCheck = isMap ? null : el('button', { class: 'btn primary', type: 'button' }, 'Prüfen');
+    var btnHint = it.hint ? el('button', { class: 'btn', type: 'button' }, 'Tipp') : null;
+    var btnShow = el('button', { class: 'btn', type: 'button' }, 'Lösung zeigen');
+
+    card.appendChild(el('p', { class: 'num' }, 'Aufgabe ' + n));
+    card.appendChild(q);
+    card.appendChild(isMap ? mapCtl.node : ctl.node);
+    card.appendChild(fb);
+    card.appendChild(hintBox);
+    card.appendChild(revealBox);
+    card.appendChild(el('div', { class: 'actions' }, btnCheck, btnHint, btnShow));
+
+    if (btnCheck) btnCheck.addEventListener('click', function () {
+      if (state.solved[it.id]) return;
+      var r = ctl.check();
+      if (r.skip) { setFb(r.msg, ''); return; }
+      if (r.ok) { setFb('Richtig!', 'ok'); markSolved(); explain('Erklärung:'); }
+      else setFb('Noch nicht ganz. Schau dir den Tipp an oder probier es noch einmal.', 'bad');
+    });
+    if (btnHint) btnHint.addEventListener('click', function () {
+      hintBox.hidden = false;
+      btnHint.disabled = true;
+    });
+    btnShow.addEventListener('click', function () {
+      revealBox.textContent = '';
+      revealBox.appendChild(el('p', {}, el('strong', {}, 'Richtige Lösung: '), ctl.answerText));
+      revealBox.appendChild(el('p', {}, it.explanation));
+      revealBox.hidden = false;
+      if (ctl.reveal) ctl.reveal();
+    });
+
+    if (state.solved[it.id]) {
+      card.classList.add('done');
+      setFb('Gelöst ✓', 'ok');
+      if (btnCheck) btnCheck.disabled = true;
+      ctl.lock();
+    }
+    return card;
+  }
+
+  window.addEventListener('pagehide', cleanupMaps);
+  route();
+})();
+</script>
+</body>
+</html>

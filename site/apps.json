@@ -31,6 +31,14 @@
       "icon": "🦴",
       "color": "#ffad33",
       "path": "apps/geschichte/index.html"
+    },
+    {
+      "id": "erdkunde",
+      "title": "Erdkunde-Arbeit",
+      "desc": "Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab und Atlas, mit interaktiven Karten",
+      "icon": "🧭",
+      "color": "#3c8fe0",
+      "path": "apps/erdkunde/index.html"
     }
   ]
 }
