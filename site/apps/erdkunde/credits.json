@@ -31,6 +31,14 @@
       "use": "Deutschlandkarte in den Aufgaben Koordinaten und Bundesländer, Karten lesen und Atlas (nur mit Internetverbindung)",
       "url": "https://basemap.de",
       "note": "Quellenangabe laut Kartenstil: © 2026 basemap.de / BKG; Datenquellen © GeoBasis-DE."
+    },
+    {
+      "name": "Ländergrenzen für Kontinente und Ozeane (flaechen.json)",
+      "author": "Natural Earth (gemeinfrei), verpackt als world-atlas (ISC)",
+      "license": "Natural Earth: Public Domain; world-atlas: ISC",
+      "use": "Prüfung, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt (Aufgaben mit Kartenfläche)",
+      "url": "https://www.naturalearthdata.com",
+      "note": "Erzeugt mit scripts/erdkunde-flaechen.mjs. Die Umrisse sind grob (Maßstab 1:110 Mio.). Die Ozeangrenzen sind vereinfachte Linien im offenen Meer. Russland ist am Ural geteilt."
     }
   ]
 }
