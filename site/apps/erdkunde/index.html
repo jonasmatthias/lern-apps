@@ -47,6 +47,7 @@ button{cursor:pointer}
 .reset{margin-top:24px;background:none;border:0;color:var(--ink2);text-decoration:underline;padding:10px 0;font-size:15px}
 .foot{margin-top:24px;color:var(--ink2);font-size:15px}
 .back{display:inline-block;margin:4px 0 8px;color:var(--ink2);font-size:16px;padding:8px 0;text-decoration:none}
+.kopf{position:sticky;top:0;z-index:10;background:var(--paper)}
 .topichead{display:flex;align-items:center;gap:12px}
 .topichead .ic{font-size:40px;line-height:1}
 .progress{color:var(--ink2);font-size:16px;margin:6px 0 14px}
@@ -2370,7 +2371,7 @@ var THEMEN = [
   function renderTopic(t) {
     var root = el('div', { style: '--c:' + t.color });
     var p = progressOf(t);
-    root.appendChild(el('a', { class: 'back', href: '#/' }, '← Alle Themen'));
+    root.appendChild(el('div', { class: 'kopf' }, el('a', { class: 'back', href: '#/' }, '← Alle Themen')));
     root.appendChild(el('div', { class: 'topichead' },
       el('span', { class: 'ic', 'aria-hidden': 'true' }, t.icon),
       el('h1', {}, t.title)
@@ -2609,6 +2610,8 @@ var THEMEN = [
       map.touchZoomRotate.disableRotation();
       if (map.keyboard) map.keyboard.disableRotation();
       api.map = map;
+      // Der Welt-Stil setzt selbst eine Globus-Projektion. Deshalb nach jedem Laden auf Mercator setzen.
+      map.on('style.load', function () { map.setProjection({ type: 'mercator' }); });
       maps.push(map);
       var loaded = false;
       var timer = setTimeout(function () { if (!loaded) fallback(); }, 15000);
@@ -2822,7 +2825,7 @@ var THEMEN = [
       starteTest({ thema: ein.thema, anzahl: ein.anzahl, karte: ein.karte });
     });
     app.appendChild(el('div', {},
-      el('a', { class: 'back', href: '#/' }, '← Alle Themen'),
+      el('div', { class: 'kopf' }, el('a', { class: 'back', href: '#/' }, '← Alle Themen')),
       el('div', { class: 'topichead' },
         el('span', { class: 'ic', 'aria-hidden': 'true' }, '🎲'),
         el('h1', {}, 'Test-Modus')),
