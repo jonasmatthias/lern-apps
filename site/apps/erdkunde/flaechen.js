@@ -55,6 +55,18 @@
     },
     enthaelt: function (name, lat, lon) {
       return daten ? enthaelt(daten, name, lat, lon) : false;
+    },
+    // Ländergrenzen (Ringe) aller Staaten eines Kontinents, zum Einzeichnen. Leer, wenn nichts bekannt ist.
+    kontinent: function (name) {
+      if (!daten || Object.prototype.hasOwnProperty.call(daten.meere, name)) return [];
+      var ringe = [];
+      daten.laender.forEach(function (l) {
+        if (l.kontinente.indexOf(name) >= 0) ringe = ringe.concat(l.ringe);
+      });
+      return ringe;
+    },
+    istMeer: function (name) {
+      return !!daten && Object.prototype.hasOwnProperty.call(daten.meere, name);
     }
   };
 })();

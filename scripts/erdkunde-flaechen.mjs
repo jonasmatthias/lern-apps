@@ -94,6 +94,21 @@ function ring(indizes) {
 
 const runden = (v) => Math.round(v * 10 ** NACHKOMMA) / 10 ** NACHKOMMA;
 
+// Ringe, die über die Datumsgrenze laufen (Russland, Fidschi), werden durchgezählt: 180° bis 190°
+// statt -180° bis -170°. Sonst entsteht eine Naht quer über den Kontinent. Ringe, die um den Pol
+// laufen (Antarktis), bleiben unverändert, weil sie sich nicht schließen.
+function entwickelt(r) {
+  const out = [r[0]];
+  let versatz = 0;
+  for (let i = 1; i < r.length; i++) {
+    const d = r[i][0] - r[i - 1][0];
+    if (d > 180) versatz -= 360;
+    else if (d < -180) versatz += 360;
+    out.push([r[i][0] + versatz, r[i][1]]);
+  }
+  return versatz === 0 ? out : r;
+}
+
 // Sutherland-Hodgman: schneidet einen Ring an der senkrechten Linie x = c (innen: Bedingung für x).
 function halbebene(ringPunkte, innen, c) {
   const out = [];
@@ -111,7 +126,7 @@ function ausschnitt(ringPunkte, min, max) {
   return r.length >= 3 ? r : null;
 }
 
-// Russland: Der Ural (60° Ost) trennt Europa und Asien. Die Ränder liegen östlich bei -180° (Tschukotka).
+// Russland: Der Ural (60° Ost) trennt Europa und Asien. Tschukotka liegt nach dem Abwickeln bei 180° bis 190°.
 const URAL = 60;
 const kontinentVon = new Map();
 for (const [kontinent, namen] of Object.entries(KONTINENTE)) {
@@ -123,10 +138,10 @@ for (const g of topo.objects.countries.geometries) {
   const name = g.properties?.name;
   // Nur der äußere Ring jedes Teils. Enklaven (z. B. Lesotho in Südafrika) hat ein eigener Eintrag.
   const teile = g.type === 'Polygon' ? [g.arcs] : g.type === 'MultiPolygon' ? g.arcs : [];
-  const roh = teile.map((teil) => ring(teil[0]));
+  const roh = teile.map((teil) => entwickelt(ring(teil[0])));
   if (name === 'Russia') {
     const europa = roh.map((r) => ausschnitt(r, 0, URAL)).filter(Boolean);
-    const asien = roh.flatMap((r) => [ausschnitt(r, URAL, 180), ausschnitt(r, -180, 0)]).filter(Boolean);
+    const asien = roh.map((r) => ausschnitt(r, URAL, 200)).filter(Boolean);
     laender.push({ name: 'Russland (Europa)', kontinente: ['Europa'], ringe: europa });
     laender.push({ name: 'Russland (Asien)', kontinente: ['Asien'], ringe: asien });
     continue;
