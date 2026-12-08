@@ -87,6 +87,15 @@ Die Lizenztexte liegen in `site/shared/fonts/LICENSES/`. Bezogen über [Fontsour
 | Atkinson Hyperlegible | Braille Institute of America, Inc. | <https://brailleinstitute.org/freefont> |
 | Patrick Hand | Patrick Wagesreiter | <https://fonts.google.com/specimen/Patrick+Hand> |
 
-## Bibliotheken
+## Bibliotheken und Kartendaten
 
-Zur Laufzeit werden **keine** Bibliotheken verwendet. Der Build (`scripts/build.mjs`) benötigt nur Node.js, keine Pakete.
+**MapLibre GL JS** 5.24.1 (Lizenz BSD-3-Clause, Urheber: MapLibre contributors) liegt lokal im Repo unter `site/shared/maplibre/`, der Lizenztext unter `site/shared/maplibre/LICENSES/`. Quelle: <https://github.com/maplibre/maplibre-gl-js>. Die Bibliothek wird nur in der Erdkunde-App geladen.
+
+Die Karten der Erdkunde-App laden Kacheln aus dem Netz. Ohne Internetverbindung bleiben die Karten leer, die übrigen Teile der App funktionieren weiter.
+
+| Karte | Anbieter | Nachweis laut Kartenstil |
+|---|---|---|
+| Weltkarte, Stil „colorful“ | [versatiles.org](https://versatiles.org) | © OpenStreetMap-Mitwirkende (ODbL); Landbedeckung ESA WorldCover 2021 (CC BY 4.0) |
+| Deutschland, Stil bm_web_col | [basemap.de](https://basemap.de) / BKG | © 2026 basemap.de / BKG; Datenquellen © GeoBasis-DE. Lizenz: Datenlizenz Deutschland – Namensnennung (bitte auf basemap.de gegenprüfen) |
+
+Der Build (`scripts/build.mjs`) benötigt nur Node.js, keine Pakete.
