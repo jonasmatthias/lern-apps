@@ -87,6 +87,22 @@
       "use": "Bild im Abschnitt „Legende und Kartenzeichen“ (Karten lesen)",
       "url": "https://commons.wikimedia.org/wiki/File:Legend_for_Franciscan_Cadastral_Maps_1824.jpg",
       "note": "Auf 800 px verkleinert und als JPEG neu komprimiert."
+    },
+    {
+      "name": "Maßstabsleiste mit Verhältniszahl (Maßstabsleiste.png)",
+      "author": "TKN",
+      "license": "CC BY-SA 3.0",
+      "use": "Bild im Abschnitt „Maßstab und Entfernung“ (Karten lesen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ma%C3%9Fstabsleiste.png",
+      "note": "Unverändert. Weitergabe unter gleichen Bedingungen (CC BY-SA)."
+    },
+    {
+      "name": "Höhenlinien-Prinzip (Courbe niveau.svg)",
+      "author": "Romary (von Commons angenommen; keine maschinenlesbare Urheberangabe)",
+      "license": "CC BY 2.5",
+      "use": "Bild im Abschnitt „Höhen und Gelände“ (Karten lesen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Courbe_niveau.svg",
+      "note": "Als PNG von Commons gerendert (960 px) und auf 800 px verkleinert."
     }
   ]
 }
