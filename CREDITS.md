@@ -67,6 +67,14 @@ Diese Sammlung wurde mit [Claude](https://claude.ai) (Anthropic) erstellt. Siehe
 | Duck-billed platypus (Ornithorhynchus anatinus), Scottsdale, Tasmanien, Klassenarbeit-2-App | Charles J. Sharp | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale_3.jpg) |
 | Three Aptenodytes patagonicus at Edinburgh Zoo 2: drei Königspinguine, Klassenarbeit-2-App | Grendelkhan | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Aptenodytes_patagonicus_at_Edinburgh_Zoo_2.jpg) |
 | Blindschleiche (Anguis fragilis), Blaubeuren, Klassenarbeit-2-App | Holger Krisp | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blindschleiche_Anguis_fragilis.jpg) |
+| Windrose mit deutschen Beschriftungen, Erdkunde-App (Himmelsrichtungen) | Soeren Gasch (Eigenes Werk laut Commons) | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compass_rose_german.svg) |
+| Kartenkompass (Recta), Erdkunde-App (Sonnenlauf und Kompass) | Sleepytomcat (Jens Kraglund) | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kartenkompass.JPG) |
+| Die ganze Erde mit Land und Ozeanen (Satellitenbild), Erdkunde-App (Kontinente und Ozeane) | NASA/Goddard Space Flight Center | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans_12000.jpg) |
+| Kugel mit Breiten- und Längenkreisen (Geographic coordinates sphere), Erdkunde-App (Gradnetz) | Original: E^(nix); als SVG neu gezeichnet von ttog | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geographic_coordinates_sphere.svg) |
+| GPS-Satelliten auf ihren Bahnen (ConstellationGPS), Erdkunde-App (GPS und Navigation) | El pak (English Wikipedia) | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ConstellationGPS.gif) |
+| Legende einer Katasterkarte von 1824 (Franziszeischer Kataster), Erdkunde-App (Legende und Kartenzeichen) | Survey Office of the Austro-Hungarian Empire | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legend_for_Franciscan_Cadastral_Maps_1824.jpg) |
+
+Bilder der Erdkunde-App: Die Dateien stammen von Wikimedia Commons. SVG-Vorlagen wurden dort als PNG in 960 px Breite gerendert, Fotos und Karten wurden auf höchstens 800 px verkleinert und neu komprimiert, ohne Metadaten gespeichert. Unverändert ist die GPS-Animation.
 
 Alle Fotos der Geschichts-App und der Klassenarbeit-2-App wurden auf 800 px verkleinert (längste Seite), als JPEG neu komprimiert und ohne Metadaten gespeichert; sonst sind sie unverändert. Wo auf Commons mehrere Lizenzen zur Wahl stehen (zum Beispiel zusätzlich GFDL), gilt die in der Tabelle genannte.
 
