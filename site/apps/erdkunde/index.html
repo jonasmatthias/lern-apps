@@ -2440,13 +2440,46 @@ var THEMEN = [
     var api = {
       node: el('div', {}, box, msg),
       map: null, ml: null, ready: false, locked: false,
-      user: null, target: null, pendingUser: null, pendingTarget: null
+      user: null, target: null, pendingUser: null, pendingTarget: null, pendingArea: null
     };
     function fallback() { box.hidden = true; msg.hidden = false; }
     function place(kind, ll) {
       var d = document.createElement('div');
       d.className = 'dot ' + kind;
       return new api.ml.Marker({ element: d }).setLngLat([ll[1], ll[0]]).addTo(api.map);
+    }
+    // Rechteck um einen Umriss. Ringe ganz am Rand der Datumsgrenze (Tschukotka, Aleuten) bleiben außen vor.
+    function begrenzung(ringe) {
+      var b = [[Infinity, Infinity], [-Infinity, -Infinity]];
+      ringe.forEach(function (r) {
+        var lons = r.map(function (p) { return p[0]; });
+        if (Math.max.apply(null, lons) <= -150) return;
+        r.forEach(function (p) {
+          b[0][0] = Math.min(b[0][0], p[0]);
+          b[0][1] = Math.max(-85, Math.min(b[0][1], p[1]));
+          b[1][0] = Math.max(b[1][0], p[0]);
+          b[1][1] = Math.min(85, Math.max(b[1][1], p[1]));
+        });
+      });
+      return b;
+    }
+    // Umriss eines Kontinents einfärben und die Karte darauf ausrichten
+    function zeichneFlaeche(name) {
+      if (window.Flaechen.istMeer(name)) return;
+      var ringe = window.Flaechen.kontinent(name);
+      if (!ringe.length) return;
+      var daten = {
+        type: 'Feature',
+        properties: {},
+        geometry: { type: 'MultiPolygon', coordinates: ringe.map(function (r) { return [r]; }) }
+      };
+      if (api.map.getSource('flaeche')) {
+        api.map.getSource('flaeche').setData(daten);
+      } else {
+        api.map.addSource('flaeche', { type: 'geojson', data: daten });
+        api.map.addLayer({ id: 'flaeche-fuellung', type: 'fill', source: 'flaeche', paint: { 'fill-color': '#1f9d55', 'fill-opacity': 0.45 } });
+      }
+      api.map.fitBounds(begrenzung(ringe), { padding: 20, maxZoom: 4, duration: 500 });
     }
     function paint() {
       if (!api.ready) return;
@@ -2460,9 +2493,15 @@ var THEMEN = [
         api.target = place('target', api.pendingTarget);
         api.pendingTarget = null;
       }
+      if (api.pendingArea) {
+        var name = api.pendingArea;
+        api.pendingArea = null;
+        zeichneFlaeche(name);
+      }
     }
     api.setUser = function (lat, lon) { api.pendingUser = [lat, lon]; paint(); };
     api.setTarget = function (lat, lon) { api.pendingTarget = [lat, lon]; paint(); };
+    api.zeigeFlaeche = function (name) { api.pendingArea = name; paint(); };
     api.lock = function () { api.locked = true; };
 
     if (navigator.onLine === false) { fallback(); return api; }
@@ -2547,7 +2586,12 @@ var THEMEN = [
       ctl = {
         answerText: it.target.name,
         lock: function () { mapCtl.lock(); },
-        reveal: function () { mapCtl.setTarget(it.target.lat, it.target.lon); }
+        reveal: function () {
+          mapCtl.setTarget(it.target.lat, it.target.lon);
+          if (it.area && window.Flaechen) {
+            window.Flaechen.laden().then(function () { mapCtl.zeigeFlaeche(it.area); }, function () { /* ohne Daten kein Umriss */ });
+          }
+        }
       };
     } else {
       ctl = buildInput(it);
