@@ -9,12 +9,12 @@
       "note": "Die Aufgaben sind eigene Formulierungen zu den Themen der Erdkunde-Arbeit. Sie übernehmen keine Texte aus Schulbüchern oder Atlanten. Inhalte von Claude können Fehler enthalten und sollten vor dem Einsatz im Unterricht gegengelesen werden."
     },
     {
-      "name": "MapLibre GL JS 5.24.1 (Kartenbibliothek)",
+      "name": "MapLibre GL JS 5.24.1 (externe Kartenbibliothek)",
       "author": "MapLibre contributors",
       "license": "BSD-3-Clause",
-      "use": "Darstellung der interaktiven Karten (Datei liegt lokal unter shared/maplibre/)",
+      "use": "Darstellung der interaktiven Karten in der Erdkunde-App (Datei liegt lokal unter shared/maplibre/)",
       "url": "https://github.com/maplibre/maplibre-gl-js",
-      "note": "Lizenztext: shared/maplibre/LICENSES/MapLibre-BSD-3-Clause.txt"
+      "note": "Externe Bibliothek, nicht von diesem Projekt geschrieben. Lizenztext: shared/maplibre/LICENSES/MapLibre-BSD-3-Clause.txt"
     },
     {
       "name": "Weltkarte, Stil „colorful“ und Kartenkacheln (versatiles.org)",

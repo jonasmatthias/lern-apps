@@ -2537,11 +2537,21 @@ var THEMEN = [
       var opts = it.region === 'de'
         ? { bounds: [[5.5, 47.0], [15.3, 55.3]], fitBoundsOptions: { padding: 10 } }
         : { center: [10, 25], zoom: 1.4 };
+      // Web-Mercator, 2D: keine Globus-Ansicht, keine Neigung und keine Drehung
       var map = new ml.Map(Object.assign({
         container: box,
         style: STYLES[it.region] || STYLES.world,
-        attributionControl: { compact: true }
+        attributionControl: { compact: true },
+        projection: { type: 'mercator' },
+        pitch: 0,
+        bearing: 0,
+        maxPitch: 0,
+        dragRotate: false,
+        pitchWithRotate: false,
+        touchPitch: false
       }, opts));
+      map.touchZoomRotate.disableRotation();
+      if (map.keyboard) map.keyboard.disableRotation();
       api.map = map;
       maps.push(map);
       var loaded = false;

@@ -89,7 +89,7 @@ Die Lizenztexte liegen in `site/shared/fonts/LICENSES/`. Bezogen über [Fontsour
 
 ## Bibliotheken und Kartendaten
 
-**MapLibre GL JS** 5.24.1 (Lizenz BSD-3-Clause, Urheber: MapLibre contributors) liegt lokal im Repo unter `site/shared/maplibre/`, der Lizenztext unter `site/shared/maplibre/LICENSES/`. Quelle: <https://github.com/maplibre/maplibre-gl-js>. Die Bibliothek wird nur in der Erdkunde-App geladen.
+**MapLibre GL JS** 5.24.1 ist eine externe Open-Source-Bibliothek zur Darstellung interaktiver Karten. Sie stammt nicht von diesem Projekt, sondern von den MapLibre-Mitwirkenden und steht unter der Lizenz BSD-3-Clause. Die Datei liegt im Repo unter `site/shared/maplibre/`, damit die App kein fremdes CDN braucht. Der Lizenztext steht unter `site/shared/maplibre/LICENSES/`. Quelle: <https://github.com/maplibre/maplibre-gl-js>. Geladen wird sie nur in der Erdkunde-App, sobald eine Karte geöffnet wird.
 
 Die Karten der Erdkunde-App laden Kacheln aus dem Netz. Ohne Internetverbindung bleiben die Karten leer, die übrigen Teile der App funktionieren weiter.
 
@@ -98,6 +98,6 @@ Die Karten der Erdkunde-App laden Kacheln aus dem Netz. Ohne Internetverbindung 
 | Weltkarte, Stil „colorful“ | [versatiles.org](https://versatiles.org) | © OpenStreetMap-Mitwirkende (ODbL); Landbedeckung ESA WorldCover 2021 (CC BY 4.0) |
 | Deutschland, Stil bm_web_col | [basemap.de](https://basemap.de) / BKG | © 2026 basemap.de / BKG; Datenquellen © GeoBasis-DE. Lizenz: Datenlizenz Deutschland – Namensnennung (bitte auf basemap.de gegenprüfen) |
 
-**Natural Earth** (gemeinfrei) liefert die groben Ländergrenzen, mit denen die Erdkunde-App prüft, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt. Die Daten stehen in `site/apps/erdkunde/flaechen.json`. Sie wurden mit `scripts/erdkunde-flaechen.mjs` aus der Verpackung [world-atlas](https://github.com/topojson/world-atlas) (ISC) erzeugt. Quelle: <https://www.naturalearthdata.com>.
+**Natural Earth** (gemeinfrei) liefert die groben Ländergrenzen, mit denen die Erdkunde-App prüft, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt. Die Daten stehen in `site/apps/erdkunde/flaechen.json`. Sie wurden mit `scripts/erdkunde-flaechen.mjs` aus dem npm-Paket [world-atlas](https://github.com/topojson/world-atlas) (ISC) erzeugt. Quelle: <https://www.naturalearthdata.com>.
 
-Der Build (`scripts/build.mjs`) benötigt nur Node.js, keine Pakete.
+Der Build (`scripts/build.mjs`) benötigt nur Node.js und keine zusätzlichen Pakete.
