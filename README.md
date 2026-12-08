@@ -15,7 +15,7 @@ Eine Sammlung kleiner Lern-Apps als **Progressive Web App**: eine Startseite mit
 | 🔬 NTW-Lernheft Klasse 5 | Laborregeln, Gefahrenpiktogramme, Lebewesen, Tiere, Wolf und Hund, Skelett, Gebiss |
 | 🦴 Geschichte-Lernheft Klasse 5 | Frühzeit des Menschen: Zeitleiste, Quellen, Menschenarten, Altsteinzeit, Jungsteinzeit, Werkzeuge, Ötzi |
 | 🐾 NTW-Klassenarbeit 2, Klasse 5 | Gebiss und Wirbelsäule des Hundes, Hundekauf und Haltung, System der Tiere, Bestimmungsschlüssel, Wirbeltierklassen, Beobachtungsprotokoll, Tabellen und Diagramme (mit Diagramm-Werkstatt zum Selbstzeichnen) |
-| 🧭 Erdkunde-Arbeit | Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab, Atlas; mit interaktiven Karten (die Karten brauchen Internet) |
+| 🧭 Erdkunde-Arbeit | Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab, Atlas; mit interaktiven Karten (die Karten brauchen Internet), Bildern und einem Test-Modus mit zufälligen Fragen |
 
 ## Installieren
 

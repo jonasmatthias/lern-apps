@@ -4,7 +4,7 @@
       "name": "Eigene Aufgaben, Lerntexte und Merkkästen zu den Themen Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab und Atlas",
       "author": "jonasmatthias (mit Claude erstellt)",
       "license": "Code: MIT, Inhalte: CC BY 4.0",
-      "use": "Alle Aufgaben, Lerntexte, Merkkästen und das Maßstab-Werkzeug",
+      "use": "Alle Aufgaben, Lerntexte, Merkkästen, das Maßstab-Werkzeug und der Test-Modus",
       "url": "https://github.com/jonasmatthias/lern-apps",
       "note": "Die Aufgaben sind eigene Formulierungen zu den Themen der Erdkunde-Arbeit. Sie übernehmen keine Texte aus Schulbüchern oder Atlanten. Inhalte von Claude können Fehler enthalten und sollten vor dem Einsatz im Unterricht gegengelesen werden."
     },
