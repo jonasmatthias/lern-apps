@@ -98,4 +98,6 @@ Die Karten der Erdkunde-App laden Kacheln aus dem Netz. Ohne Internetverbindung 
 | Weltkarte, Stil „colorful“ | [versatiles.org](https://versatiles.org) | © OpenStreetMap-Mitwirkende (ODbL); Landbedeckung ESA WorldCover 2021 (CC BY 4.0) |
 | Deutschland, Stil bm_web_col | [basemap.de](https://basemap.de) / BKG | © 2026 basemap.de / BKG; Datenquellen © GeoBasis-DE. Lizenz: Datenlizenz Deutschland – Namensnennung (bitte auf basemap.de gegenprüfen) |
 
+**Natural Earth** (gemeinfrei) liefert die groben Ländergrenzen, mit denen die Erdkunde-App prüft, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt. Die Daten stehen in `site/apps/erdkunde/flaechen.json`. Sie wurden mit `scripts/erdkunde-flaechen.mjs` aus der Verpackung [world-atlas](https://github.com/topojson/world-atlas) (ISC) erzeugt. Quelle: <https://www.naturalearthdata.com>.
+
 Der Build (`scripts/build.mjs`) benötigt nur Node.js, keine Pakete.

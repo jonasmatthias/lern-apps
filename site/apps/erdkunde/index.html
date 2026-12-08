@@ -424,6 +424,7 @@ var THEMEN = [
      },
      {
       "id": "ori-17",
+      "area": "Afrika",
       "type": "map",
       "prompt": "Klicke auf den Kontinent Afrika.",
       "region": "world",
@@ -438,6 +439,7 @@ var THEMEN = [
      },
      {
       "id": "ori-18",
+      "area": "Südamerika",
       "type": "map",
       "prompt": "Klicke auf den Kontinent Südamerika.",
       "region": "world",
@@ -452,6 +454,7 @@ var THEMEN = [
      },
      {
       "id": "ori-19",
+      "area": "Pazifischer Ozean",
       "type": "map",
       "prompt": "Klicke auf den Pazifischen Ozean.",
       "region": "world",
@@ -466,6 +469,7 @@ var THEMEN = [
      },
      {
       "id": "ori-20",
+      "area": "Atlantischer Ozean",
       "type": "map",
       "prompt": "Klicke auf den Atlantischen Ozean.",
       "region": "world",
@@ -1443,6 +1447,7 @@ var THEMEN = [
      },
      {
       "id": "mas-08",
+      "area": "Afrika",
       "type": "map",
       "prompt": "Auf dieser Weltkarte ist der Maßstab klein. Klicke auf den Kontinent Afrika.",
       "region": "world",
@@ -2042,6 +2047,7 @@ var THEMEN = [
     "items": [
      {
       "id": "atl-05",
+      "area": "Nordamerika",
       "type": "map",
       "prompt": "Klicke auf Nordamerika.",
       "region": "world",
@@ -2056,6 +2062,7 @@ var THEMEN = [
      },
      {
       "id": "atl-06",
+      "area": "Südamerika",
       "type": "map",
       "prompt": "Klicke auf Südamerika.",
       "region": "world",
@@ -2070,6 +2077,7 @@ var THEMEN = [
      },
      {
       "id": "atl-07",
+      "area": "Europa",
       "type": "map",
       "prompt": "Klicke auf Europa.",
       "region": "world",
@@ -2084,6 +2092,7 @@ var THEMEN = [
      },
      {
       "id": "atl-08",
+      "area": "Afrika",
       "type": "map",
       "prompt": "Klicke auf Afrika.",
       "region": "world",
@@ -2098,6 +2107,7 @@ var THEMEN = [
      },
      {
       "id": "atl-09",
+      "area": "Asien",
       "type": "map",
       "prompt": "Klicke auf Asien.",
       "region": "world",
@@ -2112,6 +2122,7 @@ var THEMEN = [
      },
      {
       "id": "atl-10",
+      "area": "Australien",
       "type": "map",
       "prompt": "Klicke auf Australien.",
       "region": "world",
@@ -2130,6 +2141,7 @@ var THEMEN = [
  }
 ];
 </script>
+<script src="flaechen.js"></script>
 <script>
 (function () {
   'use strict';
@@ -2499,22 +2511,39 @@ var THEMEN = [
       ctl.lock();
       updateProgress(t);
     }
+    function gefunden() {
+      setFb('Richtig!', 'ok');
+      markSolved();
+      explain('Erklärung:');
+      mapCtl.setTarget(it.target.lat, it.target.lon);
+    }
+    // Punkt-Aufgaben: Tipp zählt, wenn er nah genug am Ziel liegt
+    function nahAmZiel(lat, lon) {
+      var d = km(lat, lon, it.target.lat, it.target.lon);
+      if (d <= (it.tolerance_km || 30)) gefunden();
+      else setFb('Noch ' + fmt(Math.round(d)) + ' km vom Ziel entfernt. Versuch es noch einmal.', 'bad');
+    }
     function onPick(lat, lon) {
       if (state.solved[it.id]) return;
       mapCtl.setUser(lat, lon);
-      var d = km(lat, lon, it.target.lat, it.target.lon);
-      if (d <= (it.tolerance_km || 30)) {
-        setFb('Richtig!', 'ok');
-        markSolved();
-        explain('Erklärung:');
-        mapCtl.setTarget(it.target.lat, it.target.lon);
-      } else {
-        setFb('Noch ' + fmt(Math.round(d)) + ' km vom Ziel entfernt. Versuch es noch einmal.', 'bad');
+      if (it.area && window.Flaechen) {
+        // Kontinent oder Ozean: jeder Tipp auf der Fläche zählt
+        window.Flaechen.laden().then(function () {
+          if (state.solved[it.id]) return;
+          if (window.Flaechen.enthaelt(it.area, lat, lon)) gefunden();
+          else setFb('Das ist nicht die gesuchte Fläche. Versuch es noch einmal.', 'bad');
+        }, function () {
+          // Flächendaten fehlen: Notlösung mit dem Abstand zum Ziel
+          nahAmZiel(lat, lon);
+        });
+        return;
       }
+      nahAmZiel(lat, lon);
     }
 
     if (isMap) {
       mapCtl = buildMap(it, onPick);
+      if (it.area && window.Flaechen) window.Flaechen.laden().catch(function () { /* siehe onPick */ });
       ctl = {
         answerText: it.target.name,
         lock: function () { mapCtl.lock(); },
