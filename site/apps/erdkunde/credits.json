@@ -4,17 +4,17 @@
       "name": "Eigene Aufgaben, Lerntexte und Merkkästen zu den Themen Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab und Atlas",
       "author": "jonasmatthias (mit Claude erstellt)",
       "license": "Code: MIT, Inhalte: CC BY 4.0",
-      "use": "Alle Aufgaben, Lerntexte, Merkkästen und das Maßstab-Werkzeug",
+      "use": "Alle Aufgaben, Lerntexte, Merkkästen, das Maßstab-Werkzeug und der Test-Modus",
       "url": "https://github.com/jonasmatthias/lern-apps",
       "note": "Die Aufgaben sind eigene Formulierungen zu den Themen der Erdkunde-Arbeit. Sie übernehmen keine Texte aus Schulbüchern oder Atlanten. Inhalte von Claude können Fehler enthalten und sollten vor dem Einsatz im Unterricht gegengelesen werden."
     },
     {
-      "name": "MapLibre GL JS 5.24.1 (Kartenbibliothek)",
+      "name": "MapLibre GL JS 5.24.1 (externe Kartenbibliothek)",
       "author": "MapLibre contributors",
       "license": "BSD-3-Clause",
-      "use": "Darstellung der interaktiven Karten (Datei liegt lokal unter shared/maplibre/)",
+      "use": "Darstellung der interaktiven Karten in der Erdkunde-App (Datei liegt lokal unter shared/maplibre/)",
       "url": "https://github.com/maplibre/maplibre-gl-js",
-      "note": "Lizenztext: shared/maplibre/LICENSES/MapLibre-BSD-3-Clause.txt"
+      "note": "Externe Bibliothek, nicht von diesem Projekt geschrieben. Lizenztext: shared/maplibre/LICENSES/MapLibre-BSD-3-Clause.txt"
     },
     {
       "name": "Weltkarte, Stil „colorful“ und Kartenkacheln (versatiles.org)",
@@ -39,6 +39,70 @@
       "use": "Prüfung, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt (Aufgaben mit Kartenfläche)",
       "url": "https://www.naturalearthdata.com",
       "note": "Erzeugt mit scripts/erdkunde-flaechen.mjs. Die Umrisse sind grob (Maßstab 1:110 Mio.). Die Ozeangrenzen sind vereinfachte Linien im offenen Meer. Russland ist am Ural geteilt."
+    },
+    {
+      "name": "Windrose mit deutschen Beschriftungen (Compass rose german.svg)",
+      "author": "Soeren Gasch",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Bild im Abschnitt „Himmelsrichtungen“ (Orientierung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Compass_rose_german.svg",
+      "note": "Auf 800 px verkleinert, als PNG gespeichert."
+    },
+    {
+      "name": "Kartenkompass (Kartenkompass.JPG)",
+      "author": "Sleepytomcat (Jens Kraglund)",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Bild im Abschnitt „Sonnenlauf und Kompass“ (Orientierung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kartenkompass.JPG",
+      "note": "Auf 800 px verkleinert und als JPEG neu komprimiert."
+    },
+    {
+      "name": "Satellitenbild der ganzen Erde, Land und Ozeane (Whole world - land and oceans 12000.jpg)",
+      "author": "NASA/Goddard Space Flight Center",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Bild im Abschnitt „Kontinente und Ozeane“ (Orientierung)",
+      "url": "https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans_12000.jpg",
+      "note": "Auf Commons in 960 px geladen, auf 800 px verkleinert."
+    },
+    {
+      "name": "Kugel mit Breiten- und Längenkreisen (Geographic coordinates sphere.svg)",
+      "author": "Original: E^(nix); als SVG neu gezeichnet von ttog",
+      "license": "CC BY-SA 3.0",
+      "use": "Bild im Abschnitt „Gradnetz“ (Koordinaten und Bundesländer)",
+      "url": "https://commons.wikimedia.org/wiki/File:Geographic_coordinates_sphere.svg",
+      "note": "Als PNG von Commons gerendert (960 px) und auf 800 px verkleinert. Weitergabe unter gleichen Bedingungen (CC BY-SA)."
+    },
+    {
+      "name": "GPS-Satelliten auf ihren Bahnen (ConstellationGPS.gif)",
+      "author": "El pak (English Wikipedia)",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Bild im Abschnitt „GPS und Navigation“ (Koordinaten und Bundesländer)",
+      "url": "https://commons.wikimedia.org/wiki/File:ConstellationGPS.gif",
+      "note": "Animierte Simulation, unverändert."
+    },
+    {
+      "name": "Legende einer Katasterkarte von 1824 (Legend for Franciscan Cadastral Maps 1824.jpg)",
+      "author": "Survey Office of the Austro-Hungarian Empire",
+      "license": "Gemeinfrei (Public Domain)",
+      "use": "Bild im Abschnitt „Legende und Kartenzeichen“ (Karten lesen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Legend_for_Franciscan_Cadastral_Maps_1824.jpg",
+      "note": "Auf 800 px verkleinert und als JPEG neu komprimiert."
+    },
+    {
+      "name": "Maßstabsleiste mit Verhältniszahl (Maßstabsleiste.png)",
+      "author": "TKN",
+      "license": "CC BY-SA 3.0",
+      "use": "Bild im Abschnitt „Maßstab und Entfernung“ (Karten lesen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ma%C3%9Fstabsleiste.png",
+      "note": "Unverändert. Weitergabe unter gleichen Bedingungen (CC BY-SA)."
+    },
+    {
+      "name": "Höhenlinien-Prinzip (Courbe niveau.svg)",
+      "author": "Romary (von Commons angenommen; keine maschinenlesbare Urheberangabe)",
+      "license": "CC BY 2.5",
+      "use": "Bild im Abschnitt „Höhen und Gelände“ (Karten lesen)",
+      "url": "https://commons.wikimedia.org/wiki/File:Courbe_niveau.svg",
+      "note": "Als PNG von Commons gerendert (960 px) und auf 800 px verkleinert."
     }
   ]
 }

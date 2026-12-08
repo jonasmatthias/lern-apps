@@ -15,7 +15,7 @@ Eine Sammlung kleiner Lern-Apps als **Progressive Web App**: eine Startseite mit
 | 🔬 NTW-Lernheft Klasse 5 | Laborregeln, Gefahrenpiktogramme, Lebewesen, Tiere, Wolf und Hund, Skelett, Gebiss |
 | 🦴 Geschichte-Lernheft Klasse 5 | Frühzeit des Menschen: Zeitleiste, Quellen, Menschenarten, Altsteinzeit, Jungsteinzeit, Werkzeuge, Ötzi |
 | 🐾 NTW-Klassenarbeit 2, Klasse 5 | Gebiss und Wirbelsäule des Hundes, Hundekauf und Haltung, System der Tiere, Bestimmungsschlüssel, Wirbeltierklassen, Beobachtungsprotokoll, Tabellen und Diagramme (mit Diagramm-Werkstatt zum Selbstzeichnen) |
-| 🧭 Erdkunde-Arbeit | Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab, Atlas; mit interaktiven Karten (die Karten brauchen Internet) |
+| 🧭 Erdkunde-Arbeit | Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab, Atlas; mit interaktiven Karten (die Karten brauchen Internet), Bildern und einem Test-Modus mit zufälligen Fragen |
 
 ## Installieren
 
@@ -33,7 +33,7 @@ Nach dem ersten Laden funktioniert alles offline. Ist eine Verbindung da, sucht 
 
 Schriften liegen in `site/shared/fonts/` und werden mit `<link rel="stylesheet" href="../../shared/fonts.css">` eingebunden. **Keine externen Anfragen** (CDN, Google Fonts), sonst funktioniert die App offline nicht.
 
-**Ausnahme Karten:** Die Erdkunde-App lädt die Bibliothek MapLibre aus `site/shared/maplibre/` (lokal im Repo) und Kartenkacheln von versatiles.org (Welt) und basemap.de (Deutschland). Nur die Karten brauchen dafür Internet. Die übrige App funktioniert offline. Quellen und Lizenzen stehen in [CREDITS.md](CREDITS.md).
+**Ausnahme Karten:** Die Erdkunde-App nutzt die externe Kartenbibliothek MapLibre GL JS aus `site/shared/maplibre/` (lokal im Repo) und lädt Kartenkacheln von versatiles.org (Welt) und basemap.de (Deutschland). Nur die Karten brauchen dafür Internet. Die übrige App funktioniert offline. Quellen und Lizenzen stehen in [CREDITS.md](CREDITS.md).
 
 ## Wie Offline und Updates funktionieren
 

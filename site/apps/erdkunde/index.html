@@ -84,6 +84,22 @@ button{cursor:pointer}
 .tag{display:inline-block;font-weight:700;font-size:14px;background:var(--c);color:#0b1630;border-radius:8px;padding:2px 8px;margin-bottom:6px}
 .rechner .out{font-weight:700;font-size:19px;margin-top:10px}
 [hidden]{display:none!important}
+a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.testlink{margin:6px 0 0}
+.testfeld{display:grid;gap:6px;margin:14px 0;font-size:18px}
+.testfeld>span{font-weight:700}
+.testfeld .sel{max-width:420px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;margin:8px 0;cursor:pointer}
+.check input{width:20px;height:20px;flex:none;accent-color:var(--user)}
+.card.falsch{border-color:var(--bad);border-left-color:var(--bad)}
+.testbar{display:block;height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:0 0 16px}
+.testbar i{display:block;height:100%;background:var(--c);border-radius:6px}
+.ergebnis-zahl{font-family:var(--display);font-size:clamp(34px,8vw,48px);font-weight:700;line-height:1.1;margin:12px 0 4px}
+.themensum{margin:10px 0 0;padding-left:22px}
+.themensum li{margin-bottom:4px}
+.bild{margin:14px 0 4px}
+.bild img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:14px;border:2px solid var(--line);background:#fff}
+.bild figcaption{font-size:14px;color:var(--ink2);margin-top:6px;line-height:1.4}
 </style>
 </head>
 <body>
@@ -99,11 +115,18 @@ var THEMEN = [
   "intro": [
    "In diesem Thema lernst du, dich zu orientieren. Die Windrose ist ein Zeichen, das alle Himmelsrichtungen zeigt. Du übst außerdem den Sonnenlauf, den Kompass, die Lage von Orten zueinander, Wegbeschreibungen und die Kontinente und Ozeane.",
    "Deutschland liegt auf der Nordhalbkugel. So nennt man den nördlichen Teil der Erde, also die Hälfte, die nördlich vom Äquator liegt. Der Äquator ist die gedachte Linie in der Mitte zwischen Nord- und Südpol.",
-   "So gehst du vor: Lies zuerst die Merke, wenn ein Abschnitt eine hat. Bei Zahlen gibst du nur die Zahl ohne Einheit ein. Bei Karten-Aufgaben klickst du auf den gesuchten Ort. Wenn du nicht weiterkommst, hilft dir der Tipp."
+   "So gehst du vor: Lies zuerst die Merke, wenn ein Abschnitt eine hat. Bei Zahlen gibst du nur die Zahl ohne Einheit ein. Bei Kartenaufgaben klickst du auf den gesuchten Ort. Wenn du nicht weiterkommst, hilft dir der Tipp."
   ],
   "sections": [
    {
     "title": "Himmelsrichtungen",
+    "bild": {
+      "src": "img/windrose-de.png",
+      "alt": "Windrose mit deutschen Beschriftungen",
+      "breite": 800,
+      "hoehe": 800,
+      "caption": "Eine Windrose mit deutschen Beschriftungen. Bild: Wikimedia Commons, gemeinfrei."
+    },
     "items": [
      {
       "id": "ori-01",
@@ -184,6 +207,13 @@ var THEMEN = [
    },
    {
     "title": "Sonnenlauf und Kompass",
+    "bild": {
+      "src": "img/kartenkompass.jpg",
+      "alt": "Foto eines Kartenkompasses",
+      "breite": 503,
+      "hoehe": 800,
+      "caption": "Ein Kartenkompass. Damit liest du Richtungen auf einer Karte ab. Bild: Wikimedia Commons, gemeinfrei."
+    },
     "items": [
      {
       "id": "ori-05",
@@ -328,11 +358,11 @@ var THEMEN = [
      {
       "id": "ori-14",
       "type": "calc",
-      "prompt": "In Google Earth misst du deinen Schulweg aus. Du gehst zuerst 1,2 km nach Norden bis zur Ampel. Danach gehst du 300 m nach Westen bis zum Schultor. Wie lang ist dein Schulweg insgesamt, also alle Strecken zusammen? Gib die Länge in Metern an.",
+      "prompt": "In Google Earth misst du deinen Schulweg aus. Du gehst zuerst 1,2 km nach Norden bis zur Ampel. Danach gehst du 300 m nach Westen bis zum Schultor. Wie lang ist dein Schulweg insgesamt, also alle Strecken zusammen? Gib die Länge in m an.",
       "unit": "m",
       "value": 1500,
       "tolerance": 0.02,
-      "explanation": "1,2 km sind 1 200 m, weil 1 km 1 000 m sind. Addiert man die 300 m dazu, ergibt das 1 200 m + 300 m = 1 500 m.",
+      "explanation": "1,2 km sind 1 200 m, weil 1 km 1 000 m sind. Addiert man die 300 m dazu, ergibt das 1 200 m + 300 m = 1 500 m.",
       "hint": "Rechne die Kilometer zuerst in Meter um. Dann addiere beide Strecken."
      },
      {
@@ -353,6 +383,13 @@ var THEMEN = [
    },
    {
     "title": "Kontinente und Ozeane",
+    "bild": {
+      "src": "img/land-und-meer.jpg",
+      "alt": "Die ganze Erde als Satellitenbild mit Land und Meeren",
+      "breite": 800,
+      "hoehe": 400,
+      "caption": "Auf diesem Bild der Erde sind Landflächen und Ozeane gut zu unterscheiden. Bild: Wikimedia Commons, gemeinfrei (NASA)."
+    },
     "items": [
      {
       "id": "ori-21",
@@ -499,6 +536,13 @@ var THEMEN = [
   "sections": [
    {
     "title": "Gradnetz",
+    "bild": {
+      "src": "img/gradnetz-kugel.png",
+      "alt": "Kugel mit Breiten- und Längenkreisen",
+      "breite": 800,
+      "hoehe": 788,
+      "caption": "Breitenkreise laufen parallel zum Äquator. Längenkreise verlaufen vom Nordpol zum Südpol. Bild: Wikimedia Commons, CC BY-SA 3.0."
+    },
     "items": [
      {
       "id": "koo-01",
@@ -603,6 +647,13 @@ var THEMEN = [
    },
    {
     "title": "GPS und Navigation",
+    "bild": {
+      "src": "img/gps-satelliten.gif",
+      "alt": "Animation: GPS-Satelliten auf ihren Bahnen um die Erde",
+      "breite": 240,
+      "hoehe": 192,
+      "caption": "Eine Simulation: 24 GPS-Satelliten kreisen auf sechs Bahnen um die Erde. Bild: Wikimedia Commons, gemeinfrei."
+    },
     "items": [
      {
       "id": "koo-09",
@@ -650,7 +701,7 @@ var THEMEN = [
        "GPS-Empfänger"
       ],
       "explanation": "Der Satellitenempfänger fängt die Signale der Satelliten auf. Daraus berechnet das Gerät die Position.",
-      "hint": "Das Gerät steckt zum Beispiel in einem Navigationsgerät oder einem Smartphone. Sein Name enthält das Wort Satellit."
+      "hint": "Das Gerät steckt zum Beispiel in einem Navigationsgerät oder einem Smartphone. Im Namen steckt das Wort Satellit oder GPS."
      },
      {
       "id": "koo-27",
@@ -826,9 +877,9 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Himmelsrichtungen auf der Karte",
       "text": [
-       "Auf einer Karte zeigt der Norden nach oben, der Süden nach unten, der Osten nach rechts und der Westen nach links. Das sind die vier Haupthimmelsrichtungen.",
-       "Zwischen zwei Haupthimmelsrichtungen liegen Zwischenrichtungen. Nordost liegt zwischen Norden und Osten. Südwest liegt zwischen Süden und Westen.",
-       "Eine Windrose zeigt alle Himmelsrichtungen. Auf einer Windrose mit 16 Teilen findest du auch Richtungen wie Nordnordost (NNO)."
+       "Auf einer Karte zeigt der Norden nach oben, der Süden nach unten, der Osten nach rechts und der Westen nach links. Das sind die vier Hauptrichtungen.",
+       "Zwischen zwei Hauptrichtungen liegen Zwischenrichtungen. Nordosten liegt zwischen Norden und Osten. Südwesten liegt zwischen Süden und Westen.",
+       "Eine Windrose zeigt alle Himmelsrichtungen. Auf einer Windrose mit 16 Teilen findest du auch Richtungen wie Nord-Nordost (NNO)."
       ],
       "explanation": "Lerntext zur Einführung. Hier gibt es keine Antwort."
      },
@@ -944,6 +995,13 @@ var THEMEN = [
   "sections": [
    {
     "title": "Legende und Kartenzeichen",
+    "bild": {
+      "src": "img/legende-katasterkarte-1824.jpg",
+      "alt": "Legende einer historischen Karte von 1824",
+      "breite": 800,
+      "hoehe": 603,
+      "caption": "Die Legende einer historischen Karte von 1824. Jede Karte erklärt ihre Zeichen. Bild: Wikimedia Commons, gemeinfrei."
+    },
     "items": [
      {
       "id": "kar-01",
@@ -1081,15 +1139,15 @@ var THEMEN = [
      {
       "id": "kar-25",
       "type": "choice",
-      "prompt": "Auf manchen Karten werden Städte nach ihrer Einwohnerzahl in Gruppen eingeteilt. Eine Stadt hat 350 000 Einwohner. Zu welcher Gruppe gehört sie?",
+      "prompt": "Auf manchen Karten werden Städte nach ihrer Einwohnerzahl in Gruppen eingeteilt. Eine Stadt hat 350 000 Einwohner. Zu welcher Gruppe gehört sie?",
       "options": [
        "über 1 Million Einwohner",
-       "500 000 bis 1 Million Einwohner",
-       "100 000 bis 500 000 Einwohner",
-       "unter 100 000 Einwohner"
+       "500 000 bis 1 Million Einwohner",
+       "100 000 bis 500 000 Einwohner",
+       "unter 100 000 Einwohner"
       ],
       "answer": 2,
-      "explanation": "350 000 liegt zwischen 100 000 und 500 000. Die Stadt gehört deshalb zur Gruppe 100 000 bis 500 000 Einwohner.",
+      "explanation": "350 000 liegt zwischen 100 000 und 500 000. Die Stadt gehört deshalb zur Gruppe 100 000 bis 500 000 Einwohner.",
       "hint": "Vergleiche die Zahl mit den Grenzen der Gruppen."
      },
      {
@@ -1110,21 +1168,35 @@ var THEMEN = [
    },
    {
     "title": "Maßstab und Entfernung",
+    "bild": {
+      "src": "img/massstabsleiste.png",
+      "alt": "Maßstabsleiste mit Verhältniszahl",
+      "breite": 697,
+      "hoehe": 397,
+      "caption": "Eine Maßstabsleiste. Mit ihr rechnest du eine Strecke auf der Karte in die Entfernung in der Wirklichkeit um. Bild: Wikimedia Commons, CC BY-SA 3.0."
+    },
     "items": [
      {
       "id": "kar-33",
       "type": "calc",
-      "prompt": "Der Maßstab 1 : 2 250 000 bedeutet: 1 cm auf der Karte entspricht 2 250 000 cm in der Wirklichkeit. Zwei Orte liegen auf der Karte 4 cm auseinander. Wie weit sind sie in der Wirklichkeit voneinander entfernt? Gib die Entfernung in Kilometern an.",
+      "prompt": "Der Maßstab 1 : 2 250 000 bedeutet: 1 cm auf der Karte entspricht 2 250 000 cm in der Wirklichkeit. Zwei Orte liegen auf der Karte 4 cm auseinander. Wie weit sind sie in der Wirklichkeit voneinander entfernt? Gib die Entfernung in km an.",
       "unit": "km",
       "value": 90,
       "tolerance": 0.02,
-      "explanation": "2 250 000 cm sind 22 500 m, also 22,5 km. Bei 4 cm rechnest du 4 × 22,5 km = 90 km.",
+      "explanation": "2 250 000 cm sind 22 500 m, also 22,5 km. Bei 4 cm rechnest du 4 mal 22,5 km = 90 km.",
       "hint": "Rechne zuerst aus, wie viele Kilometer 1 cm auf der Karte entspricht."
      }
     ]
    },
    {
     "title": "Höhen und Gelände",
+    "bild": {
+      "src": "img/hoehenlinien.png",
+      "alt": "Schema zum Prinzip der Höhenlinien",
+      "breite": 699,
+      "hoehe": 800,
+      "caption": "Höhenlinien verbinden Punkte gleicher Höhe. Liegen sie dicht beieinander, ist das Gelände steil. Bild: Wikimedia Commons, CC BY 2.5."
+    },
     "items": [
      {
       "id": "kar-12",
@@ -1154,11 +1226,11 @@ var THEMEN = [
      {
       "id": "kar-14",
       "type": "calc",
-      "prompt": "Auf einer Karte ist eine Höhenlinie mit 200 Metern eingezeichnet. Die Höhenlinien auf dieser Karte liegen immer 100 Meter auseinander. Der Gipfel eines Berges liegt genau drei Höhenlinien höher als diese Linie. Wie hoch ist der Gipfel? Gib die Höhe in Metern an.",
+      "prompt": "Auf einer Karte ist eine Höhenlinie mit 200 Metern eingezeichnet. Die Höhenlinien auf dieser Karte liegen immer 100 Meter auseinander. Der Gipfel eines Berges liegt genau drei Höhenlinien höher als diese Linie. Wie hoch ist der Gipfel? Gib die Höhe in m an.",
       "unit": "m",
       "value": 500,
       "tolerance": 0.02,
-      "explanation": "Von der Linie mit 200 Metern bis zum Gipfel sind es drei Schritte zu je 100 Metern. Also 200 m + 3 × 100 m = 500 m.",
+      "explanation": "Von der Linie mit 200 Metern bis zum Gipfel sind es drei Schritte zu je 100 Metern. Also 200 m + 3 mal 100 m = 500 m.",
       "hint": "Zähle die Höhenlinien einzeln durch."
      },
      {
@@ -1178,11 +1250,11 @@ var THEMEN = [
      {
       "id": "kar-34",
       "type": "calc",
-      "prompt": "Auf einer Karte liegen zwei Höhenlinien bei 500 m und bei 1 000 m. Der Raum zwischen ihnen ist eine Höhenschicht. Wie viele Meter Höhenunterschied hat diese Schicht? Gib die Zahl in Metern an.",
+      "prompt": "Auf einer Karte liegen zwei Höhenlinien bei 500 m und bei 1 000 m. Der Raum zwischen ihnen ist eine Höhenschicht. Wie viele Meter Höhenunterschied hat diese Schicht? Gib die Zahl in m an.",
       "unit": "m",
       "value": 500,
       "tolerance": 0.02,
-      "explanation": "Der Höhenunterschied ist die Differenz der beiden Höhen. 1 000 m minus 500 m ergibt 500 m.",
+      "explanation": "Der Höhenunterschied ist die Differenz der beiden Höhen. 1 000 m minus 500 m ergibt 500 m.",
       "hint": "Zieh die kleinere Höhe von der größeren ab."
      }
     ]
@@ -1220,13 +1292,13 @@ var THEMEN = [
       "type": "choice",
       "prompt": "Spessart, Steigerwald und Odenwald sind Gebirge in Deutschland. Welche Beschreibung passt zu diesen drei Gebirgen?",
       "options": [
-       "Hochgebirge mit Gletschern und Gipfeln über 4 000 Metern",
-       "Mittelgebirge mit runden Bergrücken und Höhen meist unter 1 000 Metern",
+       "Hochgebirge mit Gletschern und Gipfeln über 4 000 Metern",
+       "Mittelgebirge mit runden Bergrücken und Höhen meist unter 1 000 Metern",
        "flache Tiefebene an der Nordseeküste",
        "Wüste mit Sanddünen"
       ],
       "answer": 1,
-      "explanation": "Mittelgebirge sind niedriger und runder als die Alpen. Alle drei Gebirge liegen deutlich unter 1 000 Metern.",
+      "explanation": "Mittelgebirge sind niedriger und runder als die Alpen. Alle drei Gebirge liegen deutlich unter 1 000 Metern.",
       "hint": "Denk an Gebirge, die nicht so hoch sind wie die Alpen."
      },
      {
@@ -1314,11 +1386,11 @@ var THEMEN = [
      {
       "id": "kar-11",
       "type": "calc",
-      "prompt": "Ein Stadtplan hat den Maßstab 1 : 10 000. Das heißt: 1 cm auf dem Plan entspricht 10 000 cm in der Wirklichkeit. Zwei Kreuzungen sind auf dem Plan 8 cm voneinander entfernt. Wie weit liegen sie in der Wirklichkeit auseinander? Gib die Entfernung in Metern an.",
+      "prompt": "Ein Stadtplan hat den Maßstab 1 : 10 000. Das heißt: 1 cm auf dem Plan entspricht 10 000 cm in der Wirklichkeit. Zwei Kreuzungen sind auf dem Plan 8 cm voneinander entfernt. Wie weit liegen sie in der Wirklichkeit auseinander? Gib die Entfernung in m an.",
       "unit": "m",
       "value": 800,
       "tolerance": 0.02,
-      "explanation": "8 cm mal 10 000 ergibt 80 000 cm. Weil 100 cm einen Meter ergeben, sind das 800 m.",
+      "explanation": "8 cm mal 10 000 ergibt 80 000 cm. Weil 100 cm einen Meter ergeben, sind das 800 m.",
       "hint": "Rechne zuerst in Zentimeter und teile am Ende durch 100."
      }
     ]
@@ -1345,7 +1417,7 @@ var THEMEN = [
       "prompt": "Was ist ein Maßstab?",
       "text": [
        "Ein Maßstab sagt dir, wie stark eine Karte die Wirklichkeit verkleinert. Den Maßstab findest du auf vielen Karten am Rand.",
-       "Die Zahl hinter dem Doppelpunkt heißt Maßstabszahl. Bei 1 : 25 000 gilt: 1 cm auf der Karte sind 25 000 cm in der Wirklichkeit.",
+       "Die Zahl hinter dem Doppelpunkt heißt Maßstabszahl. Bei 1 : 25 000 gilt: 1 cm auf der Karte sind 25 000 cm in der Wirklichkeit.",
        "Bei 1 : 1 ist 1 cm auf der Karte genauso lang wie 1 cm in der Wirklichkeit. Man spricht dann von Originalgröße."
       ],
       "explanation": "Der Maßstab verbindet Karte und Wirklichkeit. Die Maßstabszahl sagt, wie viele Zentimeter der Wirklichkeit auf einen Zentimeter der Karte kommen."
@@ -1358,7 +1430,7 @@ var THEMEN = [
        "1 : 10",
        "1 : 100",
        "1 : 1",
-       "1 : 1 000"
+       "1 : 1 000"
       ],
       "answer": 2,
       "explanation": "Bei 1 : 1 ist 1 cm auf der Karte genauso lang wie 1 cm in der Wirklichkeit. Das ist Originalgröße.",
@@ -1371,7 +1443,7 @@ var THEMEN = [
       "answers": [
        "verkleinert"
       ],
-      "explanation": "Die Maßstabszahl zeigt, wie oft die Karte verkleinert ist. Bei 1 : 25 000 sind die Strecken 25 000-mal kleiner als in der Wirklichkeit.",
+      "explanation": "Die Maßstabszahl zeigt, wie oft die Karte verkleinert ist. Bei 1 : 25 000 sind die Strecken 25 000-mal kleiner als in der Wirklichkeit.",
       "hint": "Denk an die Maßstabszahl: Wie wird die Karte im Vergleich zur Wirklichkeit dargestellt?"
      },
      {
@@ -1381,18 +1453,18 @@ var THEMEN = [
       "answers": [
        "stärker"
       ],
-      "explanation": "Bei 1 : 1 000 sind alle Strecken tausendmal kleiner als in der Wirklichkeit, bei 1 : 10 nur zehnmal. Je größer die Zahl, desto stärker ist die Verkleinerung.",
-      "hint": "Vergleiche die Zahlen 1 : 10 und 1 : 1 000. Bei welcher Karte ist die Abbildung im Verhältnis zur Wirklichkeit kleiner?"
+      "explanation": "Bei 1 : 1 000 sind alle Strecken tausendmal kleiner als in der Wirklichkeit, bei 1 : 10 nur zehnmal. Je größer die Zahl, desto stärker ist die Verkleinerung.",
+      "hint": "Vergleiche die Zahlen 1 : 10 und 1 : 1 000. Bei welcher Karte ist die Abbildung im Verhältnis zur Wirklichkeit kleiner?"
      },
      {
       "id": "mas-28",
       "type": "fill",
-      "prompt": "Im Maßstab 1 : 1 000 entspricht 1 cm auf der Karte ____ m in der Wirklichkeit.",
+      "prompt": "Im Maßstab 1 : 1 000 entspricht 1 cm auf der Karte ____ m in der Wirklichkeit.",
       "answers": [
        "10",
        "zehn"
       ],
-      "explanation": "Bei 1 : 1 000 sind 1 cm auf der Karte 1 000 cm in der Wirklichkeit. 1 000 cm sind 10 m, denn 1 m hat 100 cm.",
+      "explanation": "Bei 1 : 1 000 sind 1 cm auf der Karte 1 000 cm in der Wirklichkeit. 1 000 cm sind 10 m, denn 1 m hat 100 cm.",
       "hint": "Rechne zuerst aus, wie viele Zentimeter 1 cm auf der Karte in der Wirklichkeit sind. Danach teilst du durch 100."
      },
      {
@@ -1425,8 +1497,8 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Große und kleine Maßstäbe",
       "text": [
-       "Ein großer Maßstab hat eine kleine Zahl hinter dem Doppelpunkt, zum Beispiel 1 : 10 000. Er zeigt einen kleinen Ausschnitt mit vielen Details, etwa einen Stadtplan.",
-       "Ein kleiner Maßstab hat eine große Zahl, zum Beispiel 1 : 50 000 000. Er zeigt ein großes Gebiet mit wenigen Details, etwa eine Weltkarte.",
+       "Ein großer Maßstab hat eine kleine Zahl hinter dem Doppelpunkt, zum Beispiel 1 : 10 000. Er zeigt einen kleinen Ausschnitt mit vielen Details, etwa einen Stadtplan.",
+       "Ein kleiner Maßstab hat eine große Zahl, zum Beispiel 1 : 50 000 000. Er zeigt ein großes Gebiet mit wenigen Details, etwa eine Weltkarte.",
        "Merke dir: Je kleiner die Zahl, desto größer der Maßstab."
       ],
       "explanation": "Die Maßstabszahl zeigt die Größe des Maßstabs. Eine kleine Zahl heißt großer Maßstab, eine große Zahl heißt kleiner Maßstab."
@@ -1436,13 +1508,13 @@ var THEMEN = [
       "type": "choice",
       "prompt": "Auf welcher dieser Karten siehst du die meisten Details?",
       "options": [
-       "Weltkarte im Maßstab 1 : 50 000 000",
-       "Stadtplan im Maßstab 1 : 10 000",
-       "Karte von Europa im Maßstab 1 : 20 000 000",
-       "Karte von Deutschland im Maßstab 1 : 3 000 000"
+       "Weltkarte im Maßstab 1 : 50 000 000",
+       "Stadtplan im Maßstab 1 : 10 000",
+       "Karte von Europa im Maßstab 1 : 20 000 000",
+       "Karte von Deutschland im Maßstab 1 : 3 000 000"
       ],
       "answer": 1,
-      "explanation": "Die Zahl 10 000 ist die kleinste der vier Maßstabszahlen. Der Stadtplan hat also den größten Maßstab und zeigt die meisten Details.",
+      "explanation": "Die Zahl 10 000 ist die kleinste der vier Maßstabszahlen. Der Stadtplan hat also den größten Maßstab und zeigt die meisten Details.",
       "hint": "Achte auf die kleinste Zahl hinter dem Doppelpunkt."
      },
      {
@@ -1463,21 +1535,21 @@ var THEMEN = [
      {
       "id": "mas-31",
       "type": "calc",
-      "prompt": "Auf einer Europakarte im Maßstab 1 : 50 000 000 ist eine Strecke 4 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
+      "prompt": "Auf einer Europakarte im Maßstab 1 : 50 000 000 ist eine Strecke 4 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
       "value": 2000,
       "tolerance": 0.02,
-      "explanation": "Bei 1 : 50 000 000 entspricht 1 cm 500 km. Rechnung: 4 cm mal 500 km ergibt 2 000 km.",
+      "explanation": "Bei 1 : 50 000 000 entspricht 1 cm 500 km. Rechnung: 4 cm mal 500 km ergibt 2 000 km.",
       "hint": "Rechne zuerst aus, wie viele Kilometer 1 cm auf dieser Karte entspricht."
      },
      {
       "id": "mas-32",
       "type": "calc",
-      "prompt": "Auf einem Luftbild (einem Foto aus der Luft) im Maßstab 1 : 10 000 ist ein Stadtpark 4,5 cm lang. Wie lang ist er in der Wirklichkeit? Gib die Länge in m an.",
+      "prompt": "Auf einem Luftbild (einem Foto aus der Luft) im Maßstab 1 : 10 000 ist ein Stadtpark 4,5 cm lang. Wie lang ist er in der Wirklichkeit? Gib die Länge in m an.",
       "unit": "m",
       "value": 450,
       "tolerance": 0.02,
-      "explanation": "Bei 1 : 10 000 entspricht 1 cm 100 m. Rechnung: 4,5 cm mal 100 m ergibt 450 m.",
+      "explanation": "Bei 1 : 10 000 entspricht 1 cm 100 m. Rechnung: 4,5 cm mal 100 m ergibt 450 m.",
       "hint": "Rechne zuerst in Zentimeter der Wirklichkeit und wandle danach in Meter um."
      }
     ]
@@ -1496,7 +1568,7 @@ var THEMEN = [
       "prompt": "Entfernungen berechnen",
       "text": [
        "So rechnest du von der Karte zur Wirklichkeit: Miss die Strecke auf der Karte in cm. Multipliziere diese Länge mit der Maßstabszahl. Das Ergebnis ist die Länge in der Wirklichkeit, in cm.",
-       "Danach rechnest du in m oder km um. Denk an: 1 m = 100 cm und 1 km = 100 000 cm.",
+       "Danach rechnest du in m oder km um. Denk an: 1 m = 100 cm und 1 km = 100 000 cm.",
        "Umgekehrt teilst du: Die Länge in der Wirklichkeit (in cm) geteilt durch die Maßstabszahl ergibt die Länge auf der Karte."
       ],
       "explanation": "Von der Karte zur Wirklichkeit multiplizierst du mit der Maßstabszahl. Von der Wirklichkeit zur Karte teilst du durch sie."
@@ -1504,51 +1576,51 @@ var THEMEN = [
      {
       "id": "mas-10",
       "type": "calc",
-      "prompt": "Auf einer Karte im Maßstab 1 : 20 000 misst du eine Strecke von 6 cm. Wie lang ist die Strecke in der Wirklichkeit? Gib die Länge in km an.",
+      "prompt": "Auf einer Karte im Maßstab 1 : 20 000 misst du eine Strecke von 6 cm. Wie lang ist die Strecke in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
       "value": 1.2,
       "tolerance": 0.02,
-      "explanation": "6 cm mal 20 000 ergibt 120 000 cm. Das sind 1 200 m, also 1,2 km.",
+      "explanation": "6 cm mal 20 000 ergibt 120 000 cm. Das sind 1 200 m, also 1,2 km.",
       "hint": "Rechne zuerst in cm, dann in m und danach in km."
      },
      {
       "id": "mas-33",
       "type": "calc",
-      "prompt": "Auf einer Stadtkarte im Maßstab 1 : 15 000 sind zwei Punkte 4 cm voneinander entfernt. Wie weit sind sie in der Wirklichkeit auseinander? Gib die Entfernung in m an.",
+      "prompt": "Auf einem Stadtplan im Maßstab 1 : 15 000 sind zwei Punkte 4 cm voneinander entfernt. Wie weit sind sie in der Wirklichkeit auseinander? Gib die Entfernung in m an.",
       "unit": "m",
       "value": 600,
       "tolerance": 0.02,
-      "explanation": "4 cm mal 15 000 ergibt 60 000 cm. Das sind 600 m.",
+      "explanation": "4 cm mal 15 000 ergibt 60 000 cm. Das sind 600 m.",
       "hint": "Rechne zuerst mit der Maßstabszahl und wandle das Ergebnis danach von cm in m um. Denk daran: 100 cm sind 1 m."
      },
      {
       "id": "mas-34",
       "type": "calc",
-      "prompt": "Auf einer Übersichtskarte im Maßstab 1 : 200 000 ist eine Strecke 6,5 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
+      "prompt": "Auf einer Übersichtskarte im Maßstab 1 : 200 000 ist eine Strecke 6,5 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
       "value": 13,
       "tolerance": 0.02,
-      "explanation": "6,5 cm mal 200 000 ergibt 1 300 000 cm. Das sind 13 000 m, also 13 km.",
-      "hint": "Bring das Ergebnis erst in Meter und dann in Kilometer. Denk an: 1 km hat 1 000 m."
+      "explanation": "6,5 cm mal 200 000 ergibt 1 300 000 cm. Das sind 13 000 m, also 13 km.",
+      "hint": "Bring das Ergebnis erst in Meter und dann in Kilometer. Denk an: 1 km hat 1 000 m."
      },
      {
       "id": "mas-35",
       "type": "calc",
-      "prompt": "Auf einer Karte im Maßstab 1 : 750 000 ist eine Strecke 4 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
+      "prompt": "Auf einer Karte im Maßstab 1 : 750 000 ist eine Strecke 4 cm lang. Wie lang ist sie in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
       "value": 30,
       "tolerance": 0.02,
-      "explanation": "4 cm mal 750 000 ergibt 3 000 000 cm. Das sind 30 000 m, also 30 km.",
+      "explanation": "4 cm mal 750 000 ergibt 3 000 000 cm. Das sind 30 000 m, also 30 km.",
       "hint": "Multipliziere zuerst und rechne danach in Meter und Kilometer um."
      },
      {
       "id": "mas-36",
       "type": "calc",
-      "prompt": "Auf einer Karte von Deutschland im Maßstab 1 : 7 000 000 ist die Luftlinie von Flensburg bis Konstanz 11,3 cm lang. Die Luftlinie ist die gerade Verbindung zwischen zwei Orten. Wie viele km sind das in der Wirklichkeit? Gib die Länge in km an.",
+      "prompt": "Auf einer Karte von Deutschland im Maßstab 1 : 7 000 000 ist die Luftlinie von Flensburg bis Konstanz 11,3 cm lang. Die Luftlinie ist die gerade Verbindung zwischen zwei Orten. Wie viele km sind das in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
-      "value": 792,
+      "value": 791,
       "tolerance": 0.1,
-      "explanation": "Bei 1 : 7 000 000 entspricht 1 cm 70 km, also ergibt 11,3 cm mal 70 km rund 791 km. Die Koordinaten beider Orte ergeben etwa 792 km Luftlinie.",
+      "explanation": "Bei 1 : 7 000 000 entspricht 1 cm 70 km. Rechnung: 11,3 cm mal 70 km ergibt 791 km.",
       "hint": "Rechne zuerst aus, wie viele km 1 cm auf dieser Karte entspricht."
      },
      {
@@ -1574,11 +1646,11 @@ var THEMEN = [
      {
       "id": "mas-39",
       "type": "calc",
-      "prompt": "Auf dem Plan des Schulgeländes im Maßstab 1 : 1 000 ist ein Bolzplatz 4 cm lang. Wie lang ist der Bolzplatz in der Wirklichkeit? Gib die Länge in m an.",
+      "prompt": "Auf dem Plan des Schulgeländes im Maßstab 1 : 1 000 ist ein Bolzplatz 4 cm lang. Wie lang ist der Bolzplatz in der Wirklichkeit? Gib die Länge in m an.",
       "unit": "m",
       "value": 40,
       "tolerance": 0.02,
-      "explanation": "Bei 1 : 1 000 entspricht 1 cm 10 m. Rechnung: 4 cm mal 10 m ergibt 40 m.",
+      "explanation": "Bei 1 : 1 000 entspricht 1 cm 10 m. Rechnung: 4 cm mal 10 m ergibt 40 m.",
       "hint": "Rechne zuerst aus, wie viele Zentimeter 4 cm in der Wirklichkeit sind, und wandle danach in Meter um."
      }
     ]
@@ -1592,29 +1664,29 @@ var THEMEN = [
       "prompt": "Einheiten umrechnen",
       "text": [
        "Die wichtigsten Längeneinheiten sind Zentimeter (cm), Dezimeter (dm), Meter (m) und Kilometer (km). Ein Dezimeter ist ein Zehntel Meter.",
-       "Es gilt: 1 m = 10 dm und 1 dm = 10 cm, also 1 m = 100 cm. Außerdem gilt 1 km = 1 000 m. In einer Stellenwerttafel, also einer Tabelle mit einer Spalte für jede Einheit, stehen die Längen in dieser Reihenfolge: km, 100 m, 10 m, m, dm, cm.",
-       "Also ist 1 km = 100 000 cm. Beim Umrechnen in eine kleinere Einheit multiplizierst du, beim Umrechnen in eine größere Einheit teilst du."
+       "Es gilt: 1 m = 10 dm und 1 dm = 10 cm, also 1 m = 100 cm. Außerdem gilt 1 km = 1 000 m. In einer Stellenwerttafel, also einer Tabelle mit einer Spalte für jede Einheit, stehen die Längen in dieser Reihenfolge: km, 100 m, 10 m, m, dm, cm.",
+       "Also ist 1 km = 100 000 cm. Beim Umrechnen in eine kleinere Einheit multiplizierst du, beim Umrechnen in eine größere Einheit teilst du."
       ],
-      "explanation": "Jede Stufe hat den Faktor 10 oder 1 000. Welche Rechenart du brauchst, hängt davon ab, ob die neue Einheit kleiner oder größer ist."
+      "explanation": "Jede Stufe hat den Faktor 10 oder 1 000. Welche Rechenart du brauchst, hängt davon ab, ob die neue Einheit kleiner oder größer ist."
      },
      {
       "id": "mas-15",
       "type": "fill",
       "prompt": "1 km = ____ m.",
       "answers": [
-       "1000",
-       "1 000"
+       "1 000",
+       "1000"
       ],
-      "explanation": "Ein Kilometer hat 1 000 Meter. Er ist also tausendmal so lang wie ein Meter."
+      "explanation": "Ein Kilometer hat 1 000 Meter. Er ist also tausendmal so lang wie ein Meter."
      },
      {
       "id": "mas-17",
       "type": "calc",
-      "prompt": "Eine Strecke ist 350 000 cm lang. Wie viele Kilometer sind das? Gib die Zahl in km an.",
+      "prompt": "Eine Strecke ist 350 000 cm lang. Wie viele Kilometer sind das? Gib die Zahl in km an.",
       "unit": "km",
       "value": 3.5,
       "tolerance": 0.001,
-      "explanation": "350 000 cm sind 3 500 m. Das sind 3,5 km, denn 1 km hat 1 000 m.",
+      "explanation": "350 000 cm sind 3 500 m. Das sind 3,5 km, denn 1 km hat 1 000 m.",
       "hint": "Wie viele Zentimeter hat ein Kilometer? Damit kannst du rechnen."
      },
      {
@@ -1626,17 +1698,17 @@ var THEMEN = [
        "zehn"
       ],
       "explanation": "Ein Meter hat 10 Dezimeter, weil 1 dm ein Zehntel Meter ist. In der Stellenwerttafel steht dm eine Spalte rechts von m.",
-      "hint": "Wie viele Zehntel-Meter passen in einen ganzen Meter?"
+      "hint": "Wie viele Zehntelmeter passen in einen ganzen Meter?"
      },
      {
       "id": "mas-41",
       "type": "fill",
       "prompt": "1 km = ____ dm.",
       "answers": [
-       "10000",
-       "10 000"
+       "10 000",
+       "10000"
       ],
-      "explanation": "1 km sind 1 000 m, und 1 m hat 10 dm. Rechnung: 1 000 mal 10 ergibt 10 000 dm.",
+      "explanation": "1 km sind 1 000 m, und 1 m hat 10 dm. Rechnung: 1 000 mal 10 ergibt 10 000 dm.",
       "hint": "Rechne zuerst Kilometer in Meter um. Danach rechnest du Meter in Dezimeter um."
      }
     ]
@@ -1650,7 +1722,7 @@ var THEMEN = [
       "prompt": "Maßstäbe zuordnen",
       "text": [
        "So findest du die Maßstabszahl: Rechne die Länge in der Wirklichkeit in cm um. Teile sie dann durch die Länge auf der Karte in cm.",
-       "Beispiel: 3 cm auf der Karte entsprechen 6 km in der Wirklichkeit. 6 km sind 600 000 cm. 600 000 : 3 = 200 000. Der Maßstab ist also 1 : 200 000.",
+       "Beispiel: 3 cm auf der Karte entsprechen 6 km in der Wirklichkeit. 6 km sind 600 000 cm. 600 000 : 3 = 200 000. Der Maßstab ist also 1 : 200 000.",
        "Auch der Inhalt der Karte hilft. Ein kleines Gebiet mit vielen Details gehört zu einer kleinen Zahl. Ein großes Gebiet mit wenigen Details gehört zu einer großen Zahl."
       ],
       "explanation": "Die Maßstabszahl ergibt sich aus der Wirklichkeit geteilt durch die Kartenstrecke, beides in cm."
@@ -1661,9 +1733,9 @@ var THEMEN = [
       "prompt": "Ein Plan zeigt jeden Tisch und jeden Stuhl in einem Klassenzimmer. Welcher Maßstab passt am besten?",
       "options": [
        "1 : 100",
-       "1 : 2 000",
-       "1 : 25 000",
-       "1 : 250 000"
+       "1 : 2 000",
+       "1 : 25 000",
+       "1 : 250 000"
       ],
       "answer": 0,
       "explanation": "Bei 1 : 100 entspricht 1 cm einem Meter. In diesem Maßstab lassen sich Tische und Stühle gut einzeichnen.",
@@ -1674,13 +1746,13 @@ var THEMEN = [
       "type": "choice",
       "prompt": "Ein Stadtplan zeigt einzelne Häuser, Straßen und Plätze mit Namen. Welcher Maßstab passt am besten?",
       "options": [
-       "1 : 250 000",
-       "1 : 25 000",
-       "1 : 2 000",
+       "1 : 250 000",
+       "1 : 25 000",
+       "1 : 2 000",
        "1 : 100"
       ],
       "answer": 2,
-      "explanation": "Bei 1 : 2 000 entspricht 1 cm 20 m. In diesem Maßstab sind einzelne Häuser und Straßen mit Namen gut zu erkennen.",
+      "explanation": "Bei 1 : 2 000 entspricht 1 cm 20 m. In diesem Maßstab sind einzelne Häuser und Straßen mit Namen gut zu erkennen.",
       "hint": "Ein Stadtplan zeigt nur einen kleinen Teil einer Stadt, dafür sehr genau."
      },
      {
@@ -1688,13 +1760,13 @@ var THEMEN = [
       "type": "choice",
       "prompt": "Eine Ortskarte zeigt einen ganzen Ort mit allen Ortsteilen, Hauptstraßen und Wäldern. Welcher Maßstab passt am besten?",
       "options": [
-       "1 : 2 000",
-       "1 : 25 000",
-       "1 : 250 000",
+       "1 : 2 000",
+       "1 : 25 000",
+       "1 : 250 000",
        "1 : 100"
       ],
       "answer": 1,
-      "explanation": "Bei 1 : 25 000 entspricht 1 cm 250 m. So passt ein ganzer Ort auf eine handliche Karte, und die Straßen bleiben lesbar.",
+      "explanation": "Bei 1 : 25 000 entspricht 1 cm 250 m. So passt ein ganzer Ort auf eine handliche Karte, und die Straßen bleiben lesbar.",
       "hint": "Die Karte zeigt mehr Fläche als ein Stadtplan, aber noch nicht eine ganze Region."
      },
      {
@@ -1702,13 +1774,13 @@ var THEMEN = [
       "type": "choice",
       "prompt": "Eine Landkarte zeigt eine Region mit mehreren Städten, großen Flüssen und Autobahnen. Welcher Maßstab passt am besten?",
       "options": [
-       "1 : 25 000",
-       "1 : 250 000",
-       "1 : 2 000",
+       "1 : 25 000",
+       "1 : 250 000",
+       "1 : 2 000",
        "1 : 100"
       ],
       "answer": 1,
-      "explanation": "Bei 1 : 250 000 entspricht 1 cm 2,5 km. So passen mehrere Städte mit ihren großen Straßen auf eine Karte.",
+      "explanation": "Bei 1 : 250 000 entspricht 1 cm 2,5 km. So passen mehrere Städte mit ihren großen Straßen auf eine Karte.",
       "hint": "Je größer das Gebiet auf der Karte ist, desto größer ist die Maßstabszahl."
      },
      {
@@ -1718,7 +1790,7 @@ var THEMEN = [
       "unit": "",
       "value": 300000,
       "tolerance": 0.0001,
-      "explanation": "15 km sind 1 500 000 cm, geteilt durch 5 cm ergibt das 300 000. Der Maßstab ist also 1 : 300 000.",
+      "explanation": "15 km sind 1 500 000 cm, geteilt durch 5 cm ergibt das 300 000. Der Maßstab ist also 1 : 300 000.",
       "hint": "Rechne die 15 km zuerst in cm um, bevor du teilst."
      }
     ]
@@ -1731,7 +1803,7 @@ var THEMEN = [
       "type": "merke",
       "prompt": "Größen vergleichen",
       "text": [
-       "Eine Fläche ist der Platz, den eine Form oder ein See einnimmt. Man misst sie in Quadratkilometern (km²). Der Bodensee hat 536 km² und ist der größte See Deutschlands. Der Victoriasee hat 68 870 km² und ist der größte See Afrikas.",
+       "Eine Fläche ist der Platz, den ein Gebiet oder ein See einnimmt. Man misst sie in Quadratkilometern (km²). Der Bodensee hat 536 km² und ist der größte See Deutschlands. Der Victoriasee hat 68 870 km² und ist der größte See Afrikas.",
        "Auf Karten sind Strecken und Flächen verkleinert dargestellt. Bei verschiedenen Maßstäben ist diese Verkleinerung aber unterschiedlich stark.",
        "Ein See wirkt deshalb auf einer Karte mit großem Maßstab größer als auf einer Karte mit kleinem Maßstab."
       ],
@@ -1752,7 +1824,7 @@ var THEMEN = [
      {
       "id": "mas-48",
       "type": "fill",
-      "prompt": "Der Bodensee hat 536 km², der Victoriasee 68 870 km². Auf zwei Karten sehen beide Seen gleich groß aus. Der Grund: Die Karten haben einen ____ Maßstab.",
+      "prompt": "Der Bodensee hat 536 km², der Victoriasee 68 870 km². Auf zwei Karten sehen beide Seen gleich groß aus. Der Grund: Die Karten haben einen ____ Maßstab.",
       "answers": [
        "unterschiedlichen",
        "verschiedenen"
@@ -1763,31 +1835,31 @@ var THEMEN = [
      {
       "id": "mas-46",
       "type": "calc",
-      "prompt": "Auf einer Karte im Maßstab 1 : 1 500 000 ist der Bodensee 2,4 cm² groß. Ein Quadrat mit 1 cm Seitenlänge hat eine Fläche von 1 cm². Wie groß ist der See in der Wirklichkeit? Gib die Fläche in km² an.",
+      "prompt": "Auf einer Karte im Maßstab 1 : 1 500 000 ist der Bodensee 2,4 cm² groß. Ein Quadrat mit 1 cm Seitenlänge hat eine Fläche von 1 cm². Wie groß ist der See in der Wirklichkeit? Gib die Fläche in km² an.",
       "unit": "km²",
       "value": 540,
       "tolerance": 0.02,
-      "explanation": "Bei 1 : 1 500 000 entspricht 1 cm 15 km, also 1 cm² einer Fläche von 225 km². Rechnung: 2,4 mal 225 ergibt 540 km²; der echte See hat 536 km².",
+      "explanation": "Bei 1 : 1 500 000 entspricht 1 cm 15 km, also 1 cm² einer Fläche von 225 km². Rechnung: 2,4 mal 225 ergibt 540 km²; der echte See hat 536 km².",
       "hint": "Rechne zuerst aus, wie viele km 1 cm in der Wirklichkeit sind. Dann überlege, wie groß ein Quadrat mit diesen Seitenlängen ist."
      },
      {
       "id": "mas-47",
       "type": "calc",
-      "prompt": "Auf einer Karte im Maßstab 1 : 36 000 000 misst du 16,3 cm vom Mittelpunkt des Bodensees bis zum Mittelpunkt des Victoriasees. Diese Strecke ist die Luftlinie, also die gerade Verbindung. Wie viele km sind das in der Wirklichkeit? Gib die Länge in km an.",
+      "prompt": "Auf einer Karte im Maßstab 1 : 36 000 000 misst du 16,3 cm vom Mittelpunkt des Bodensees bis zum Mittelpunkt des Victoriasees. Diese Strecke ist die Luftlinie, also die gerade Verbindung. Wie viele km sind das in der Wirklichkeit? Gib die Länge in km an.",
       "unit": "km",
-      "value": 5870,
+      "value": 5868,
       "tolerance": 0.1,
-      "explanation": "Bei 1 : 36 000 000 entspricht 1 cm 360 km, also ergibt 16,3 cm mal 360 km rund 5 868 km. Die Koordinaten der beiden Seen ergeben etwa 5 870 km Luftlinie.",
+      "explanation": "Bei 1 : 36 000 000 entspricht 1 cm 360 km. Rechnung: 16,3 cm mal 360 km ergibt 5 868 km. Das ist etwa die Luftlinie zwischen den beiden Seen.",
       "hint": "Rechne zuerst aus, wie viele km 1 cm auf dieser Karte entspricht."
      },
      {
       "id": "mas-26",
       "type": "calc",
-      "prompt": "Der Victoriasee hat eine Fläche von 68 870 km². Der Bodensee hat 536 km². Wie oft passt die Fläche des Bodensees in die Fläche des Victoriasees? Runde auf eine Stelle nach dem Komma und gib nur die Zahl ohne Einheit an.",
+      "prompt": "Der Victoriasee hat eine Fläche von 68 870 km². Der Bodensee hat 536 km². Wie oft passt die Fläche des Bodensees in die Fläche des Victoriasees? Runde auf eine Stelle nach dem Komma und gib nur die Zahl ohne Einheit an.",
       "unit": "",
       "value": 128.5,
       "tolerance": 0.0005,
-      "explanation": "Du teilst 68 870 durch 536. Das ergibt etwa 128,49, gerundet sind das 128,5.",
+      "explanation": "Du teilst 68 870 durch 536. Das ergibt etwa 128,49, gerundet sind das 128,5.",
       "hint": "Teile die größere Fläche durch die kleinere."
      }
     ]
@@ -1801,7 +1873,7 @@ var THEMEN = [
   "color": "#8b63d6",
   "intro": [
    "Ein Atlas ist ein Buch voller Landkarten. In diesem Thema lernst du, dich darin zurechtzufinden. Du liest das Register, also das Ortsverzeichnis hinten im Atlas, und findest Orte über Planquadrate. Außerdem lernst du, eine thematische Karte zu lesen, und erkennst die Kontinente auf der Weltkarte.",
-   "Planquadrate sind die Felder eines Gitters, das auf vielen Karten liegt. Ein Beispiel ist C4. Lies zuerst den Merke-Text, wenn ein Abschnitt einen hat, denn er erklärt den neuen Stoff. Bei Kartenaufgaben tippst du die gesuchte Stelle an. Du musst den Punkt nicht genau treffen, aber nah genug dran sein.",
+   "Planquadrate sind die Felder eines Gitters, das auf vielen Karten liegt. Ein Beispiel ist C4. Lies zuerst den Merke-Kasten, wenn ein Abschnitt einen hat, denn er erklärt den neuen Stoff. Bei Kartenaufgaben tippst du die gesuchte Stelle an. Du musst den Punkt nicht genau treffen, aber nah genug dran sein.",
    "Bei Lückenaufgaben schreibst du nur das Gesuchte in die Lücke. Groß- und Kleinschreibung zählen nicht. Wenn du nicht weiterkommst, hilft dir der Tipp, er verrät dir die Lösung aber nicht. Danach löst du zwei Detektiv-Fälle. Zum Schluss findest du die Kontinente auf der Weltkarte."
   ],
   "sections": [
@@ -1874,7 +1946,7 @@ var THEMEN = [
        "Auf vielen Karten liegt ein Gitter aus Spalten und Zeilen. Die Felder dieses Gitters heißen Planquadrate. In diesem Thema sind die Spalten mit den Buchstaben A bis G benannt, die Zeilen mit den Zahlen 1 bis 9. Andere Karten können anders aufgebaut sein.",
        "Ein Planquadrat schreibst du so: zuerst der Buchstabe für die Spalte, dann die Zahl für die Zeile. Das Planquadrat C4 liegt also in Spalte C, Zeile 4."
       ],
-      "explanation": "Die Regel Buchstabe vor Zahl brauchst du bei jeder Planquadrat-Frage."
+      "explanation": "Die Regel Buchstabe vor Zahl brauchst du bei jeder Planquadratfrage."
      },
      {
       "id": "atl-03",
@@ -1887,7 +1959,7 @@ var THEMEN = [
        "G9"
       ],
       "answer": 3,
-      "explanation": "Ein Planquadrat beginnt mit dem Buchstaben für die Spalte und endet mit der Zahl für die Zeile. Nur G9 passt: H gibt es in diesem Raster nicht, 9G steht falsch herum und eine 0 gibt es nicht.",
+      "explanation": "Ein Planquadrat beginnt mit dem Buchstaben für die Spalte und endet mit der Zahl für die Zeile. Nur G9 passt: H gibt es in diesem Gitter nicht, 9G steht falsch herum und eine 0 gibt es nicht.",
       "hint": "Achte auf den erlaubten Buchstabenbereich, den Zahlenbereich und die Reihenfolge."
      },
      {
@@ -1919,7 +1991,7 @@ var THEMEN = [
      {
       "id": "atl-13",
       "type": "calc",
-      "prompt": "Auf der Karte gilt laut Maßstabsleiste: 2 cm entsprechen 50 km. Das Eisenerzrevier ist auf der Karte 7 cm breit. Wie breit ist es in Wirklichkeit? Gib die Länge in Kilometern an.",
+      "prompt": "Auf der Karte gilt laut Maßstabsleiste: 2 cm entsprechen 50 km. Das Gebiet mit dem Eisenerz ist auf der Karte 7 cm breit. Wie breit ist es in Wirklichkeit? Gib die Länge in km an.",
       "value": 175,
       "unit": "km",
       "tolerance": 0.01,
@@ -1976,7 +2048,7 @@ var THEMEN = [
      {
       "id": "atl-21",
       "type": "choice",
-      "prompt": "Fall 1, Teil 3: Watson sieht in der Schweiz einen Berg, der nahe am Bodensee liegt. Der Berg ist 2 502 m hoch. Wie heißt er?",
+      "prompt": "Fall 1, Teil 3: Watson sieht in der Schweiz einen Berg, der nahe am Bodensee liegt. Der Berg ist 2 502 m hoch. Wie heißt er?",
       "options": [
        "Zugspitze",
        "Großglockner",
@@ -1984,7 +2056,7 @@ var THEMEN = [
        "Mount Elgon"
       ],
       "answer": 2,
-      "explanation": "Der Säntis liegt in den Appenzeller Alpen in der Schweiz. Er ist 2 502 m hoch.",
+      "explanation": "Der Säntis liegt in den Appenzeller Alpen in der Schweiz. Er ist 2 502 m hoch.",
       "hint": "Prüfe bei jeder Option, in welchem Land der Berg liegt."
      },
      {
@@ -2214,7 +2286,8 @@ var THEMEN = [
     return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
   }
   function fmt(n) {
-    return Number(n).toLocaleString('de-DE', { maximumFractionDigits: 2 });
+    // Tausender mit geschützten Leerzeichen, wie in den Texten
+    return Number(n).toLocaleString('de-DE', { maximumFractionDigits: 2 }).replace(/\./g, ' ');
   }
 
   function exerciseItems(t) {
@@ -2249,10 +2322,13 @@ var THEMEN = [
 
   function route() {
     cleanupMaps();
-    var m = /^#\/t\/([a-z-]+)/.exec(location.hash || '');
+    var hash = location.hash || '';
+    var m = /^#\/t\/([a-z-]+)/.exec(hash);
     var t = m ? topicById(m[1]) : null;
     app.textContent = '';
-    if (t) renderTopic(t); else renderHome();
+    if (t) renderTopic(t);
+    else if (/^#\/test(\/|$)/.test(hash)) routeTest(hash);
+    else renderHome();
     window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
@@ -2269,6 +2345,11 @@ var THEMEN = [
         el('span', { class: 'bar', 'aria-hidden': 'true' }, el('i', { style: 'width:' + pct + '%' }))
       ));
     });
+    grid.appendChild(el('a', { class: 'tile', href: '#/test', style: '--c:#e4572e' },
+      el('span', { class: 'ic', 'aria-hidden': 'true' }, '🎲'),
+      el('b', {}, 'Test-Modus'),
+      el('small', {}, 'Zufällige Fragen aus allen Themen. Am Ende gibt es ein Ergebnis.')
+    ));
     var reset = el('button', { class: 'reset', type: 'button' }, 'Fortschritt auf diesem Gerät zurücksetzen');
     reset.addEventListener('click', function () {
       if (confirm('Alle gespeicherten Lösungen auf diesem Gerät löschen?')) {
@@ -2279,7 +2360,7 @@ var THEMEN = [
     });
     app.appendChild(el('div', {},
       el('h1', {}, 'Erdkunde-Arbeit'),
-      el('p', { class: 'lead' }, 'Fünf Themen mit Aufgaben, Karten und Merkkästen. Deine Antworten werden sofort geprüft.'),
+      el('p', { class: 'lead' }, 'Fünf Themen mit Aufgaben, Karten und Merkkästen, dazu ein Test mit zufälligen Fragen. Deine Antworten werden sofort geprüft.'),
       grid,
       reset,
       el('p', { class: 'foot' }, 'Die Aufgaben funktionieren auch offline. Die Karten brauchen eine Internetverbindung (Kartendaten: versatiles.org und basemap.de).')
@@ -2295,10 +2376,12 @@ var THEMEN = [
       el('h1', {}, t.title)
     ));
     root.appendChild(el('p', { class: 'progress', id: 'progress' }, p.done + ' von ' + p.total + ' Aufgaben gelöst'));
+    root.appendChild(el('p', { class: 'testlink' }, el('a', { class: 'btn', href: '#/test/' + t.id }, '🎲 Test zu diesem Thema')));
     root.appendChild(el('div', { class: 'intro' }, t.intro.map(function (x) { return el('p', {}, x); })));
     var counter = 0;
     t.sections.forEach(function (s) {
       root.appendChild(el('h2', {}, s.title));
+      if (s.bild) root.appendChild(renderBild(s.bild));
       s.items.forEach(function (it) {
         if (it.type === 'merke') root.appendChild(renderMerke(it));
         else if (it.type === 'rechner') root.appendChild(renderRechner(it));
@@ -2510,11 +2593,21 @@ var THEMEN = [
       var opts = it.region === 'de'
         ? { bounds: [[5.5, 47.0], [15.3, 55.3]], fitBoundsOptions: { padding: 10 } }
         : { center: [10, 25], zoom: 1.4 };
+      // Web-Mercator, 2D: keine Globus-Ansicht, keine Neigung und keine Drehung
       var map = new ml.Map(Object.assign({
         container: box,
         style: STYLES[it.region] || STYLES.world,
-        attributionControl: { compact: true }
+        attributionControl: { compact: true },
+        projection: { type: 'mercator' },
+        pitch: 0,
+        bearing: 0,
+        maxPitch: 0,
+        dragRotate: false,
+        pitchWithRotate: false,
+        touchPitch: false
       }, opts));
+      map.touchZoomRotate.disableRotation();
+      if (map.keyboard) map.keyboard.disableRotation();
       api.map = map;
       maps.push(map);
       var loaded = false;
@@ -2636,6 +2729,287 @@ var THEMEN = [
       ctl.lock();
     }
     return card;
+  }
+
+  // ---- Bilder zu einem Abschnitt (Quellen stehen unter der Abbildung und in credits.json) ----
+  function renderBild(b) {
+    return el('figure', { class: 'bild' },
+      el('img', { src: b.src, alt: b.alt || '', width: b.breite, height: b.hoehe, loading: 'lazy', decoding: 'async' }),
+      el('figcaption', {}, b.caption)
+    );
+  }
+
+  // ---- Test-Modus: zufällige Fragen aus allen Themen. Ergebnisse werden nicht gespeichert. ----
+  var testRun = null;
+  var testEinstellungen = { thema: 'alle', anzahl: 10, karte: true };
+
+  function mischen(liste) {
+    var a = liste.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+
+  function testPool(themaId, mitKarte) {
+    var out = [];
+    THEMEN.forEach(function (t) {
+      if (themaId !== 'alle' && t.id !== themaId) return;
+      exerciseItems(t).forEach(function (it) {
+        if (it.type === 'map' && !mitKarte) return;
+        out.push({ item: it, topic: t });
+      });
+    });
+    return out;
+  }
+
+  // Auswahlaufgaben: Reihenfolge der Antworten mischen, die richtige Antwort bleibt richtig
+  function optionenGemischt(it) {
+    var reihe = mischen(it.options.map(function (_, i) { return i; }));
+    return Object.assign({}, it, {
+      options: reihe.map(function (i) { return it.options[i]; }),
+      answer: reihe.indexOf(it.answer)
+    });
+  }
+
+  function gehe(hash) {
+    if (location.hash === hash) route(); else location.hash = hash;
+  }
+
+  function starteTest(einst) {
+    var pool = mischen(testPool(einst.thema, einst.karte));
+    if (!pool.length) return;
+    var fragen = pool.slice(0, Math.min(einst.anzahl, pool.length)).map(function (f) {
+      return { item: f.item.type === 'choice' ? optionenGemischt(f.item) : f.item, topic: f.topic };
+    });
+    testRun = { einst: einst, fragen: fragen, pos: 0, richtig: 0, ergebnisse: [], fertig: false };
+    gehe('#/test/lauf');
+  }
+
+  function routeTest(hash) {
+    if (testRun && !testRun.fertig && hash === '#/test/lauf') return renderTestLauf();
+    if (testRun && testRun.fertig && hash === '#/test/ergebnis') return renderTestErgebnis();
+    var m = /^#\/test\/([a-z-]+)$/.exec(hash);
+    renderTestSetup(m && topicById(m[1]) ? m[1] : null);
+  }
+
+  function renderTestSetup(vorgabe) {
+    var ein = testEinstellungen;
+    var themaSel = el('select', { class: 'sel', 'aria-label': 'Thema' }, el('option', { value: 'alle' }, 'Alle Themen'));
+    THEMEN.forEach(function (t) { themaSel.appendChild(el('option', { value: t.id }, t.title)); });
+    themaSel.value = vorgabe || ein.thema;
+    var anzahlSel = el('select', { class: 'sel', 'aria-label': 'Anzahl der Fragen' });
+    [5, 10, 20].forEach(function (n) { anzahlSel.appendChild(el('option', { value: String(n) }, n + ' Fragen')); });
+    anzahlSel.value = String(ein.anzahl);
+    var karteCb = el('input', { type: 'checkbox' });
+    karteCb.checked = !!ein.karte;
+    var info = el('p', { class: 'foot', 'aria-live': 'polite' });
+    function aktualisieren() {
+      var n = testPool(themaSel.value, karteCb.checked).length;
+      var anz = parseInt(anzahlSel.value, 10);
+      info.textContent = n + ' Fragen zur Auswahl.' + (n < anz ? ' Es gibt weniger Fragen als gewählt. Der Test wird deshalb kürzer.' : '');
+    }
+    themaSel.addEventListener('change', aktualisieren);
+    anzahlSel.addEventListener('change', aktualisieren);
+    karteCb.addEventListener('change', aktualisieren);
+    aktualisieren();
+    var start = el('button', { class: 'btn primary', type: 'button' }, 'Test starten');
+    start.addEventListener('click', function () {
+      ein.thema = themaSel.value;
+      ein.anzahl = parseInt(anzahlSel.value, 10);
+      ein.karte = karteCb.checked;
+      starteTest({ thema: ein.thema, anzahl: ein.anzahl, karte: ein.karte });
+    });
+    app.appendChild(el('div', {},
+      el('a', { class: 'back', href: '#/' }, '← Alle Themen'),
+      el('div', { class: 'topichead' },
+        el('span', { class: 'ic', 'aria-hidden': 'true' }, '🎲'),
+        el('h1', {}, 'Test-Modus')),
+      el('div', { class: 'intro' },
+        el('p', {}, 'Hier beantwortest du zufällige Fragen aus den Themen. Jede Frage kommt nur einmal vor. Auch die Antwortmöglichkeiten stehen jedes Mal in anderer Reihenfolge.'),
+        el('p', {}, 'Im Test gibt es keinen Tipp. Du hast für jede Frage einen Versuch. Am Ende siehst du dein Ergebnis und die Fragen, die du noch üben solltest.'),
+        el('p', {}, 'Die Antworten im Test werden nicht im Fortschritt der Themen gespeichert.')),
+      el('label', { class: 'testfeld' }, el('span', {}, 'Thema'), themaSel),
+      el('label', { class: 'testfeld' }, el('span', {}, 'Anzahl der Fragen'), anzahlSel),
+      el('label', { class: 'check' }, karteCb, el('span', {}, 'Kartenfragen einbeziehen (brauchen Internet)')),
+      info,
+      el('div', { class: 'actions' }, start)
+    ));
+  }
+
+  function renderTestLauf() {
+    var run = testRun;
+    var n = run.fragen.length;
+    var frage = run.fragen[run.pos];
+    var root = el('div', { style: '--c:#e4572e' });
+    root.appendChild(el('div', { class: 'topichead' },
+      el('span', { class: 'ic', 'aria-hidden': 'true' }, '🎲'),
+      el('h1', {}, 'Test-Modus')));
+    root.appendChild(el('p', { class: 'progress' }, 'Frage ' + (run.pos + 1) + ' von ' + n + ' · bisher ' + run.richtig + ' richtig'));
+    root.appendChild(el('span', { class: 'testbar', 'aria-hidden': 'true' }, el('i', { style: 'width:' + Math.round(100 * run.pos / n) + '%' })));
+    root.appendChild(renderTestFrage(frage, run.pos + 1,
+      run.pos + 1 >= n ? 'Ergebnis anzeigen' : 'Nächste Frage',
+      function (status, loesung) {
+        run.ergebnisse.push({
+          prompt: frage.item.prompt, thema: frage.topic.title, farbe: frage.topic.color,
+          status: status, loesung: loesung, erklaerung: frage.item.explanation
+        });
+        if (status === 'richtig') run.richtig++;
+      },
+      function () {
+        run.pos++;
+        if (run.pos >= n) { run.fertig = true; gehe('#/test/ergebnis'); }
+        else route();
+      }));
+    var abbrechen = el('button', { class: 'reset', type: 'button' }, 'Test abbrechen');
+    abbrechen.addEventListener('click', function () {
+      if (confirm('Den Test wirklich abbrechen? Die bisherigen Antworten gehen verloren.')) {
+        testRun = null;
+        gehe('#/test');
+      }
+    });
+    root.appendChild(abbrechen);
+    app.appendChild(root);
+  }
+
+  // Ein Versuch pro Frage. Karte: richtig, wenn der Tipp nah genug am Ziel liegt (oder im Kontinent/Ozean).
+  function trefferKarte(it, lat, lon) {
+    function nah() { return km(lat, lon, it.target.lat, it.target.lon) <= (it.tolerance_km || 30); }
+    if (!it.area || !window.Flaechen) return Promise.resolve(nah());
+    return window.Flaechen.laden().then(function () {
+      return window.Flaechen.enthaelt(it.area, lat, lon);
+    }, nah);
+  }
+
+  function renderTestFrage(frage, nr, weiterText, erfasse, naechste) {
+    var it = frage.item;
+    var istKarte = it.type === 'map';
+    var beantwortet = false;
+    var kartePruefung = false;
+    var ctl, mapCtl = null, node, loesungText;
+    var card = el('section', { class: 'card', id: it.id, style: '--c:' + frage.topic.color, 'aria-labelledby': it.id + '-q' });
+    var q = el('p', { class: 'prompt', id: it.id + '-q' }, it.prompt);
+    var fb = el('p', { class: 'fb', 'aria-live': 'polite' });
+    var revealBox = el('div', { class: 'reveal', hidden: true });
+    var btnPruefen = null;
+    var btnLoesung = el('button', { class: 'btn', type: 'button' }, 'Lösung zeigen');
+    var btnWeiter = el('button', { class: 'btn primary', type: 'button', hidden: true }, weiterText);
+
+    function setFb(text, cls) { fb.textContent = text; fb.className = 'fb' + (cls ? ' ' + cls : ''); }
+
+    function abschliessen(status, loesung) {
+      if (beantwortet) return;
+      beantwortet = true;
+      erfasse(status, loesung);
+      card.classList.add(status === 'richtig' ? 'done' : 'falsch');
+      ctl.lock();
+      if (ctl.reveal) ctl.reveal();
+      revealBox.textContent = '';
+      revealBox.appendChild(el('p', {}, el('strong', {}, 'Richtige Lösung: '), loesung));
+      revealBox.appendChild(el('p', {}, it.explanation));
+      revealBox.hidden = false;
+      if (btnPruefen) btnPruefen.disabled = true;
+      btnLoesung.disabled = true;
+      btnWeiter.hidden = false;
+    }
+
+    if (istKarte) {
+      mapCtl = buildMap(it, function (lat, lon) {
+        if (beantwortet || kartePruefung) return;
+        kartePruefung = true;
+        mapCtl.setUser(lat, lon);
+        trefferKarte(it, lat, lon).then(function (ok) {
+          if (beantwortet) return;
+          setFb(ok ? 'Richtig!' : 'Leider nicht. Die richtige Stelle ist jetzt markiert.', ok ? 'ok' : 'bad');
+          abschliessen(ok ? 'richtig' : 'falsch', it.target.name);
+        });
+      });
+      node = mapCtl.node;
+      loesungText = it.target.name;
+      ctl = {
+        lock: function () { mapCtl.lock(); },
+        reveal: function () {
+          mapCtl.setTarget(it.target.lat, it.target.lon);
+          if (it.area && window.Flaechen) {
+            window.Flaechen.laden().then(function () { mapCtl.zeigeFlaeche(it.area); }, function () { /* ohne Daten kein Umriss */ });
+          }
+        }
+      };
+    } else {
+      ctl = buildInput(it);
+      node = ctl.node;
+      loesungText = ctl.answerText;
+      btnPruefen = el('button', { class: 'btn primary', type: 'button' }, 'Prüfen');
+      btnPruefen.addEventListener('click', function () {
+        if (beantwortet) return;
+        var r = ctl.check();
+        if (r.skip) { setFb(r.msg, ''); return; }
+        setFb(r.ok ? 'Richtig!' : 'Leider nicht.', r.ok ? 'ok' : 'bad');
+        abschliessen(r.ok ? 'richtig' : 'falsch', loesungText);
+      });
+    }
+
+    btnLoesung.addEventListener('click', function () {
+      if (beantwortet) return;
+      setFb('Ohne Antwort. Die Frage zählt als nicht gelöst.', 'bad');
+      abschliessen('uebersprungen', loesungText);
+    });
+    btnWeiter.addEventListener('click', naechste);
+
+    card.appendChild(el('p', { class: 'num' }, frage.topic.title + ' · Frage ' + nr));
+    card.appendChild(q);
+    card.appendChild(node);
+    card.appendChild(fb);
+    card.appendChild(revealBox);
+    card.appendChild(el('div', { class: 'actions' }, btnPruefen, btnLoesung, btnWeiter));
+    return card;
+  }
+
+  function renderTestErgebnis() {
+    var run = testRun;
+    var n = run.fragen.length;
+    var prozent = Math.round(100 * run.richtig / n);
+    var urteil = prozent >= 80 ? 'Sehr gut!'
+      : prozent >= 50 ? 'Gut gemacht. Schau dir die Fragen an, die nicht geklappt haben.'
+      : 'Übe noch einmal. Die Erklärungen unten helfen dir dabei.';
+    var nach = {};
+    var reihe = [];
+    run.ergebnisse.forEach(function (e) {
+      if (!nach[e.thema]) { nach[e.thema] = { richtig: 0, anzahl: 0 }; reihe.push(e.thema); }
+      nach[e.thema].anzahl++;
+      if (e.status === 'richtig') nach[e.thema].richtig++;
+    });
+    var root = el('div', { style: '--c:#e4572e' });
+    root.appendChild(el('div', { class: 'topichead' },
+      el('span', { class: 'ic', 'aria-hidden': 'true' }, '🏁'),
+      el('h1', {}, 'Ergebnis')));
+    root.appendChild(el('p', { class: 'ergebnis-zahl' }, run.richtig + ' von ' + n + ' richtig'));
+    root.appendChild(el('p', { class: 'lead' }, prozent + ' Prozent. ' + urteil));
+    root.appendChild(el('ul', { class: 'themensum' }, reihe.map(function (t) {
+      return el('li', {}, t + ': ' + nach[t].richtig + ' von ' + nach[t].anzahl + ' richtig');
+    })));
+    var falsch = run.ergebnisse.filter(function (e) { return e.status !== 'richtig'; });
+    if (falsch.length) {
+      root.appendChild(el('h2', {}, 'Diese Fragen solltest du noch üben'));
+      falsch.forEach(function (e) {
+        root.appendChild(el('section', { class: 'card falsch', style: '--c:' + e.farbe },
+          el('p', { class: 'num' }, e.thema + ' · ' + (e.status === 'uebersprungen' ? 'ohne Antwort' : 'falsch')),
+          el('p', { class: 'prompt' }, e.prompt),
+          el('p', {}, el('strong', {}, 'Richtige Lösung: '), e.loesung),
+          el('p', {}, e.erklaerung)
+        ));
+      });
+    } else {
+      root.appendChild(el('p', { class: 'fb ok' }, 'Alles richtig!'));
+    }
+    var einst = run.einst;
+    var neu = el('button', { class: 'btn primary', type: 'button' }, 'Neuer Test mit gleichen Einstellungen');
+    neu.addEventListener('click', function () { starteTest(einst); });
+    root.appendChild(el('div', { class: 'actions' }, neu,
+      el('a', { class: 'btn', href: '#/test' }, 'Andere Einstellungen'),
+      el('a', { class: 'btn', href: '#/' }, 'Zu den Themen')));
+    app.appendChild(root);
   }
 
   window.addEventListener('pagehide', cleanupMaps);

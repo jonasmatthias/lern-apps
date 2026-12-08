@@ -67,6 +67,16 @@ Diese Sammlung wurde mit [Claude](https://claude.ai) (Anthropic) erstellt. Siehe
 | Duck-billed platypus (Ornithorhynchus anatinus), Scottsdale, Tasmanien, Klassenarbeit-2-App | Charles J. Sharp | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale_3.jpg) |
 | Three Aptenodytes patagonicus at Edinburgh Zoo 2: drei Königspinguine, Klassenarbeit-2-App | Grendelkhan | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Aptenodytes_patagonicus_at_Edinburgh_Zoo_2.jpg) |
 | Blindschleiche (Anguis fragilis), Blaubeuren, Klassenarbeit-2-App | Holger Krisp | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blindschleiche_Anguis_fragilis.jpg) |
+| Windrose mit deutschen Beschriftungen, Erdkunde-App (Himmelsrichtungen) | Soeren Gasch (Eigenes Werk laut Commons) | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compass_rose_german.svg) |
+| Kartenkompass (Recta), Erdkunde-App (Sonnenlauf und Kompass) | Sleepytomcat (Jens Kraglund) | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kartenkompass.JPG) |
+| Die ganze Erde mit Land und Ozeanen (Satellitenbild), Erdkunde-App (Kontinente und Ozeane) | NASA/Goddard Space Flight Center | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans_12000.jpg) |
+| Kugel mit Breiten- und Längenkreisen (Geographic coordinates sphere), Erdkunde-App (Gradnetz) | Original: E^(nix); als SVG neu gezeichnet von ttog | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geographic_coordinates_sphere.svg) |
+| GPS-Satelliten auf ihren Bahnen (ConstellationGPS), Erdkunde-App (GPS und Navigation) | El pak (English Wikipedia) | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ConstellationGPS.gif) |
+| Maßstabsleiste mit Verhältniszahl, Erdkunde-App (Maßstab und Entfernung) | TKN | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ma%C3%9Fstabsleiste.png) |
+| Höhenlinien-Prinzip (Courbe niveau), Erdkunde-App (Höhen und Gelände) | Romary (von Commons angenommen; keine maschinenlesbare Urheberangabe) | CC BY 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Courbe_niveau.svg) |
+| Legende einer Katasterkarte von 1824 (Franziszeischer Kataster), Erdkunde-App (Legende und Kartenzeichen) | Survey Office of the Austro-Hungarian Empire | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legend_for_Franciscan_Cadastral_Maps_1824.jpg) |
+
+Bilder der Erdkunde-App: Die Dateien stammen von Wikimedia Commons. SVG-Vorlagen wurden dort als PNG in 960 px Breite gerendert, Fotos und Karten wurden auf höchstens 800 px verkleinert und neu komprimiert, ohne Metadaten gespeichert. Unverändert sind die GPS-Animation und die Maßstabsleiste.
 
 Alle Fotos der Geschichts-App und der Klassenarbeit-2-App wurden auf 800 px verkleinert (längste Seite), als JPEG neu komprimiert und ohne Metadaten gespeichert; sonst sind sie unverändert. Wo auf Commons mehrere Lizenzen zur Wahl stehen (zum Beispiel zusätzlich GFDL), gilt die in der Tabelle genannte.
 
@@ -89,7 +99,7 @@ Die Lizenztexte liegen in `site/shared/fonts/LICENSES/`. Bezogen über [Fontsour
 
 ## Bibliotheken und Kartendaten
 
-**MapLibre GL JS** 5.24.1 (Lizenz BSD-3-Clause, Urheber: MapLibre contributors) liegt lokal im Repo unter `site/shared/maplibre/`, der Lizenztext unter `site/shared/maplibre/LICENSES/`. Quelle: <https://github.com/maplibre/maplibre-gl-js>. Die Bibliothek wird nur in der Erdkunde-App geladen.
+**MapLibre GL JS** 5.24.1 ist eine externe Open-Source-Bibliothek zur Darstellung interaktiver Karten. Sie stammt nicht von diesem Projekt, sondern von den MapLibre-Mitwirkenden und steht unter der Lizenz BSD-3-Clause. Die Datei liegt im Repo unter `site/shared/maplibre/`, damit die App kein fremdes CDN braucht. Der Lizenztext steht unter `site/shared/maplibre/LICENSES/`. Quelle: <https://github.com/maplibre/maplibre-gl-js>. Geladen wird sie nur in der Erdkunde-App, sobald eine Karte geöffnet wird.
 
 Die Karten der Erdkunde-App laden Kacheln aus dem Netz. Ohne Internetverbindung bleiben die Karten leer, die übrigen Teile der App funktionieren weiter.
 
@@ -98,6 +108,6 @@ Die Karten der Erdkunde-App laden Kacheln aus dem Netz. Ohne Internetverbindung 
 | Weltkarte, Stil „colorful“ | [versatiles.org](https://versatiles.org) | © OpenStreetMap-Mitwirkende (ODbL); Landbedeckung ESA WorldCover 2021 (CC BY 4.0) |
 | Deutschland, Stil bm_web_col | [basemap.de](https://basemap.de) / BKG | © 2026 basemap.de / BKG; Datenquellen © GeoBasis-DE. Lizenz: Datenlizenz Deutschland – Namensnennung (bitte auf basemap.de gegenprüfen) |
 
-**Natural Earth** (gemeinfrei) liefert die groben Ländergrenzen, mit denen die Erdkunde-App prüft, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt. Die Daten stehen in `site/apps/erdkunde/flaechen.json`. Sie wurden mit `scripts/erdkunde-flaechen.mjs` aus der Verpackung [world-atlas](https://github.com/topojson/world-atlas) (ISC) erzeugt. Quelle: <https://www.naturalearthdata.com>.
+**Natural Earth** (gemeinfrei) liefert die groben Ländergrenzen, mit denen die Erdkunde-App prüft, ob ein Tipp auf einem Kontinent oder in einem Ozean liegt. Die Daten stehen in `site/apps/erdkunde/flaechen.json`. Sie wurden mit `scripts/erdkunde-flaechen.mjs` aus dem npm-Paket [world-atlas](https://github.com/topojson/world-atlas) (ISC) erzeugt. Quelle: <https://www.naturalearthdata.com>.
 
-Der Build (`scripts/build.mjs`) benötigt nur Node.js, keine Pakete.
+Der Build (`scripts/build.mjs`) benötigt nur Node.js und keine zusätzlichen Pakete.

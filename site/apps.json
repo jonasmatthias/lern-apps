@@ -35,7 +35,7 @@
     {
       "id": "erdkunde",
       "title": "Erdkunde-Arbeit",
-      "desc": "Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab und Atlas, mit interaktiven Karten",
+      "desc": "Orientierung, Koordinaten und Bundesländer, Karten lesen, Maßstab und Atlas, mit interaktiven Karten, Bildern und Test-Modus",
       "icon": "🧭",
       "color": "#3c8fe0",
       "path": "apps/erdkunde/index.html"
